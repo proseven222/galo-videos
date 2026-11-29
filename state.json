@@ -1,6 +1,6 @@
 {
- "next_video": 15,
- "next_publish_date": "2026-12-01",
+ "next_video": 16,
+ "next_publish_date": "2026-12-02",
  "timezone": "Europe/Lisbon",
  "publish_time": "18:00",
  "buffer_channel_id": "6b059f178541f09ecb8a802e",
@@ -59,6 +59,15 @@
    "hook_text": "HERÓI MORTO PELOS / PRÓPRIOS COMPANHEIROS?",
    "file": "videos/galo_viriato_v14.mp4",
    "note": "R1-R5 + abertura 3.1.1 OK; selo VIRIATO · CONTRA ROMA; 27 planos (média 2,2 s, máx. 3,8 s); punhais avançam e o capacete cai na reviravolta ('mataram', 44,7 s); tense + passos a acelerar + punhais; 58,5 s, -1,6 dBTP, 68 MB"
+  },
+  {
+   "video": 15,
+   "date": "2026-12-01",
+   "post_id": "6b0c02807efd61abd32b3d76",
+   "hook_style": "A-pergunta chocante",
+   "hook_text": "TERREMOTO, TSUNAMI / E DEPOIS FOGO?",
+   "file": "videos/galo_lisboa_terremoto_v15.mp4",
+   "note": "R1-R5 + abertura 3.1.1 OK (abertura antiga, teste do corte da data); selo LISBOA 1755; 24 planos (média 2,2 s, máx. 3,9 s); onda gigante na reviravolta ('tsunami', 15,4 s); dark + tremor/onda/fogo; 53,6 s, -1,5 dBTP, 63 MB; corrigido bug do crackle em sfxlib.py"
   }
  ],
  "errors": [

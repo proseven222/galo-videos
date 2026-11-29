@@ -42,7 +42,7 @@ def autoframe(sh,j):
     else: x,y=0.5,0.45
     if j==2: x=1-x
     return {'frame':{'s':z,'x':round(x,2),'y':round(y,2)}}
-shots=[]; subcuts=[]; auto=[]
+shots=[]; subcuts=[]; auto=[]; early=[]
 for k,sh in enumerate(S['shots']):
     a,c=B[k],B[k+1]; alts=[sh.get('b'),sh.get('c'),sh.get('d')]
     cuts=[]
@@ -109,13 +109,14 @@ for k,sh in enumerate(S['shots']):
     for j,q in enumerate(parts):
         for pp in q[3]: place(pp,j)
     shots+=[q[2] for q in parts]
+    early+=[[round(q[0]/FPS,2),q[2].get('tpl')] for q in parts if q[0]/FPS<7.0]
 out={kk:v for kk,v in S.items() if kk not in ('shots','twist')}; out['shots']=shots
 json.dump(out,open(sys.argv[3],'w'),ensure_ascii=False)
 tw=None
 if TW is not None:
     t0=round(TW-0.07,3); nxt=min([x for x in sorted(subcuts+B[1:]) if x>TW+0.9]+[DUR])
     tw={'t':t0,'end':round(min(nxt,TW+3.0),3),'cut_at_end':nxt<=TW+3.0}
-json.dump({'subcuts':[round(x,3) for x in sorted(subcuts)],'twist':tw},open(os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])),'timing.json'),'w'))
+json.dump({'subcuts':[round(x,3) for x in sorted(subcuts)],'twist':tw,'early_tpl':early},open(os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])),'timing.json'),'w'))
 d=[s['sec'] for s in shots]
 print('planos',len(shots),[f"{s['line']}:{s['sec']:.1f}" for s in shots])
 print(f"media {sum(d)/len(d):.2f}s  maximo {max(d):.2f}s  total {sum(d):.2f}  DUR {DUR}  reviravolta {tw}")

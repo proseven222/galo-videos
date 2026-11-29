@@ -56,12 +56,15 @@ add(horn(1.4,110),0.0,0.7,-0.2); add(whoosh(0.4,False)*0.6,0.0,0.7)
 for k in range(6): add(thump(0.35,80,0.9),0.25+k*0.2-0.01*k*k*0.5,1,0.0)
 add(whoosh(0.28,False)*0.9,1.38,0.9,0.2); add(crack(1.0),1.45,1.0); add(boom(1.0,150,40,8)*0.9,1.46,1.0)
 if PJ.get('counter'):
+    CE=2.45 if PJ.get('bridge_t') else 2.95   # igual em cap.py
     tk=1.55; d=0.12
-    while tk<2.92: add(tick(1800+int(900*(tk-1.55)),0.5),tk,1,0.1); add(thump(0.3,90,0.5),tk,1,0.0); d=max(0.05,d*0.93); tk+=d
-    add(riser(1.2),1.7,0.5)
-    add(boom(1.2,100,32),2.95,1.0); add(stab2(1.0),2.95,1.0); add(thump(0.8,60,1.1),2.95,1)
+    while tk<CE-0.03: add(tick(1800+int(900*(tk-1.55)),0.5),tk,1,0.1); add(thump(0.3,90,0.5),tk,1,0.0); d=max(0.05,d*0.93); tk+=d
+    add(riser(1.2),CE-1.25,0.5)
+    add(boom(1.2,100,32),CE,1.0); add(stab2(1.0),CE,1.0); add(thump(0.8,60,1.1),CE,1)
 else:
-    add(riser(1.5),1.9,0.55); add(boom(1.2,100,32),3.0,0.9); add(stab2(1.0),3.0,0.8)
+    HT=PJ.get('bridge_t') or 3.0     # abertura v2: a batida cai no instante da ponte
+    add(riser(1.5),HT-1.1,0.55); add(boom(1.2,100,32),HT,0.9); add(stab2(1.0),HT,0.8)
+if PJ.get('bridge_t') and PJ.get('counter'): add(crack(1.0),PJ['bridge_t'],0.8); add(stab2(1.0),PJ['bridge_t'],0.6)
 for i,c in enumerate(CUTS):
     add(whoosh(0.7,True),c-0.45,0.55,-0.4 if i%2 else 0.4); add(boom(0.8,100,40)*0.55,c-0.02,1.0)
 for i,c in enumerate(PJ.get('subcuts',[])):          # mudanca de plano dentro da frase: sopro leve

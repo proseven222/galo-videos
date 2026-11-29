@@ -2,6 +2,7 @@
 import re,json,sys,os
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from ptnum import merge, norm
+from abertura import bridge_time, fit_size
 A=json.load(open(sys.argv[1],encoding='utf-8')); CFG=json.load(open(sys.argv[2],encoding='utf-8')); OUT=sys.argv[3]
 HERE=os.path.dirname(os.path.abspath(__file__))
 DUR=round(A['dur']-0.02,2)
@@ -46,18 +47,27 @@ for ui,u in enumerate(units):
         pop="{\\an5\\pos(540,1290)"+("\\fscx82\\fscy82\\t(0,110,\\fscx100\\fscy100)" if k==0 or big else "")+"}"
         ev.append(f"Dialogue: 1,{T(s)},{T(en2)},Cap,,0,0,0,,{pop}{' '.join(parts)}")
 # ── GANCHO (0-3.45 s) ──
-H=CFG['hook']; S=CFG.get('stamp')
-ev.append(f"Dialogue: 2,{T(0)},{T(3.45)},Hook,,0,0,0,,{{\\an5\\pos(540,330)\\fscx88\\fscy88\\t(0,120,\\fscx108\\fscy108)\\t(120,240,\\fscx100\\fscy100)\\fad(0,200)}}{H[0]}\\N{{\\1c{ACT}}}{H[1]}")
+H=CFG['hook']; S=CFG.get('stamp'); C=CFG.get('counter')
+V2=CFG.get('abertura')==2                       # abertura v2 (a partir do v16): ver abertura.py
+BR=CFG.get('bridge') if V2 else None
+BT=bridge_time(words,bool(C)) if BR else None   # ponte dos 3 s
+HEND=BT if BT else 3.45                         # fim do título, selo e contador
+if V2:
+    hfs=fit_size([H[0],H[1]],960,180,2,12)
+    ev.append(f"Dialogue: 2,{T(0)},{T(HEND)},Hook,,0,0,0,,{{\\an5\\pos(540,{max(470,330+hfs)})\\fs{hfs}\\fscx106\\fscy106\\t(0,150,\\fscx100\\fscy100)\\fad(0,80)}}{H[0]}\\N{{\\1c{ACT}}}{H[1]}")
+else:
+    ev.append(f"Dialogue: 2,{T(0)},{T(3.45)},Hook,,0,0,0,,{{\\an5\\pos(540,330)\\fscx88\\fscy88\\t(0,120,\\fscx108\\fscy108)\\t(120,240,\\fscx100\\fscy100)\\fad(0,200)}}{H[0]}\\N{{\\1c{ACT}}}{H[1]}")
 if S:
-    ev.append(f"Dialogue: 2,{T(1.45)},{T(3.45)},Tag,,0,0,0,,{{\\an5\\pos(540,560)\\frz-3\\fscx60\\fscy60\\t(0,120,\\fscx114\\fscy114)\\t(120,220,\\fscx100\\fscy100)\\fad(0,200)}}  {S[0]}\\N  {S[1]}  ")
-C=CFG.get('counter')
+    ev.append(f"Dialogue: 2,{T(1.45)},{T(HEND)},Tag,,0,0,0,,{{\\an5\\pos(540,{730 if V2 else 560})\\frz-3\\fscx60\\fscy60\\t(0,120,\\fscx114\\fscy114)\\t(120,220,\\fscx100\\fscy100)\\fad(0,{80 if V2 else 200})}}  {S[0]}\\N  {S[1]}  ")
 if C:
+    CE=2.45 if BT else 2.95          # v2: o número final fica ~0,6 s no ecrã antes da ponte (igual em sfx.py)
+    CF,CY,LF,LY=(260,920,84,1120) if V2 else (170,960,72,1100)
     t=1.55
-    while t<2.92:
-        x=(t-1.55)/1.35; v=max(1,int(round(C['to']*x**1.8))); nt=min(2.95,t+0.067)
-        ev.append(f"Dialogue: 3,{T(t)},{T(nt)},Hook,,0,0,0,,{{\\an5\\pos(540,960)\\fs170\\bord12}}{v}"); t=nt
-    ev.append(f"Dialogue: 3,{T(2.95)},{T(3.45)},Hook,,0,0,0,,{{\\an5\\pos(540,960)\\fs170\\bord12\\1c{ACT}\\fscx115\\fscy115\\t(0,120,\\fscx100\\fscy100)\\fad(0,120)}}{C['to']}")
-    ev.append(f"Dialogue: 3,{T(1.55)},{T(3.45)},Hook,,0,0,0,,{{\\an5\\pos(540,1100)\\fs72\\bord8\\1c{ACT}\\fad(0,120)}}{C['label']}")
+    while t<CE-0.03:
+        x=(t-1.55)/(CE-1.6); v=max(1,int(round(C['to']*min(1,x)**1.8))); nt=min(CE,t+0.067)
+        ev.append(f"Dialogue: 3,{T(t)},{T(nt)},Hook,,0,0,0,,{{\\an5\\pos(540,{CY})\\fs{CF}\\bord12}}{v}"); t=nt
+    ev.append(f"Dialogue: 3,{T(CE)},{T(HEND)},Hook,,0,0,0,,{{\\an5\\pos(540,{CY})\\fs{CF}\\bord12\\1c{ACT}\\fscx115\\fscy115\\t(0,120,\\fscx100\\fscy100)\\fad(0,120)}}{C['to']}")
+    ev.append(f"Dialogue: 3,{T(1.55)},{T(HEND)},Hook,,0,0,0,,{{\\an5\\pos(540,{LY})\\fs{LF}\\bord8\\1c{ACT}\\fad(0,120)}}{C['label']}")
 # ── barra de progresso (retenção) ──
 ev.append(f"Dialogue: 0,{T(0)},{T(DUR)},Cap,,0,0,0,,{{\\an7\\pos(90,1480)\\p1\\1c&H0A1A2A&\\1a&H70&\\bord0\\shad0}}m 0 0 l 900 0 l 900 12 l 0 12")
 ev.append(f"Dialogue: 0,{T(0)},{T(DUR)},Cap,,0,0,0,,{{\\an7\\pos(90,1480)\\p1\\1c{ACT}\\bord0\\shad0\\fscx0\\t(0,{int(DUR*1000)},\\fscx100)}}m 0 0 l 900 0 l 900 12 l 0 12")
@@ -76,6 +86,7 @@ if CFG.get('cta_tag',True):
     if sg:
         t0=sg[-1]-0.05
         TAGS.append((t0,"SIGA PARA A PRÓXIMA\\N  HISTÓRIA IMPROVÁVEL",DUR-t0,'d'))
+if BR: TAGS.append((BT,BR['text'].replace('\n','\\N  '),float(BR.get('dur',2.6)),'b'))
 TAGS.sort(); shown=[]
 for i,(s0,tx,d,k) in enumerate(TAGS):
     e0=s0+d
@@ -83,7 +94,11 @@ for i,(s0,tx,d,k) in enumerate(TAGS):
     e0=min(e0,DUR)
     if e0-s0<0.9: print('DROP',tx,round(s0,2),round(e0,2)); continue
     shown.append((s0,k))
-    ev.append(f"Dialogue: 2,{T(s0)},{T(e0)},Tag,,0,0,0,,{{\\an5\\pos(540,560)\\fscx60\\fscy60\\t(0,120,\\fscx112\\fscy112)\\t(120,220,\\fscx100\\fscy100)\\fad(0,180)}}  {tx}  ")
+    if k=='b':      # pergunta da ponte: maior que uma etiqueta normal, entra no instante em que o título sai
+        bfs=fit_size(['  '+x.strip()+'  ' for x in BR['text'].split('\n')],900,150,4,18)
+        ev.append(f"Dialogue: 4,{T(s0)},{T(e0)},Tag,,0,0,0,,{{\\an5\\pos(540,600)\\fs{bfs}\\frz-2\\fscx80\\fscy80\\t(0,100,\\fscx108\\fscy108)\\t(100,200,\\fscx100\\fscy100)\\fad(0,150)}}  {tx}  ")
+    else:
+        ev.append(f"Dialogue: 2,{T(s0)},{T(e0)},Tag,,0,0,0,,{{\\an5\\pos(540,560)\\fscx60\\fscy60\\t(0,120,\\fscx112\\fscy112)\\t(120,220,\\fscx100\\fscy100)\\fad(0,180)}}  {tx}  ")
     print(f"tag {s0:.2f}-{e0:.2f} {tx!r} {k}")
 # ── dois selos lado a lado (opcional): {"versus":[{"at":..,"text":"HEROÍNA","x":300},..],"versus_end":segundos|{"word":..}}
 for j,v in enumerate(CFG.get('versus',[])):
@@ -113,11 +128,13 @@ pr=[]
 for p in punch:
     if not pr or p-pr[-1]>=1.8: pr.append(p)
 punch=pr
-json.dump({'punch':punch,'tags':shown,'cuts':CUTS,'subcuts':SUB,'twist':TW,'dur':DUR,'counter':bool(C),'words':[(w[0],w[1],w[2]) for w in words],'sfx':CFG.get('sfx',[]),'music':CFG.get('music','dark'),'drums':CFG.get('drums',[]),'loops':CFG.get('loops',[]),'loop_end':CFG.get('loop_end',True)},open(os.path.join(OUT,'punch.json'),'w'))
+json.dump({'punch':punch,'tags':shown,'cuts':CUTS,'subcuts':SUB,'twist':TW,'dur':DUR,'counter':bool(C),'words':[(w[0],w[1],w[2]) for w in words],'sfx':CFG.get('sfx',[]),'music':CFG.get('music','dark'),'drums':CFG.get('drums',[]),'loops':CFG.get('loops',[]),'loop_end':CFG.get('loop_end',True),'bridge_t':BT},open(os.path.join(OUT,'punch.json'),'w'))
 br="gte(t,0)*0.07*exp(-max(0\\,t-0)*16)+gte(t,1.45)*0.2*exp(-max(0\\,t-1.45)*16)"
 for c in CUTS: br+=f"+gte(t,{c})*0.18*exp(-max(0\\,t-{c})*16)"
+if BT: br+=f"+gte(t,{BT})*0.12*exp(-max(0\\,t-{BT})*14)"   # clarão na ponte
 if CFG.get('loop_end',True): br+=f"+gte(t,{DUR-0.35:.2f})*0.28*(t-{DUR-0.35:.2f})/0.35"   # flash a subir no fim -> liga ao flash do frame 0 (loop)
 zz="0.05*exp(-t*6)"+"".join(f"+gte(t,{p:.2f})*0.045*exp(-max(0\\,t-{p:.2f})*7)" for p in punch)
+if BT: zz+=f"+gte(t,{BT})*0.06*exp(-max(0\\,t-{BT})*5)"   # zoom de impacto na ponte
 if TW:   # aproximacao da camara na reviravolta (entra em 0,5 s; sai no corte seguinte ou desce em 0,5 s)
     a,b=TW['t'],TW['end']
     zz+=f"+gte(t,{a})*lt(t,{b})*0.10*min(1\\,(t-{a})/0.5)"+("" if TW['cut_at_end'] else f"*min(1\\,max(0\\,({b}-t)/0.5))")

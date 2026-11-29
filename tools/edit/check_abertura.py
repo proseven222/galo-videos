@@ -3,6 +3,7 @@
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ptnum import merge, norm
+from abertura import bridge_time, BRIDGE_MIN_VISIBLE
 
 A = json.load(open(sys.argv[1], encoding='utf-8'))
 CFG = json.load(open(sys.argv[2], encoding='utf-8'))
@@ -40,9 +41,36 @@ for t, txt in tags + [(at(v['at']), v['text']) for v in CFG.get('versus', [])]:
 mud = sorted(c for c in cuts + TM.get('subcuts', []) if 3.0 <= c <= 7.0)
 if len(mud) < 2:
     erros.append(f'só {len(mud)} mudança(s) de imagem entre 3 e 7 s {mud}: acrescentar "b"/"c" na frase 2')
+# abertura v2 (aprovada a 29/11): obrigatoria a partir do video 16
+m = re.search(r'/v(\d+)[a-z_-]*/', os.path.abspath(sys.argv[1]))
+numero = int(m.group(1)) if m else None
+v2 = CFG.get('abertura') == 2
+if numero is not None and numero >= 16 and not v2:
+    erros.append('a partir do v16 o config.json leva "abertura": 2 (RUNBOOK 3.1.2)')
+ponte = ''
+if v2:
+    ponte = ((CFG.get('bridge') or {}).get('text') or '').strip()
+    linhas = ponte.split('\n') if ponte else []
+    if not ponte:
+        erros.append('falta "bridge": {"text": "PERGUNTA\\nEM GRANDE"} (ponte dos 3 s)')
+    elif len(linhas) > 2 or max(map(len, linhas)) > 18:
+        erros.append(f'ponte: no maximo 2 linhas de 18 caracteres: {linhas}')
+    if any(len(h) > 24 for h in CFG.get('hook', [])):
+        erros.append(f'titulo do gancho: cada linha com 24 caracteres no maximo (ideal ate 16): {CFG["hook"]}')
+    if ponte:
+        bt = bridge_time(words, bool(CFG.get('counter')))
+        perto = [txt for t, txt in tags + [(at(v['at']), v['text']) for v in CFG.get('versus', [])] if t < bt + BRIDGE_MIN_VISIBLE]
+        if perto:
+            erros.append(f'etiquetas demasiado cedo: a ponte entra aos {bt:.2f} s e precisa de {BRIDGE_MIN_VISIBLE} s sozinha: {perto}')
+        print(f'ponte aos {bt:.2f} s: {ponte!r}')
+    early = TM.get('early_tpl')
+    if early is None:
+        erros.append('timing.json sem early_tpl: voltar a correr o retime.py')
+    elif any(tpl == 'map' for _, tpl in early):
+        erros.append(f'plano "map" antes dos 7 s {[t for t, tpl in early if tpl == "map"]}: usar closeup, objeto ou figuras')
 # 2) selo entre 3,45 e 7 s: tem de haver um, e nao pode ser so a data
 DATA = r'(\d+|janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro|século|ano|de|do|em|a\.?c\.?|d\.?c\.?|[ivxl]+|[·,.\-/])'
-cedo = [txt for t, txt in tags if 3.45 <= t < 7.0]
+cedo = [txt for t, txt in tags if 3.45 <= t < 7.0] + ([ponte] if ponte else [])
 if not cedo:
     erros.append('sem etiqueta de curiosidade entre 3,45 e 7 s')
 elif all(all(re.fullmatch(DATA, p) for p in txt.lower().split()) for txt in cedo):

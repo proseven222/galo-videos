@@ -66,13 +66,24 @@ ffmpeg -y -loglevel error -pattern_type glob -i 'out/sNN_*.jpg' -filter_complex 
 (os caminhos para `still.js` têm de ser absolutos). Corrigir ícones/planos estranhos (um ícone que não se reconheça muda-se por outro).
 
 ### 3.1.1 Abertura (aprovado pelo João a 26/11/2026, a partir do vídeo 13; verificação obrigatória)
-- **0,0–3 s:** a "coisa" da história é o objeto central desde 0,0 s (a própria ação, objeto ou animal; nunca um símbolo indireto, como um relógio para uma dança). No máximo **3 blocos de texto**: título do gancho + legenda + **só um** de selo ou contador. Sem etiquetas nem `versus` antes dos 3,45 s.
+- **0,0–3 s:** a "coisa" da história é o objeto central desde 0,0 s (a própria ação, objeto ou animal; nunca um símbolo indireto, como um relógio para uma dança). No máximo **3 blocos de texto**: título do gancho + legenda + **só um** de selo ou contador. Sem etiquetas nem `versus` antes dos 3,45 s (única exceção, a partir do v16: a **ponte** da abertura v2, ver 3.1.2).
 - **3–7 s:** pelo menos **2 mudanças de imagem** (corte, `b`/`c` com `"at"` se for preciso), nunca uma figura parada. Uma etiqueta que **crie curiosidade** com factos da narração entre 3,45 e 7 s; a data pode ir junta, mas não sozinha (importante quando a 2.ª frase começa por uma data: v15, v17, v19, v21, v24, v25).
 - Depois do `retime.py`, escrever o `config.json` e **antes do render** correr:
 ```
 python3 tools/edit/check_abertura.py $W/align.json $W/config.json   # tem de dizer ABERTURA OK; se reprovar, corrigir a história ou o config e repetir
 ```
 - Língua: **PT-BR mantém-se** (decisão do João, 26/11: quer chegar a Portugal e ao Brasil). Não propor nem testar PT-PT.
+
+### 3.1.2 Abertura v2 (aplicada a 29/11/2026 a pedido do João; **obrigatória do vídeo 16 em diante**)
+Objetivo: mais retenção aos 3 s. Nos vídeos anteriores havia ~0,5–0,9 s sem voz e sem texto no ecrã mesmo em cima dos 3 s.
+- `config.json`: `"abertura": 2` e `"bridge": {"text": "QUANTOS HOMENS\nVOLTARAM?"}`.
+- **Ponte:** quando a voz do gancho acaba (entre 2,7 e 3,45 s; com contador, a partir de 3,05 s), o título, o selo e o contador saem e entra **no mesmo instante** uma pergunta em grande, com clarão, zoom e batida (automático). Máximo **2 linhas de 18 caracteres**. Só factos da narração; a resposta **não** está no título nem na frase 1 e aparece mais à frente na narração (promessa cumprida). Dura 2,6 s (`"dur"` na `bridge` para mudar); nenhuma outra etiqueta nem `versus` nos 1,8 s a seguir. Não repetir a pergunta final do vídeo. A ponte conta como a etiqueta de curiosidade pedida na 3.1.1.
+- **Título maior:** ajusta-se sozinho à largura e é legível no tamanho final desde o frame 0. Cada linha com 24 caracteres no máximo, **ideal até 16** (menos palavras = letra maior).
+- **Contador** (se houver): o número final aparece aos 2,45 s e fica até à ponte (automático).
+- **Antes dos 7 s nenhum plano `map`** (mapa abstrato): usar `closeup` de um objeto, figuras ou ação.
+- A ponte ocupa y≈0,23–0,40: nos planos `closeup` entre os 3 e os 5,6 s, descer o ícone principal (`"y":0.3` a `0.5`).
+- Ver os fotogramas aos 0,0, 2,5, 3,1, 3,4, 4,2 e 5,0 s: título sem tapar a "coisa" nem o galo, sem instante sem texto aos 3 s, pergunta legível.
+- O `check_abertura.py` verifica isto tudo e reprova um vídeo ≥16 sem `"abertura": 2`. O v15 (teste do corte da data) fica com a abertura antiga.
 
 ### 3.2 Render (cerca de 4–6 minutos)
 ```
@@ -85,6 +96,8 @@ Não imprimir os logs de render com `tail` (usam `\r`); verificar com `ls out/do
 ```
 {"hook":["LINHA 1","LINHA 2 (âmbar)"],          // título do gancho, 2 linhas, MAIÚSCULAS, forte/polémico/criativo
  "stamp":["SELO L1","SELO L2"],                  // selo âmbar a partir de 1,45 s: facto verificável da narração
+ "abertura":2,                                    // obrigatório do v16 em diante (3.1.2)
+ "bridge":{"text":"PERGUNTA\nEM GRANDE"},         // ponte dos 3 s: 2 linhas, 18 caracteres no máximo cada
  "counter":{"to":461,"label":"SOLDADOS · 1859"}, // opcional: contador que sobe no gancho (só se houver um número forte na narração)
  "tags":[{"at":{"word":"1859","nth":0,"off":-0.05},"text":"LINHA A\nLINHA B","dur":2.4,"kind":"d|t|p"}],
  "keywords":["palavra","outra"],                 // palavras que recebem zoom de impacto
@@ -121,7 +134,7 @@ Antes de montar, escreve uma linha em `learnings.md` (secção "Experiências"):
 bash tools/edit/finish.sh NN $W      # legendas + SFX + música + mistura medida (mix.py) + marca de água + loudnorm; cria $W/final.mp4
 ```
 **Som (aprovado a 25/11/2026), tratado pelo `mix.py`:** picos dos efeitos ≤ 0,7× o pico da voz; efeitos abaixo da voz enquanto ela fala (mais no gancho); música ~11 dB abaixo da voz (~8 dB nas pausas); música parada na reviravolta. Os valores ficam em `$W/levels.json`; se aparecer `MISTURA REPROVADA`, o script pára: corrigir (normalmente um `gain` exagerado em `sfx`/`loops`) e repetir; nunca contornar a verificação. Os `gain` do config continuam a valer, mas o `mix.py` limita os excessos.
-Verificar (obrigatório): **primeiro extrair fotogramas em 0.0 s e 0.1 s e confirmar que o título do gancho se lê e o frame não está branco/vazio (R6)**; depois extrair fotogramas em 0.3 s, 1.4 s e 1.55 s (tem de haver mudança de plano), 1.9 s, 3.0 s, na reviravolta (`timing.json`, t+0,6 s), meio e fim (`ffmpeg -ss T -i final.mp4 -frames:v 1 x.png`) e **ver** com Read. Confirmar: gancho legível sem tapar a cara/ícone, legendas no sítio, marca de água no canto superior direito sem sobrepor o gancho, ortografia PT-BR correta, duração 44–61 s, pico verdadeiro ≤ -1 dBTP, ficheiro < 95 MB. Corrigir e voltar a executar `finish.sh` (é rápido, ~1 min) se algo falhar.
+Verificar (obrigatório): **primeiro extrair fotogramas em 0.0 s e 0.1 s e confirmar que o título do gancho se lê e o frame não está branco/vazio (R6)**; depois extrair fotogramas em 0.3 s, 1.4 s e 1.55 s (tem de haver mudança de plano), 1.9 s, 3.0 s (na abertura v2 também 3.1, 3.4, 4.2 e 5.0 s), na reviravolta (`timing.json`, t+0,6 s), meio e fim (`ffmpeg -ss T -i final.mp4 -frames:v 1 x.png`) e **ver** com Read. Confirmar: gancho legível sem tapar a cara/ícone, legendas no sítio, marca de água no canto superior direito sem sobrepor o gancho, ortografia PT-BR correta, duração 44–61 s, pico verdadeiro ≤ -1 dBTP, ficheiro < 95 MB. Corrigir e voltar a executar `finish.sh` (é rápido, ~1 min) se algo falhar.
 
 ## 4. Publicar e agendar
 1. Escolher o nome: `videos/galo_<slug>_vNN.mp4` (slug curto sem acentos). Copiar `$W/final.mp4`.

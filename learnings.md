@@ -35,7 +35,7 @@ Atualizado em 2026-11-24. Cada regra vem de dados vistos em páginas abertas (fo
 ## Regras promovidas, fundidas ou arquivadas (as referências antigas a R6, R7 e R8 continuam válidas)
 - R6 (25/11/2026): PROMOVIDA para o RUNBOOK (secção 3.4, fotogramas 0,0 s e 0,1 s) — correção técnica já no código. Texto original: Antes, o flash do frame 0 era brilho +0,3 e o título do gancho só aparecia a partir de ~0,1 s: os primeiros 100–200 ms eram um ecrã creme vazio (visto no vídeo 4 e na pré-visualização do TikTok). Agora o flash do frame 0 é +0,07 e o título está visível desde o frame 0 (só faz pop de escala). Verificação obrigatória: extrair fotogramas em 0,0 s e 0,1 s e confirmar que o título do gancho se lê; se o frame 0 estiver claro/vazio, não publicar.
 - R7 (25/11/2026): FUNDIDA em R1 (acima) e já presente no RUNBOOK 3.3.
-- R8 (25/11/2026): PROMOVIDA para o RUNBOOK (secção 4, `thumbnailOffset:2000` no `create_post`) — parâmetro operacional. Texto original: No `create_post` do Buffer pôr `assets:[{video:{url, metadata:{thumbnailOffset:2000}}}]` (ms) para a capa mostrar o título do gancho e o ícone, em vez do primeiro frame.
+- R8 (25/11/2026; ajustada a 29/11 para `thumbnailOffset:800`, capa só com o título e o objeto): PROMOVIDA para o RUNBOOK (secção 4, `thumbnailOffset:2000` no `create_post`) — parâmetro operacional. Texto original: No `create_post` do Buffer pôr `assets:[{video:{url, metadata:{thumbnailOffset:2000}}}]` (ms) para a capa mostrar o título do gancho e o ícone, em vez do primeiro frame.
 
 ## Auditorias semanais
 ### 2026-11-24 (terça, execução da missão semanal)
@@ -84,6 +84,7 @@ Fora da lista: Guerra dos Emus (https://www.youtube.com/shorts/JnOIIyInXfI , 1 2
 3. **Um plano «estar lá» entre 3 e 7 s (clipes).** Mudaria: no v19, um plano `b` na 1.ª pessoa (vista do avião sobre o mar), em sépia; exige desenho novo em `tools/`. Porquê: externos 1 (2.ª pessoa, 6,2×) e 3 (1.ª pessoa, 54,7×). Prova: muito fraca (2 vídeos que não vi). Risco: médio (código de desenho novo). Recomendação: esperar por mais dados.
 - Som: sem proposta (não encontrei prova nova sobre som que justifique mudar; R5 continua em teste).
 - Pendente de 28/11 (corte da data): esperar pelo v15 (24 h a 02/12 18:00; 48 h a 03/12). O v17 produz-se antes disso; o primeiro que podia beneficiar é o v19.
+- **Decisão (29/11, depois deste relatório):** o João pediu «faz as alterações que achares relevantes para aumentar as visualizações e a retenção dos 3 s». Aplicadas a hashtags (R4), abertura v2 (RUNBOOK 3.1.2, v16 em diante) e as propostas 1 e 2 no brief do v16; a proposta 3 continua à espera.
 
 ## Experiências (uma linha por vídeo: o que se testa)
 - v11 (A Padeira de Aljubarrota, sai 27/11) — BRIEF fixo, decidido a 24/11 com base na auditoria (aplicar R1–R5 e ainda):
@@ -104,6 +105,11 @@ Fora da lista: Guerra dos Emus (https://www.youtube.com/shorts/JnOIIyInXfI , 1 2
   - No passo de alinhamento NÃO correr o `align.py`: copiar `tools/examples/v15/align.json` para `$W/align.json` (gerado pelo `align.py` com os tempos de «Por … a terra» corrigidos à mão face às pausas). Seguir depois o RUNBOOK normal (retime, check_abertura, etc.).
   - A data fica só no ecrã: selo ["LISBOA","1755"]. Exceção aprovada à regra «só factos da narração», porque a data consta do guião original. Entre 3,45 e 7 s, etiqueta com tensão tirada da narração (não só data).
   - Escrever no resumo ao João que o v15 saiu com este corte. O que se testa: retenção aos 0:03 e 0:06 face ao v11 (55 % e 34 %).
+- v16 (Fernão de Magalhães, sai 02/12) — BRIEF fixo de 29/11 (pedido do João; abertura v2, RUNBOOK 3.1.2):
+  - `"abertura": 2`; título `["CINCO NAVIOS","SÓ UM VOLTOU"]` (afirmação, não pergunta); sem selo; `"counter":{"to":270,"label":"CERCA DE 270 HOMENS"}`; `"bridge":{"text":"QUANTOS HOMENS\nVOLTARAM?"}` (a resposta, «apenas dezoito homens», chega perto do fim).
+  - Plano 1: os navios em grande desde 0,0 s (R1); nenhum `map` antes dos 7 s.
+  - Fecho: na última frase, duas imagens diferentes presas a «Magalhães» e a «Elcano» antes de «Comente», com os dois nomes no ecrã (`versus`); eco do frame 0 antes de «Siga»; CTA, cocorico e flash final intactos.
+  - O que se testa: retenção aos 0:01 e 0:03 face ao v11 (80 % e 55 %), visualizações às 24 h e comentários. Entram várias mudanças juntas (abertura, gancho, hashtags, fecho): não se separa o efeito de cada uma.
 
 ## Ideias de objetos e sons por tipo de história
 - Tempo/duração: relógio, ampulheta e `clocktick` em loop. Medo/doença: `heartbeat`, `cough`. Água/esgoto/rio: `bubbles`, `splash`. Mistério: `pizz` e mood `tense`. Revelação positiva: `chime`. Absurdo/cómico: mood `quirky` e `womp`.
@@ -170,3 +176,9 @@ Fora da lista: Guerra dos Emus (https://www.youtube.com/shorts/JnOIIyInXfI , 1 2
   - Cuidado na comparação: um só vídeo; mudaram ao mesmo tempo edição, mistura de som, duração (46 s vs 55 s) e tema (português).
   - PROPOSTAS (a decidir com o João, nada aplicado): (1) na 2.ª frase, cortar do áudio existente a data por extenso (fica no selo) e encurtar a pausa depois do gancho para ~0,2 s, primeiro só no v15; (2) encurtar o fecho, deixando a pergunta e um só pedido.
 - (2026-11-28 ~22:00, decisão do João em conversa: «Se achas melhor aplica») Proposta (1) APLICADA só no v15: data cortada do áudio existente e pausa depois do gancho de ~0,67 s para ~0,52 s (mais curta do que isso, o `align.py` punha «Por» antes da pausa); duração da narração de 59,2 s para 53,6 s. Sem narração nova. Não estender a outros vídeos sem ver os dados e novo OK. Proposta (2), o fecho: fica à espera de mais dados.
+- (2026-11-29, pedido do João: «faz as alterações que achares relevantes para aumentar as visualizações e a taxa de retenção dos 3 s») Aplicado:
+  - Observado nos fotogramas do v12–v14 e na medição de silêncios do v12–v17, v19 e v21: entre ~2,3 e 4,0 s há uma pausa de voz de 0,5–0,9 s à volta dos 3 s, com o título a sair aos 3,25–3,45 s e a 1.ª etiqueta só depois dos 3,45 s (instante sem voz e sem texto novo); no v13 e v14 há planos de mapa abstrato entre os ~4 e 8 s. HIPÓTESE, sem prova: isto ajuda a explicar a queda até aos 0:03.
+  - Abertura v2 (RUNBOOK 3.1.2, obrigatória do v16 em diante): pergunta em grande no instante em que a voz do gancho acaba, título maior, contador maior com o número final visível ~0,6 s, sem planos `map` antes dos 7 s. Testada num render do v14 (não publicado); vídeos com a abertura antiga saem iguais.
+  - Hashtags: 3 relevantes, tema primeiro (R4 alterada); legendas dos agendados v13 e v14 atualizadas no Buffer. Capa aos 0,8 s nos vídeos agendados a partir do v15.
+  - Não mexido (precisa de OK próprio): encurtar a pausa da narração aos 3 s; refazer o v14 já agendado; hora de publicação.
+  - Medir: 0:01 e 0:03, tempo médio, visualizações às 24 h e % do Brasil no v16–v20, face ao v11 (80 % / 55 %). Temas diferentes e várias mudanças juntas: ler com cautela.

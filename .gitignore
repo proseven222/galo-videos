@@ -1,0 +1,3 @@
+# ficheiros gerados pelo Python ao correr os scripts
+__pycache__/
+*.pyc

@@ -1,0 +1,188 @@
+{
+ "hook": [
+  "TERREMOTO, TSUNAMI",
+  "E DEPOIS FOGO?"
+ ],
+ "stamp": [
+  "LISBOA",
+  "1755"
+ ],
+ "tags": [
+  {
+   "at": {
+    "word": "volta"
+   },
+   "text": "O PRIMEIRO\nESTÁ CHEGANDO",
+   "dur": 2.2,
+   "kind": "t"
+  },
+  {
+   "at": {
+    "word": "oito"
+   },
+   "text": "MAGNITUDE\nENTRE 8,7 E 9",
+   "dur": 2.4,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "Depois"
+   },
+   "text": "E AINDA\nNÃO ACABOU",
+   "dur": 1.2,
+   "kind": "t"
+  },
+  {
+   "at": {
+    "word": "ondas"
+   },
+   "text": "PELO MENOS\n6 METROS",
+   "dur": 2.3,
+   "kind": "p"
+  },
+  {
+   "at": {
+    "word": "10000"
+   },
+   "text": "ESTIMATIVAS:\n10 MIL A 90 MIL",
+   "dur": 3.1,
+   "kind": "p"
+  },
+  {
+   "at": {
+    "word": "futuro"
+   },
+   "text": "O FUTURO\nMARQUÊS DE POMBAL",
+   "dur": 2.3,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "provavelmente"
+   },
+   "text": "PROVAVELMENTE\nAPÓCRIFA",
+   "dur": 2.0,
+   "kind": "p"
+  }
+ ],
+ "keywords": [
+  "desastres",
+  "treme",
+  "magnitude",
+  "epicentro",
+  "tsunami",
+  "lisboa",
+  "incêndios",
+  "morreram",
+  "pombal",
+  "reconstruir",
+  "ruínas",
+  "apócrifa"
+ ],
+ "alert_words": [
+  "desastres",
+  "treme",
+  "tsunami",
+  "incêndios",
+  "morreram"
+ ],
+ "sfx": [
+  {
+   "at": 1.47,
+   "kind": "rumble",
+   "gain": 0.35
+  },
+  {
+   "at": 1.65,
+   "kind": "splash",
+   "gain": 0.3
+  },
+  {
+   "at": 1.82,
+   "kind": "crackle",
+   "gain": 0.35
+  },
+  {
+   "at": 2.3,
+   "kind": "riser",
+   "gain": 0.5
+  },
+  {
+   "at": 3.05,
+   "kind": "bell",
+   "gain": 0.35
+  },
+  {
+   "at": 5.34,
+   "kind": "rumble",
+   "gain": 0.7
+  },
+  {
+   "at": 5.9,
+   "kind": "crack",
+   "gain": 0.5
+  },
+  {
+   "at": 13.35,
+   "kind": "riser",
+   "gain": 0.5
+  },
+  {
+   "at": 15.45,
+   "kind": "splash",
+   "gain": 0.7
+  },
+  {
+   "at": 17.33,
+   "kind": "stab",
+   "gain": 0.55
+  },
+  {
+   "at": 28.5,
+   "kind": "stab",
+   "gain": 0.55
+  },
+  {
+   "at": 41.4,
+   "kind": "chime",
+   "gain": 0.35
+  },
+  {
+   "at": 45.47,
+   "kind": "chime",
+   "gain": 0.6
+  }
+ ],
+ "loops": [
+  {
+   "kind": "crackle",
+   "from": 19.8,
+   "to": 23.9,
+   "every": 0.55,
+   "gain": 0.35
+  },
+  {
+   "kind": "bell",
+   "from": 24.2,
+   "to": 26.4,
+   "every": 1.1,
+   "gain": 0.25
+  },
+  {
+   "kind": "clack",
+   "from": 36.9,
+   "to": 41.2,
+   "every": 0.55,
+   "gain": 0.3
+  }
+ ],
+ "drums": [
+  {
+   "from": 12.6,
+   "to": 15.0
+  }
+ ],
+ "music": "dark",
+ "punch_gap": 2.0,
+ "loop_end": true
+}

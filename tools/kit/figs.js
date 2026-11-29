@@ -14,7 +14,7 @@ function fig(q, type, x, y, h, o = {}) {
   else { q.lineWidth = 7; q.beginPath(); q.moveTo(-3, -44); q.lineTo(-3 + sw * 13, 0); q.moveTo(3, -44); q.lineTo(3 - sw * 13, 0); q.stroke(); }
   // tronco
   q.beginPath(); q.moveTo(-13, -84); q.lineTo(13, -84);
-  if (type === 'top' || type === 'man' || type === 'scholar' || type === 'king' || type === 'prince') { q.lineTo(17, -52); q.lineTo(21, -24); q.lineTo(-21, -24); q.lineTo(-17, -52); }
+  if (type === 'top' || type === 'man' || type === 'scholar' || type === 'king' || type === 'prince' || type === 'marques') { q.lineTo(17, -52); q.lineTo(21, -24); q.lineTo(-21, -24); q.lineTo(-17, -52); }
   else { q.lineTo(15, -50); q.lineTo(-15, -50); }
   q.closePath(); q.fill();
   if (type === 'king') { q.beginPath(); q.moveTo(-14, -84); q.lineTo(-30, -6); q.lineTo(-10, -30); q.closePath(); q.fill(); }
@@ -38,6 +38,7 @@ function fig(q, type, x, y, h, o = {}) {
   else if (type === 'viriato') { q.beginPath(); q.arc(0, -93, 9.5, Math.PI, 0); q.fill(); q.fillRect(-9.5, -93.5, 19, 2.5); q.fillStyle = '#c79a38'; q.beginPath(); q.moveTo(-2, -101); q.quadraticCurveTo(-4, -120 + Math.sin(ph * 1.3) * 2, -24, -108); q.quadraticCurveTo(-12, -108, -9, -97); q.closePath(); q.fill(); q.fillStyle = col; }
   else if (type === 'lusitano') { q.beginPath(); q.arc(-3, -93, 9, Math.PI * .75, Math.PI * 1.85); q.fill(); q.fillRect(-10, -94, 5, 12); }
   else if (type === 'senator') { q.fillStyle = '#e8d4a2'; q.beginPath(); q.moveTo(-12, -80); q.lineTo(-5, -84); q.lineTo(15, -34); q.lineTo(13, -6); q.lineTo(6, -30); q.closePath(); q.fill(); q.fillStyle = col; }
+  else if (type === 'marques') { for (const x of [-1, 1]) { q.beginPath(); q.arc(x * 7, -96, 5, 0, 7); q.arc(x * 9, -89, 4.8, 0, 7); q.arc(x * 9, -82, 4.3, 0, 7); q.fill(); } q.beginPath(); q.arc(0, -97, 8, Math.PI, 0); q.fill(); q.beginPath(); q.moveTo(-16, -52); q.lineTo(-27, -20); q.lineTo(-12, -26); q.closePath(); q.moveTo(16, -52); q.lineTo(27, -20); q.lineTo(12, -26); q.closePath(); q.fill(); q.fillStyle = '#e8d4a2'; q.beginPath(); q.moveTo(-5, -83); q.lineTo(5, -83); q.lineTo(3, -74); q.lineTo(5, -68); q.lineTo(0, -71); q.lineTo(-5, -68); q.lineTo(-3, -74); q.closePath(); q.fill(); q.fillStyle = col; }
   else if (type === 'priest') { q.fillRect(-9, -100, 18, 4); q.fillRect(-6, -108, 12, 8); }
   // braços
   const a = o.arms || (o.prop ? 'hold' : 'down'); q.lineWidth = 6;

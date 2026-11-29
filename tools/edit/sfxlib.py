@@ -67,7 +67,7 @@ def riser(d=1.5):
 def crackle(d,dens=40):
     s=np.zeros(int(d*SR))
     for _ in range(int(d*dens)):
-        i=rng.integers(0,len(s)-400); k=tt(0.006+rng.random()*0.01)
+        i=rng.integers(0,len(s)-400); k=tt(0.006+rng.random()*0.01)[:len(s)-i]   # o estalido nao passa do fim do som
         s[i:i+len(k)]+=rng.standard_normal(len(k))*np.exp(-k*400)*(0.2+rng.random()*0.8)
     return hp(s,800)*0.8
 def pop(g=1):

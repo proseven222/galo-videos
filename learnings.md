@@ -35,7 +35,7 @@ Atualizado em 2026-11-24. Cada regra vem de dados vistos em páginas abertas (fo
 ## Regras promovidas, fundidas ou arquivadas (as referências antigas a R6, R7 e R8 continuam válidas)
 - R6 (25/11/2026): PROMOVIDA para o RUNBOOK (secção 3.4, fotogramas 0,0 s e 0,1 s) — correção técnica já no código. Texto original: Antes, o flash do frame 0 era brilho +0,3 e o título do gancho só aparecia a partir de ~0,1 s: os primeiros 100–200 ms eram um ecrã creme vazio (visto no vídeo 4 e na pré-visualização do TikTok). Agora o flash do frame 0 é +0,07 e o título está visível desde o frame 0 (só faz pop de escala). Verificação obrigatória: extrair fotogramas em 0,0 s e 0,1 s e confirmar que o título do gancho se lê; se o frame 0 estiver claro/vazio, não publicar.
 - R7 (25/11/2026): FUNDIDA em R1 (acima) e já presente no RUNBOOK 3.3.
-- R8 (25/11/2026; ajustada a 29/11 para `thumbnailOffset:800`, capa só com o título e o objeto): PROMOVIDA para o RUNBOOK (secção 4, `thumbnailOffset:2000` no `create_post`) — parâmetro operacional. Texto original: No `create_post` do Buffer pôr `assets:[{video:{url, metadata:{thumbnailOffset:2000}}}]` (ms) para a capa mostrar o título do gancho e o ícone, em vez do primeiro frame.
+- R8 (25/11/2026; ajustada a 29/11 para `thumbnailOffset:800`, capa só com o título e o objeto): PROMOVIDA para o RUNBOOK (secção 4, `thumbnailOffset` no `create_post`; valor atual 800) — parâmetro operacional. Texto original: No `create_post` do Buffer pôr `assets:[{video:{url, metadata:{thumbnailOffset:2000}}}]` (ms) para a capa mostrar o título do gancho e o ícone, em vez do primeiro frame.
 
 ## Auditorias semanais
 ### 2026-11-24 (terça, execução da missão semanal)

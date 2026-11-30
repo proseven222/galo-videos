@@ -1,6 +1,6 @@
 {
- "next_video": 16,
- "next_publish_date": "2026-12-02",
+ "next_video": 17,
+ "next_publish_date": "2026-12-03",
  "timezone": "Europe/Lisbon",
  "publish_time": "18:00",
  "buffer_channel_id": "6b059f178541f09ecb8a802e",
@@ -68,6 +68,15 @@
    "hook_text": "TERREMOTO, TSUNAMI / E DEPOIS FOGO?",
    "file": "videos/galo_lisboa_terremoto_v15.mp4",
    "note": "R1-R5 + abertura 3.1.1 OK (abertura antiga, teste do corte da data); selo LISBOA 1755; 24 planos (média 2,2 s, máx. 3,9 s); onda gigante na reviravolta ('tsunami', 15,4 s); dark + tremor/onda/fogo; 53,6 s, -1,5 dBTP, 63 MB; corrigido bug do crackle em sfxlib.py"
+  },
+  {
+   "video": 16,
+   "date": "2026-12-02",
+   "post_id": "6b0d54866ff365c0336e8e5d",
+   "hook_style": "B-contador (afirmação + contador)",
+   "hook_text": "CINCO NAVIOS / SÓ UM VOLTOU",
+   "file": "videos/galo_magalhaes_elcano_v16.mp4",
+   "note": "brief de 29/11 + abertura v2 (1.º vídeo, ABERTURA OK); contador até 270, ponte QUANTOS HOMENS VOLTARAM?; 24 planos (média 2,3 s, máx. 3,9 s); reviravolta em 'morreu' (28,0 s); mystic + ondas + coração; 55,2 s, -1,5 dBTP, 64 MB"
   }
  ],
  "errors": [

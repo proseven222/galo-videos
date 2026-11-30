@@ -85,6 +85,13 @@ Objetivo: mais retenção aos 3 s. Nos vídeos anteriores havia ~0,5–0,9 s sem
 - Ver os fotogramas aos 0,0, 2,5, 3,1, 3,4, 4,2 e 5,0 s: título sem tapar a "coisa" nem o galo, sem instante sem texto aos 3 s, pergunta legível.
 - O `check_abertura.py` verifica isto tudo e reprova um vídeo ≥16 sem `"abertura": 2`. O v15 (teste do corte da data) fica com a abertura antiga.
 
+### 3.1.3 Título sem desfecho (aprovado pelo João a 30/11/2026; **do vídeo 17 em diante**)
+- O **título do gancho** e o **selo** nunca respondem à pergunta do gancho nem mostram o desfecho ou a revelação que a narração só entrega mais à frente. Não vale "pergunta + resposta" no ecrã. Exemplo errado (v13): "COROADA JÁ MORTA? / NÃO HÁ FONTES"; certo: ficar só pela pergunta, sem a resposta.
+- Continua a nomear a "coisa" em palavras simples (R7) e a usar só factos da narração (um facto de partida, por exemplo um ano ou um local, pode ir no selo desde que não revele o fim). Se a frase 1 da narração já disser o desfecho, o título e o selo não o repetem.
+- **Prevalece** sobre "título = 1.ª frase" (estilo A) e sobre "o título e as primeiras palavras dizem o mesmo" (R1/R7) quando isso levasse a revelar o fim. Narração, legendas e descrição não mudam.
+- Aplica-se também a `bridge` e `counter` (a ponte já exigia não dar a resposta, ver 3.1.2). Conferir à vista antes do render: o `check_abertura.py` não consegue avaliar isto.
+- Não mexe nos vídeos até ao v16. Avaliar pela percentagem aos 0:03, com as métricas das 24 h.
+
 ### 3.2 Render (cerca de 4–6 minutos)
 ```
 cd /home/claude/kit && rm -f out/doneNN.txt && ./renderv.sh NN      # gera out/videoNN_silent.mp4
@@ -94,8 +101,8 @@ Não imprimir os logs de render com `tail` (usam `\r`); verificar com `ls out/do
 
 ### 3.3 Configuração de edição `$W/config.json`
 ```
-{"hook":["LINHA 1","LINHA 2 (âmbar)"],          // título do gancho, 2 linhas, MAIÚSCULAS, forte/polémico/criativo
- "stamp":["SELO L1","SELO L2"],                  // selo âmbar a partir de 1,45 s: facto verificável da narração
+{"hook":["LINHA 1","LINHA 2 (âmbar)"],          // título do gancho, 2 linhas, MAIÚSCULAS, forte/polémico/criativo; sem resposta nem desfecho (3.1.3)
+ "stamp":["SELO L1","SELO L2"],                  // selo âmbar a partir de 1,45 s: facto verificável da narração que não revele o desfecho (3.1.3)
  "abertura":2,                                    // obrigatório do v16 em diante (3.1.2)
  "bridge":{"text":"PERGUNTA\nEM GRANDE"},         // ponte dos 3 s: 2 linhas, 18 caracteres no máximo cada
  "counter":{"to":461,"label":"SOLDADOS · 1859"}, // opcional: contador que sobe no gancho (só se houver um número forte na narração)

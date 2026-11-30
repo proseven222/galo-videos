@@ -84,3 +84,5 @@ if erros:
         print(' -', e)
     sys.exit(1)
 print('ABERTURA OK (confirmar à vista: a "coisa" da história é o objeto central desde 0,0 s)')
+if numero is None or numero >= 17:
+    print('CONFIRMAR TAMBÉM (RUNBOOK 3.1.3): título, selo, ponte e contador não dão a resposta nem o desfecho do gancho')

@@ -1,0 +1,43 @@
+{
+ "abertura": 2,
+ "hook": ["CINCO NAVIOS", "SÓ UM VOLTOU"],
+ "counter": {"to": 270, "label": "CERCA DE 270 HOMENS"},
+ "bridge": {"text": "QUANTOS HOMENS\nVOLTARAM?"},
+ "tags": [
+  {"at": {"word": "saem"}, "text": "PARTIDA\nDA ESPANHA", "dur": 2.2, "kind": "d"},
+  {"at": {"word": "navegador"}, "text": "UM PORTUGUÊS\nPELA ESPANHA", "dur": 2.3, "kind": "d"},
+  {"at": {"word": "abril"}, "text": "O COMANDANTE\nNÃO VAI VOLTAR", "dur": 2.4, "kind": "t"},
+  {"at": {"word": "morreu"}, "text": "MAGALHÃES\nMORRE", "dur": 2.3, "kind": "p"},
+  {"at": {"word": "assumiu"}, "text": "ELCANO ASSUME\nO VICTORIA", "dur": 2.2, "kind": "d"},
+  {"at": {"word": "18"}, "text": "NO VICTORIA,\nSÓ 18 HOMENS", "dur": 2.3, "kind": "p"},
+  {"at": {"word": "primeira"}, "text": "VOLTA AO\nMUNDO", "dur": 2.0, "kind": "d"}
+ ],
+ "versus": [
+  {"at": {"word": "Magalhães", "nth": 2}, "text": "MAGALHÃES?", "x": 320},
+  {"at": {"word": "Elcano?"}, "text": "ELCANO?", "x": 780}
+ ],
+ "versus_end": {"word": "Siga"},
+ "keywords": ["navios", "voltou", "espanha", "magalhães", "especiarias", "fome", "escorbuto", "motins", "morreu", "filipinas", "elcano", "victoria", "áfrica", "18", "mundo", "mérito"],
+ "alert_words": ["fome", "escorbuto", "motins", "morreu"],
+ "sfx": [
+  {"at": 1.95, "kind": "splash", "gain": 0.3},
+  {"at": 3.65, "kind": "belllo", "gain": 0.35},
+  {"at": 6.5, "kind": "splash", "gain": 0.35},
+  {"at": 19.74, "kind": "chime", "gain": 0.35},
+  {"at": 23.8, "kind": "thunder", "gain": 0.35},
+  {"at": 24.1, "kind": "riser", "gain": 0.5},
+  {"at": 27.97, "kind": "stab", "gain": 0.65},
+  {"at": 28.1, "kind": "splash", "gain": 0.35},
+  {"at": 35.4, "kind": "splash", "gain": 0.3},
+  {"at": 41.9, "kind": "belllo", "gain": 0.4},
+  {"at": 43.42, "kind": "chime", "gain": 0.65}
+ ],
+ "loops": [
+  {"kind": "splash", "from": 16.9, "to": 20.6, "every": 1.2, "gain": 0.22},
+  {"kind": "heartbeat", "from": 21.1, "to": 24.5, "every": 0.8, "accel": 0.9, "min": 0.42, "gain": 0.38}
+ ],
+ "drums": [{"from": 25.2, "to": 27.5}],
+ "music": "mystic",
+ "punch_gap": 2.0,
+ "loop_end": true
+}

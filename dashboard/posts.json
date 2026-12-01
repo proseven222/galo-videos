@@ -80,7 +80,7 @@
    "video": 14,
    "date": "2026-11-30",
    "time": "18:00",
-   "status": "scheduled",
+   "status": "published",
    "title": "Viriato, o lusitano traído (c. 139 a.C.)",
    "tiktokTitle": "🗡️ Morto pelos próprios companheiros? Viriato",
    "hookStyle": "A · Pergunta chocante",
@@ -119,6 +119,21 @@
    "bufferPostId": "6b0d54866ff365c0336e8e5d",
    "duration": 55,
    "description": "⛵ Cinco navios partiram. Só um voltou.\n\nEm 1519, cinco navios saem da Espanha com cerca de 270 homens. Foram anos de fome, escorbuto e motins, e Fernão de Magalhães morreu em combate nas Filipinas.\n\nDe quem é o mérito: de Magalhães ou de Elcano? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#magalhaes #elcano #historia\n\n⚠️ Vídeo feito com IA."
+  },
+  {
+   "id": "v17",
+   "video": 17,
+   "date": "2026-12-03",
+   "time": "18:00",
+   "status": "scheduled",
+   "title": "O Tratado de Tordesilhas (1494)",
+   "tiktokTitle": "Uma linha dividiu o mundo 🌍",
+   "hookStyle": "A · Pergunta chocante (abertura v2)",
+   "hookText": "UMA LINHA DIVIDIU O MUNDO? · DE QUE LADO FICOU O BRASIL?",
+   "videoUrl": "https://raw.githubusercontent.com/proseven222/galo-videos/main/videos/galo_tordesilhas_v17.mp4",
+   "bufferPostId": "6b0ea60ace33e0c8b19e2515",
+   "duration": 58,
+   "description": "🌍 Dois países dividiram o mundo com uma linha.\n\nO Tratado de Tordesilhas, em 1494: nas terras novas fora da Europa, o leste ficava para Portugal e o oeste para Castela. Mas ninguém definiu bem o tamanho de uma légua.\n\nVocê acha que era justo? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#tordesilhas #historiadobrasil #historia\n\n⚠️ Vídeo feito com IA."
   }
  ]
 }

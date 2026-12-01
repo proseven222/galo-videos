@@ -1,0 +1,195 @@
+{
+ "abertura": 2,
+ "hook": [
+  "UMA LINHA",
+  "DIVIDIU O MUNDO?"
+ ],
+ "bridge": {
+  "text": "DE QUE LADO\nFICOU O BRASIL?"
+ },
+ "tags": [
+  {
+   "at": {
+    "word": "Tratado"
+   },
+   "text": "TRATADO DE\nTORDESILHAS",
+   "dur": 2.4,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "leste"
+   },
+   "text": "LESTE:\nPORTUGAL",
+   "dur": 2.2,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "oeste,"
+   },
+   "text": "OESTE:\nCASTELA",
+   "dur": 1.5,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "Cabo"
+   },
+   "text": "HAVIA UM\nPROBLEMA...",
+   "dur": 1.5,
+   "kind": "t"
+  },
+  {
+   "at": {
+    "word": "ninguém"
+   },
+   "text": "LÉGUA SEM\nTAMANHO CERTO",
+   "dur": 2.5,
+   "kind": "p"
+  },
+  {
+   "at": {
+    "word": "costa"
+   },
+   "text": "COSTA LESTE:\nPORTUGUESA",
+   "dur": 2.4,
+   "kind": "p"
+  },
+  {
+   "at": {
+    "word": "rei"
+   },
+   "text": "A RESPOSTA\nDA FRANÇA",
+   "dur": 2.2,
+   "kind": "t"
+  }
+ ],
+ "versus": [
+  {
+   "at": {
+    "word": "justo?"
+   },
+   "text": "JUSTO?",
+   "x": 320
+  },
+  {
+   "at": {
+    "word": "justo?",
+    "off": 0.45
+   },
+   "text": "INJUSTO?",
+   "x": 770
+  }
+ ],
+ "versus_end": {
+  "word": "Siga"
+ },
+ "keywords": [
+  "mundo",
+  "linha",
+  "Portugal",
+  "Castela",
+  "Tratado",
+  "Tordesilhas",
+  "divididas",
+  "leste",
+  "oeste",
+  "370",
+  "ninguém",
+  "légua",
+  "Papa",
+  "negociar",
+  "Brasil",
+  "acaso",
+  "dúvidas",
+  "Sol",
+  "justo"
+ ],
+ "alert_words": [
+  "dividiram",
+  "ninguém",
+  "dúvidas"
+ ],
+ "sfx": [
+  {
+   "at": 0.06,
+   "kind": "rustle",
+   "gain": 0.45
+  },
+  {
+   "at": 1.45,
+   "kind": "crack",
+   "gain": 0.35
+  },
+  {
+   "at": 8.58,
+   "kind": "press",
+   "gain": 0.45
+  },
+  {
+   "at": 11.0,
+   "kind": "rustle",
+   "gain": 0.35
+  },
+  {
+   "at": 22.35,
+   "kind": "riser",
+   "gain": 0.5
+  },
+  {
+   "at": 25.11,
+   "kind": "stab",
+   "gain": 0.65
+  },
+  {
+   "at": 28.7,
+   "kind": "belllo",
+   "gain": 0.35
+  },
+  {
+   "at": 33.45,
+   "kind": "rustle",
+   "gain": 0.35
+  },
+  {
+   "at": 35.35,
+   "kind": "splash",
+   "gain": 0.35
+  },
+  {
+   "at": 38.49,
+   "kind": "chime",
+   "gain": 0.65
+  },
+  {
+   "at": 44.52,
+   "kind": "riser",
+   "gain": 0.45
+  },
+  {
+   "at": 48.15,
+   "kind": "bellhi",
+   "gain": 0.3
+  },
+  {
+   "at": 54.2,
+   "kind": "gavel",
+   "gain": 0.35
+  }
+ ],
+ "loops": [
+  {
+   "kind": "step",
+   "from": 20.2,
+   "to": 24.5,
+   "every": 0.7,
+   "accel": 0.9,
+   "min": 0.3,
+   "gain": 0.35
+  }
+ ],
+ "music": "warm",
+ "punch_gap": 2.0,
+ "loop_end": true
+}

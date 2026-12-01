@@ -5,14 +5,21 @@ const LAND = {
   africa: [[.10,.20],[.40,.12],[.62,.18],[.74,.34],[.92,.40],[.80,.60],[.66,.78],[.58,.94],[.44,.90],[.34,.68],[.18,.54],[.06,.38]],
   island: [[.20,.40],[.34,.22],[.58,.20],[.78,.34],[.84,.56],[.64,.76],[.40,.80],[.24,.64]],
   america: [[.34,.08],[.62,.14],[.78,.30],[.70,.48],[.58,.58],[.66,.72],[.56,.92],[.44,.86],[.40,.64],[.28,.50],[.22,.30]],
+  southamerica: [[.20,.08],[.40,.03],[.56,.12],[.68,.17],[.82,.22],[.98,.31],[.91,.45],[.79,.53],[.72,.65],[.57,.73],[.50,.86],[.42,.98],[.35,.85],[.33,.66],[.25,.52],[.11,.40],[.05,.27],[.12,.15]],
   asia: [[.06,.30],[.30,.12],[.60,.10],[.92,.24],[.96,.52],[.80,.70],[.60,.64],[.46,.82],[.34,.62],[.14,.56]],
 };
 function landPoly(q, name, x, y, w, h, seed) { const P = LAND[name] || LAND.island, r = R(seed); q.beginPath(); P.forEach(([a, b], i) => { const px = x + a * w + (r() - .5) * 14, py = y + b * h + (r() - .5) * 14; i ? q.lineTo(px, py) : q.moveTo(px, py); }); q.closePath(); }
 function T_map(p, f, n, cx) {
   const u = f / n, sd = p.seed || 4; vgrad(g, -700, H + 700, [[0, '#ece0b8'], [1, '#e2d2a2']], -600, W + 1200);
   g.save(); g.strokeStyle = 'rgba(80,60,30,.35)'; g.lineWidth = 2; g.setLineDash([10, 12]); for (let i = 0; i < 9; i++) { g.beginPath(); g.moveTo(-200 - cx * .3, 200 + i * 220); g.quadraticCurveTo(540, 160 + i * 220 + (i % 2 ? 60 : -60), 1300 - cx * .3, 200 + i * 220); g.stroke(); } g.restore();
-  for (const [i, L] of (p.land || [{ n: 'island' }]).entries()) { const x = L.x * W - cx * .5, y = L.y * H, w = L.w * W, h = (L.h || L.w * 1.2) * W; landPoly(g, L.n, x, y, w, h, sd + i * 3); g.fillStyle = L.dark ? '#7a6238' : '#b49c62'; g.fill(); g.strokeStyle = '#1b0f06'; g.lineWidth = 7; g.lineJoin = 'round'; g.stroke(); g.save(); g.clip(); g.strokeStyle = 'rgba(40,26,10,.35)'; g.lineWidth = 2; for (let k = 0; k < 24; k++) { g.beginPath(); g.moveTo(x - 50, y + k * h / 20); g.lineTo(x + w + 50, y + k * h / 20 - 60); g.stroke(); } g.restore(); }
+  for (const [i, L] of (p.land || [{ n: 'island' }]).entries()) { const x = L.x * W - cx * .5, y = L.y * H, w = L.w * W, h = (L.h || L.w * 1.2) * W; landPoly(g, L.n, x, y, w, h, sd + i * 3); g.fillStyle = L.dark ? '#7a6238' : '#b49c62'; g.fill(); g.strokeStyle = '#1b0f06'; g.lineWidth = 7; g.lineJoin = 'round'; g.stroke(); g.save(); g.clip(); g.strokeStyle = 'rgba(40,26,10,.35)'; g.lineWidth = 2; for (let k = 0; k < 24; k++) { g.beginPath(); g.moveTo(x - 50, y + k * h / 20); g.lineTo(x + w + 50, y + k * h / 20 - 60); g.stroke(); } if (p.meridian && p.meridian[0].shade) { const m = p.meridian[0], mx = meridianX(m, u) * W - cx * .5; g.fillStyle = m.shadeCol || 'rgba(35,16,4,.68)'; g.globalAlpha = clamp(u * 4); if (m.shade === 'east') g.fillRect(mx, -400, W + 800, H + 800); else g.fillRect(-800, -400, mx + 800, H + 800); g.globalAlpha = 1; } g.restore(); }
   for (const w of (p.waves || [])) { g.strokeStyle = '#5a4020'; g.lineWidth = 3; for (let k = 0; k < 5; k++) { g.beginPath(); g.moveTo(w[0] * W + k * 40 - cx * .5, w[1] * H + Math.sin(f * .05 + k) * 4); g.quadraticCurveTo(w[0] * W + k * 40 + 10 - cx * .5, w[1] * H - 12, w[0] * W + k * 40 + 20 - cx * .5, w[1] * H); g.stroke(); } }
+  // meridiano: linha vertical que se desenha de cima para baixo (e pode deslocar-se: "to")
+  for (const m of (p.meridian || [])) {
+    const x = meridianX(m, u) * W - cx * .5, y0 = (m.y0 != null ? m.y0 : .13) * H, y1 = (m.y1 != null ? m.y1 : .86) * H, k = m.drawn ? 1 : clamp((m.k0 || .12) + (1 - (m.k0 || .12)) * eOut(clamp((u - (m.t0 || 0)) / (m.dur || .45)))), yy = lerp(y0, y1, k);
+    g.save(); g.lineCap = 'round'; if (m.ghost) g.globalAlpha = .55; if (m.dash) g.setLineDash([30, 24]); if (!m.ghost) { g.strokeStyle = '#fff8dc'; g.lineWidth = 46; g.beginPath(); g.moveTo(x, y0); g.lineTo(x, yy); g.stroke(); } g.strokeStyle = m.col || '#000'; g.lineWidth = m.ghost ? 18 : 24; g.beginPath(); g.moveTo(x, y0); g.lineTo(x, yy); g.stroke(); g.restore();
+    if (k < 1) { glow(g, x, yy, 90, '255,214,130', .95, 'lighter'); g.fillStyle = '#fff2cc'; g.beginPath(); g.arc(x, yy, 14, 0, 7); g.fill(); }
+  }
   // rotas
   for (const rt of (p.routes || [])) {
     const pts = rt.pts.map(([a, b]) => [a * W - cx * .5, b * H]), seg = pts.length - 1, prog = clamp((u - (rt.t0 || 0)) / (rt.dur || .7)), tot = prog * seg;
@@ -28,6 +35,7 @@ function T_map(p, f, n, cx) {
   for (const ic of (p.icons || [])) icon(g, ic.n, ic.x * W - cx * .5, ic.y * H + Math.sin(f * .05) * 6, ic.s || 1, f);
   motes(g, f, 3, 30, cx, .5, 'rgba(120,90,50,A)');
 }
+function meridianX(m, u) { return m.to == null ? m.x : lerp(m.x, m.to, eIO(clamp((u - (m.t1 || .2)) / (m.dur2 || .55)))); }
 // ── interior ──
 function T_interior(p, f, n, cx) {
   const k = p.kind || 'council', sd = p.seed || 6, tod = p.tod || 'night', dim = tod === 'day' ? 1 : .6, hz = 1020;

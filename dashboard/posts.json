@@ -95,7 +95,7 @@
    "video": 15,
    "date": "2026-12-01",
    "time": "18:00",
-   "status": "scheduled",
+   "status": "published",
    "title": "O Terramoto de Lisboa (1755)",
    "tiktokTitle": "🌊 Terremoto, tsunami e fogo em Lisboa",
    "hookStyle": "A · Pergunta chocante",
@@ -134,6 +134,21 @@
    "bufferPostId": "6b0ea60ace33e0c8b19e2515",
    "duration": 58,
    "description": "🌍 Dois países dividiram o mundo com uma linha.\n\nO Tratado de Tordesilhas, em 1494: nas terras novas fora da Europa, o leste ficava para Portugal e o oeste para Castela. Mas ninguém definiu bem o tamanho de uma légua.\n\nVocê acha que era justo? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#tordesilhas #historiadobrasil #historia\n\n⚠️ Vídeo feito com IA."
+  },
+  {
+   "id": "v18",
+   "video": 18,
+   "date": "2026-12-04",
+   "time": "18:00",
+   "status": "scheduled",
+   "title": "Bartolomeu Dias e o Cabo das Tormentas (1488)",
+   "tiktokTitle": "🌪️ O Cabo das Tormentas mudou de nome",
+   "hookStyle": "A · Pergunta chocante (abertura v2)",
+   "hookText": "QUEM REBATIZOU O CABO DAS TORMENTAS? · COM QUE NOME ELE FICOU?",
+   "videoUrl": "https://raw.githubusercontent.com/proseven222/galo-videos/main/videos/galo_cabo_boa_esperanca_v18.mp4",
+   "bufferPostId": "6b0ff52f7118f0758985aeb7",
+   "duration": 60,
+   "description": "🌪️ Diz a tradição que este cabo se chamava Cabo das Tormentas. Quem mudou o nome?\n\nEm 1488, o navegador português Bartolomeu Dias foi o primeiro europeu a contornar o sul da África. Depois, o rei Dom João Segundo rebatizou o cabo de Cabo da Boa Esperança. Quase todos os documentos da viagem desapareceram no terremoto de 1755.\n\nO que mais se perdeu? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#bartolomeudias #caboboaesperanca #historia\n\n⚠️ Vídeo feito com IA."
   }
  ]
 }

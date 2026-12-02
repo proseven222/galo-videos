@@ -1,0 +1,164 @@
+{
+ "abertura": 2,
+ "hook": [
+  "QUEM REBATIZOU",
+  "O CABO DAS TORMENTAS?"
+ ],
+ "bridge": {
+  "text": "COM QUE NOME\nELE FICOU?"
+ },
+ "tags": [
+  {
+   "at": {
+    "word": "Bartolomeu"
+   },
+   "text": "BARTOLOMEU\nDIAS",
+   "dur": 1.35,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "primeiro"
+   },
+   "text": "PRIMEIRO EUROPEU\nNO SUL DA ÁFRICA",
+   "dur": 2.3,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "Boa"
+   },
+   "text": "CABO DA\nBOA ESPERANÇA",
+   "dur": 2.4,
+   "kind": "p"
+  },
+  {
+   "at": {
+    "word": "Dias",
+    "nth": 1
+   },
+   "text": "MAS A HISTÓRIA\nNÃO ACABA AÍ...",
+   "dur": 1.5,
+   "kind": "t"
+  },
+  {
+   "at": {
+    "word": "morreu"
+   },
+   "text": "MORREU NUMA\nTEMPESTADE",
+   "dur": 2.4,
+   "kind": "p"
+  },
+  {
+   "at": {
+    "word": "desapareceram"
+   },
+   "text": "QUASE TUDO\nDESAPARECEU",
+   "dur": 1.6,
+   "kind": "p"
+  },
+  {
+   "at": {
+    "word": "1755."
+   },
+   "text": "TERREMOTO\nDE 1755",
+   "dur": 2.0,
+   "kind": "d"
+  }
+ ],
+ "keywords": [
+  "Tormentas",
+  "Bartolomeu",
+  "Dias",
+  "primeiro",
+  "Esperança",
+  "rei",
+  "Oriente",
+  "tripulação",
+  "mantimentos",
+  "unânimes",
+  "morreu",
+  "tempestade",
+  "Cabral",
+  "documentos",
+  "terremoto",
+  "perdeu"
+ ],
+ "alert_words": [
+  "Tormentas",
+  "tempestuoso",
+  "morreu",
+  "desapareceram"
+ ],
+ "sfx": [
+  {
+   "at": 0.06,
+   "kind": "thunder",
+   "gain": 0.45
+  },
+  {
+   "at": 1.45,
+   "kind": "crack",
+   "gain": 0.35
+  },
+  {
+   "at": 11.6,
+   "kind": "splash",
+   "gain": 0.35
+  },
+  {
+   "at": 14.3,
+   "kind": "rain",
+   "gain": 0.3
+  },
+  {
+   "at": 15.2,
+   "kind": "thunder",
+   "gain": 0.4
+  },
+  {
+   "at": 17.9,
+   "kind": "thunder",
+   "gain": 0.4
+  },
+  {
+   "at": 23.18,
+   "kind": "chime",
+   "gain": 0.65
+  },
+  {
+   "at": 38.68,
+   "kind": "riser",
+   "gain": 0.45
+  },
+  {
+   "at": 43.11,
+   "kind": "stab",
+   "gain": 0.65
+  },
+  {
+   "at": 50.87,
+   "kind": "stab",
+   "gain": 0.65
+  },
+  {
+   "at": 52.5,
+   "kind": "rumble",
+   "gain": 0.4
+  }
+ ],
+ "loops": [
+  {
+   "kind": "bubbles",
+   "from": 43.3,
+   "to": 45.6,
+   "every": 0.6,
+   "accel": 0.9,
+   "min": 0.3,
+   "gain": 0.3
+  }
+ ],
+ "music": "dark",
+ "punch_gap": 2.0,
+ "loop_end": true
+}

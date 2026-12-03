@@ -1,0 +1,33 @@
+{"abertura":2,
+ "hook":["UM OCEANO","TRÊS AVIÕES"],
+ "counter":{"to":8000,"label":"KM ATÉ O RIO"},
+ "bridge":{"text":"QUANTO TEMPO\nDUROU A VIAGEM?"},
+ "tags":[
+  {"at":{"word":"Sacadura"},"text":"GAGO COUTINHO E\nSACADURA CABRAL","dur":1.9,"kind":"d"},
+  {"at":{"word":"primeira"},"text":"PRIMEIRA TRAVESSIA\nDO ATLÂNTICO SUL","dur":2.3,"kind":"d"},
+  {"at":{"word":"viagem"},"text":"MAS ALGO\nDEU ERRADO...","dur":1.5,"kind":"t"},
+  {"at":{"word":"acidentes"},"text":"DOIS ACIDENTES\nNO OCEANO","dur":2.2,"kind":"p"},
+  {"at":{"word":"Fernando"},"text":"FERNANDO\nDE NORONHA","dur":1.8,"kind":"d"},
+  {"at":{"word":"Santa"},"text":"SANTA CRUZ\nCHEGA AO RIO","dur":2.2,"kind":"p"},
+  {"at":{"word":"Quase"},"text":"QUASE 3 MESES\nDE VIAGEM","dur":2.2,"kind":"p"}
+ ],
+ "keywords":["Atlântico","aviões","Gago","Sacadura","decolam","centenário","primeira","instrumentos","errado","acidentes","Trocaram","esperando","Noronha","Santa","amerrissou","oito","meses"],
+ "alert_words":["errado","acidentes"],
+ "sfx":[
+  {"at":0.06,"kind":"rumble","gain":0.35},
+  {"at":1.45,"kind":"pop","gain":0.3},
+  {"at":23.17,"kind":"riser","gain":0.45},
+  {"at":24.3,"kind":"thunder","gain":0.35},
+  {"at":26.55,"kind":"stab","gain":0.65},
+  {"at":27.2,"kind":"splash","gain":0.45},
+  {"at":35.77,"kind":"chime","gain":0.6},
+  {"at":36.5,"kind":"splash","gain":0.3},
+  {"at":41.03,"kind":"chime","gain":0.6}
+ ],
+ "loops":[
+  {"kind":"clack","from":9.0,"to":11.4,"every":0.3,"accel":0.88,"min":0.08,"gain":0.25},
+  {"kind":"heartbeat","from":30.3,"to":33.5,"every":0.8,"accel":0.95,"min":0.5,"gain":0.3}
+ ],
+ "music":"tense",
+ "punch_gap":2.0,
+ "loop_end":true}

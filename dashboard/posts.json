@@ -110,7 +110,7 @@
    "video": 16,
    "date": "2026-12-02",
    "time": "18:00",
-   "status": "scheduled",
+   "status": "published",
    "title": "A viagem de Magalhães e Elcano (1519–1522)",
    "tiktokTitle": "⛵ Cinco navios partiram, só um voltou",
    "hookStyle": "B · Afirmação + contador (abertura v2)",
@@ -149,6 +149,21 @@
    "bufferPostId": "6b0ff52f7118f0758985aeb7",
    "duration": 60,
    "description": "🌪️ Diz a tradição que este cabo se chamava Cabo das Tormentas. Quem mudou o nome?\n\nEm 1488, o navegador português Bartolomeu Dias foi o primeiro europeu a contornar o sul da África. Depois, o rei Dom João Segundo rebatizou o cabo de Cabo da Boa Esperança. Quase todos os documentos da viagem desapareceram no terremoto de 1755.\n\nO que mais se perdeu? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#bartolomeudias #caboboaesperanca #historia\n\n⚠️ Vídeo feito com IA."
+  },
+  {
+   "id": "v19",
+   "video": 19,
+   "date": "2026-12-05",
+   "time": "18:00",
+   "status": "scheduled",
+   "title": "Gago Coutinho e Sacadura Cabral cruzam o Atlântico Sul (1922)",
+   "tiktokTitle": "✈️ Um oceano, três aviões",
+   "hookStyle": "B · Afirmação + contador (abertura v2, título sem desfecho)",
+   "hookText": "UM OCEANO TRÊS AVIÕES · 8000 KM ATÉ O RIO · QUANTO TEMPO DUROU A VIAGEM?",
+   "videoUrl": "https://raw.githubusercontent.com/proseven222/galo-videos/main/videos/galo_gago_coutinho_v19.mp4",
+   "bufferPostId": "6b1147effef4679ca1033e20",
+   "duration": 50,
+   "description": "✈️ Um oceano, três aviões.\n\nEm 1922, Gago Coutinho e Sacadura Cabral decolam de Lisboa rumo ao Rio para a primeira travessia aérea do Atlântico Sul. Foram dois acidentes no oceano, dias esperando em Fernando de Noronha e mais de oito mil quilômetros.\n\nVocê já foi tão longe de casa? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#gagocoutinho #aviacao #historia\n\n⚠️ Vídeo feito com IA."
   }
  ]
 }

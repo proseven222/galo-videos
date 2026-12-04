@@ -125,7 +125,7 @@
    "video": 17,
    "date": "2026-12-03",
    "time": "18:00",
-   "status": "scheduled",
+   "status": "published",
    "title": "O Tratado de Tordesilhas (1494)",
    "tiktokTitle": "Uma linha dividiu o mundo 🌍",
    "hookStyle": "A · Pergunta chocante (abertura v2)",
@@ -164,6 +164,21 @@
    "bufferPostId": "6b1147effef4679ca1033e20",
    "duration": 50,
    "description": "✈️ Um oceano, três aviões.\n\nEm 1922, Gago Coutinho e Sacadura Cabral decolam de Lisboa rumo ao Rio para a primeira travessia aérea do Atlântico Sul. Foram dois acidentes no oceano, dias esperando em Fernando de Noronha e mais de oito mil quilômetros.\n\nVocê já foi tão longe de casa? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#gagocoutinho #aviacao #historia\n\n⚠️ Vídeo feito com IA."
+  },
+  {
+   "id": "v20",
+   "video": 20,
+   "date": "2026-12-06",
+   "time": "18:00",
+   "status": "scheduled",
+   "title": "Tratado de Alcanizes e a fronteira (1297)",
+   "tiktokTitle": "🗺️ A fronteira de Portugal já mudou de lugar?",
+   "hookStyle": "A-pergunta chocante",
+   "hookText": "A FRONTEIRA / JÁ MUDOU DE LUGAR?",
+   "videoUrl": "https://raw.githubusercontent.com/proseven222/galo-videos/main/videos/galo_alcanizes_fronteira_v20.mp4",
+   "bufferPostId": "6b129972a70c372f940c5f3f",
+   "duration": 52.9,
+   "description": "🗺️ A fronteira de Portugal tem séculos. E já mudou de lugar.\n\nEm 1297, em Alcanizes, o rei Dom Dinis assinou um tratado com Castela e Leão. Portugal ficou com terras como Campo Maior, Olivença e Ouguela. Mas Salvaterra do Minho foi perdida em 1643, durante a Guerra da Restauração.\n\nE há uma terra que ainda é disputada. Você sabe qual? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#alcanizes #fronteira #historia\n\n⚠️ Vídeo feito com IA."
   }
  ]
 }

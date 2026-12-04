@@ -1,0 +1,36 @@
+{
+ "abertura": 2,
+ "hook": ["A FRONTEIRA", "JÁ MUDOU DE LUGAR?"],
+ "bridge": {"text": "QUE TERRA\nPORTUGAL PERDEU?"},
+ "tags": [
+  {"at": {"word": "Alcanizes."}, "text": "ALCANIZES\n1297", "dur": 2.2, "kind": "d"},
+  {"at": {"word": "regente"}, "text": "A REGENTE\nMARIA DE MOLINA", "dur": 2.0, "kind": "d"},
+  {"at": {"word": "menor"}, "text": "O REI ERA\nMENOR DE IDADE", "dur": 1.9, "kind": "d"},
+  {"at": {"word": "Campo"}, "text": "CAMPO MAIOR\nOLIVENÇA · OUGUELA", "dur": 2.4, "kind": "d"},
+  {"at": {"word": "Aroche"}, "text": "AROCHE E ARACENA:\nCASTELA", "dur": 1.6, "kind": "d"},
+  {"at": {"word": "Mas"}, "text": "MAS NÃO\nFICOU ASSIM...", "dur": 1.5, "kind": "t"},
+  {"at": {"word": "Salvaterra"}, "text": "SALVATERRA DO MINHO:\nPERDIDA", "dur": 2.4, "kind": "p"},
+  {"at": {"word": "1864,"}, "text": "OUTRO TRATADO\n1864", "dur": 2.0, "kind": "d"},
+  {"at": {"word": "disputada."}, "text": "AINDA\nDISPUTADA", "dur": 1.6, "kind": "p"}
+ ],
+ "keywords": ["fronteira", "Portugal", "séculos", "mudou", "1297", "Alcanizes", "Dinis", "tratado", "regente", "menor", "limites", "Olivença", "Castela", "Aracena", "linha", "Salvaterra", "perdida", "1643", "Restauração", "1864", "Espanha", "disputada"],
+ "alert_words": ["perdida", "Guerra", "disputada."],
+ "sfx": [
+  {"at": 0.06, "kind": "rustle", "gain": 0.45},
+  {"at": 1.45, "kind": "thump", "gain": 0.45},
+  {"at": 2.74, "kind": "step", "gain": 0.4},
+  {"at": 9.64, "kind": "press", "gain": 0.45},
+  {"at": 23.60, "kind": "thump", "gain": 0.4},
+  {"at": 24.52, "kind": "thump", "gain": 0.4},
+  {"at": 25.31, "kind": "thump", "gain": 0.4},
+  {"at": 29.10, "kind": "riser", "gain": 0.5},
+  {"at": 32.79, "kind": "stab", "gain": 0.65},
+  {"at": 41.41, "kind": "gavel", "gain": 0.4},
+  {"at": 46.67, "kind": "chime", "gain": 0.6},
+  {"at": 48.10, "kind": "bellhi", "gain": 0.3}
+ ],
+ "drums": [{"from": 33.6, "to": 38.0}],
+ "music": "warm",
+ "punch_gap": 2.0,
+ "loop_end": true
+}

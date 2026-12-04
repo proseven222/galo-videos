@@ -92,6 +92,15 @@ Objetivo: mais retenção aos 3 s. Nos vídeos anteriores havia ~0,5–0,9 s sem
 - Aplica-se também a `bridge` e `counter` (a ponte já exigia não dar a resposta, ver 3.1.2). Conferir à vista antes do render: o `check_abertura.py` não consegue avaliar isto.
 - Não mexe nos vídeos até ao v16. Avaliar pela percentagem aos 0:03, com as métricas das 24 h.
 
+### 3.1.4 Fórmula do v17 (pedido do João a 04/12/2026: «compreende e tenta replicar»; **do vídeo 21 em diante**)
+Porquê: o v17 foi o único vídeo, além do v11, que o TikTok voltou a distribuir numa 2.ª vaga, na manhã seguinte e maior do que a 1.ª (1 195 visualizações; os outros pararam nas ~500 ao fim de ~5 h). O que o distinguiu no lote de teste (as primeiras ~500 pessoas, 95 % em Portugal): **tempo médio ≥ 11 s (≥ 19 %)**, **gostos ≥ 4 %** das visualizações e **comentários**. O v14 tinha 0:03 igual (49 %), mas perdia toda a gente depois dos 3 s (7,7 s, 2,7 % de gostos, 0 comentários) e não teve 2.ª vaga. Replicar o que levou a esses três sinais:
+1. **Título = pergunta curta sem resposta** (3.1.3) sobre a "coisa", estilo A por omissão. O teste de estilo de 3 em 3 vídeos continua, mas o estilo testado também respeita os pontos 1–4.
+2. **Ponte = pergunta concreta com resposta curta** (um lado, um nome, uma terra, quem, quanto) que toque o público português (Portugal, os portugueses, o Brasil) quando a narração o permitir, e cuja resposta a narração entregue antes da pergunta final. Ex.: v17 "DE QUE LADO / FICOU O BRASIL?", v20 "QUE TERRA / PORTUGAL PERDEU?".
+3. **Entre 3,5 e 10 s, nada de plano parado**: pelo menos 3 planos diferentes (figuras em ação, objeto do tema, bandeiras ou pessoas) e uma etiqueta que nomeie o tema em palavras simples assim que a voz o diz (v17: "TRATADO DE TORDESILHAS" aos ~6 s). Sem contador com rótulo nos primeiros 3 s, salvo se o número for a própria "coisa".
+4. **Fecho que dá vontade de comentar**: se a pergunta final da narração for de sim/não ou de opinião (justo?, herói?, acredita?), pôr as duas opções curtas no ecrã (`versus`, como "JUSTO?" / "INJUSTO?"); se for de conhecimento ("Você sabe qual?") ou aberta, uma etiqueta curta com a pergunta. Sempre antes do "Siga"; CTA, cocorico e flash intactos. A descrição acaba com a mesma pergunta + 👇.
+5. **Medir em cada execução** (Buffer, ~10–16 h depois de sair): tempo médio, % de gostos e comentários face ao alvo de 2.ª vaga (≥ 11 s, ≥ 4 %, ≥ 1 comentário) e registar em `learnings.md` se houve 2.ª vaga (visualizações a subir na manhã seguinte).
+Não muda: narração, PT-BR, hora 18:00 (a 2.ª vaga veio sozinha às 08h–11h do dia seguinte), hashtags (R4; o #historiadobrasil do v17 não trouxe Brasil: 0,8 %).
+
 ### 3.2 Render (cerca de 4–6 minutos)
 ```
 cd /home/claude/kit && rm -f out/doneNN.txt && ./renderv.sh NN      # gera out/videoNN_silent.mp4

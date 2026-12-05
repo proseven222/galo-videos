@@ -67,7 +67,8 @@ else:
 if PJ.get('bridge_t') and PJ.get('counter'): add(crack(1.0),PJ['bridge_t'],0.8); add(stab2(1.0),PJ['bridge_t'],0.6)
 # sons de mudança de plano (pedido do João a 05/12): fortes só no gancho (< 3,5 s); depois ficam baixos,
 # como ambiente, e usados menos vezes (sub-cortes: 1 em cada 2; zooms: 1 em cada 3)
-HOOKT=3.5; TR=lambda tm,g_hook,g_after: g_hook if tm<HOOKT else g_after
+HOOKT=3.5; AFTER=0.93   # 05/12: mais -7 % depois do gancho, a pedido do João
+TR=lambda tm,g_hook,g_after: g_hook if tm<HOOKT else g_after*AFTER
 for i,c in enumerate(CUTS):
     add(whoosh(0.7,True),c-0.45,TR(c,0.55,0.28),-0.4 if i%2 else 0.4); add(boom(0.8,100,40)*TR(c,0.55,0.22),c-0.02,1.0)
 for i,c in enumerate(PJ.get('subcuts',[])):          # mudanca de plano dentro da frase: sopro leve
@@ -77,7 +78,7 @@ if PJ.get('twist'):                                   # reviravolta: batida grav
     add(boom(1.4,90,30,5),PJ['twist']['t'],1.0)
 for i,p in enumerate(PJ['punch']):
     if i%3: continue
-    add(whoosh(0.35,True)*0.5,p-0.12,0.22,-0.3 if i%2 else 0.3)
+    add(whoosh(0.35,True)*0.5,p-0.12,0.22*AFTER,-0.3 if i%2 else 0.3)
 for s0,k in PJ['tags']:
     add(thump(0.5,85,0.8),s0,1); add(tick(1500,0.7),s0+0.02,1,0.0)
     if k=='t': add(riser(1.8),s0-0.2,0.5)

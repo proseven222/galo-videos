@@ -31,6 +31,27 @@ VIS_BASE = ("DESAFIO: no fim da L2, carimbo 'DESAFIO' com anel de tempo que se v
             "na L7, o anel completa, clarão e a resposta em grande; na L8, cartão 'AMANHÃ' com o ícone do próximo "
             "vídeo a entrar de lado. Cada frase com 2 planos ou mais e cada ícone com movimento (nunca parado mais de 1,5 s).")
 
+# Aplicado a 05/12 com o OK do João ("aplica tudo o que achares necessário"):
+# CLIMAX = imagem do 1.º frame (0,0 s): o momento mais forte da história, sem revelar a resposta (3.1.3).
+# LOOP = o último plano (por baixo do CTA) repete o enquadramento do 1.º, para a revisão parecer contínua.
+CLIMAX = {
+ 31: "zoom a sair de um olho de caveira para revelar a parede inteira de crânios",
+ 32: "morcego a voar direto para a câmara, asas a abrir o ecrã, estantes douradas atrás",
+ 33: "soldado sozinho na selva, espingarda erguida, calendário a rasgar-se atrás dele",
+ 34: "prensa a cuspir notas para a câmara, notas a cobrir o ecrã",
+ 35: "coroa a cair em câmara lenta na areia da batalha, nevoeiro a entrar",
+ 36: "quatro coroas a cair uma a uma em fila, com estrondo",
+ 37: "onda castanha gigante a erguer-se sobre a rua, a cair para a câmara",
+ 38: "carimbo a bater em grande sobre um passaporte, clarão",
+ 39: "cascos do cavalo a travar na ponta da rocha, pedras a cair para o mar",
+ 40: "frota a sair do Tejo com Lisboa a ficar para trás e a bandeira do Brasil ao fundo",
+}
+TESTE = {
+ 31: "TESTE imagem IA: o 1.º frame (clímax) é uma imagem realista gerada por IA, em estilo coerente com a marca; o resto com os desenhos habituais. Comparar 0:01 e 0:03 com a média do v32-v36.",
+ 37: "TESTE versão curta (~35 s): mesma fórmula, sem frases de contexto. Comparar % vista, conclusão e 2.ª vaga com os longos.",
+ 39: "TESTE versão curta (~33 s): idem.",
+}
+
 R = [
  dict(id=31, tema="Capela dos Ossos de Évora", tipo="Facto PT", selo=SELO_PT,
   lines=[
@@ -138,12 +159,12 @@ R = [
   lines=[
    "Uma onda gigante atravessou uma cidade... e não era de água.",
    "Desafio: a que velocidade vinha? Comenta antes do fim.",
-   "Boston, mil novecentos e dezenove. Rebenta um tanque com mais de oito milhões de litros de melaço.",
-   "Uma onda marrom de uns sete metros invade as ruas. [surprised] Um caminhão vai parar ao porto.",
-   "E o pior: [serious] com o frio, o melaço engrossa. Quem cai, fica preso.",
+   "Boston, mil novecentos e dezenove.",
+   "Rebenta um tanque com mais de oito milhões de litros de melaço.",
+   "[serious] Com o frio, o melaço engrossa. Quem cai, fica preso.",
    "Vinte e uma pessoas morreram.",
    "A resposta? [surprised] Uns cinquenta e seis quilômetros por hora. Mais rápido do que qualquer pessoa a correr.",
-   "Escapavas ou ficavas? Manda a quem acha que já viu todos os desastres. Amanhã: o português que desobedeceu a Salazar. " + CTA],
+   "Escapavas ou ficavas? Amanhã: o português que desobedeceu a Salazar. " + CTA],
   gancho=["UMA ONDA GIGANTE", "DE MELAÇO?"], ponte="A QUE VELOCIDADE\nVINHA?",
   resposta="L7: cerca de 56 km/h", twist="engrossa.", versus=["ESCAPAVAS?", "FICAVAS?"],
   desenhos="tanque a rachar com fissuras a correr, onda castanha a varrer o ecrã da esquerda para a direita, caminhão a voar e a cair na água, pessoa presa até à cintura, velocímetro a subir até 56 km/h ao lado de um corredor que fica para trás, nariz com ondas de cheiro",
@@ -170,14 +191,14 @@ R = [
 
  dict(id=39, tema="A lenda da Nazaré: o cavalo na beira do abismo", tipo="Lenda PT", selo=SELO_PT,
   lines=[
-   "Um cavaleiro galopava no nevoeiro... direto para um precipício. E se calhar tu já lá estiveste.",
+   "Um cavaleiro galopava no nevoeiro... direto para um precipício.",
    "Desafio: o que o salvou? Comenta antes do fim.",
-   "Diz a lenda que foi em mil cento e oitenta e dois, na Nazaré. Dom Fuas Roupinho caçava um veado.",
-   "Sobe um nevoeiro cerrado do mar. O veado corre para o penhasco. [whispers] E o cavalo vai atrás.",
-   "Mais um passo, e caíam os dois.",
+   "Nazaré, mil cento e oitenta e dois, diz a lenda.",
+   "Dom Fuas Roupinho persegue um veado no nevoeiro. [whispers] O veado corre para o penhasco.",
+   "Mais um passo, e o cavalo caía.",
    "Dom Fuas grita: [shouts] Nossa Senhora, ajuda-me!",
-   "A resposta? [surprised] O cavalo parou na pontinha da rocha. Ali nasceu a Capela da Memória, que ainda lá está.",
-   "Milagre ou lenda? Marca quem te levou à Nazaré. Amanhã: a capital de Portugal que foi parar ao Brasil. " + CTA],
+   "A resposta? [surprised] O cavalo parou na pontinha da rocha. A capela ainda lá está.",
+   "Milagre ou lenda? Amanhã: a capital de Portugal que foi parar ao Brasil. " + CTA],
   gancho=["UM CAVALO", "NA BEIRA DO ABISMO?"], ponte="O QUE SALVOU\nO CAVALEIRO?",
   resposta="L6-L7: Nossa Senhora / o cavalo parou", twist="parou.", versus=["MILAGRE?", "LENDA?"],
   desenhos="cavaleiro a galopar em direção à câmara, veado a saltar, nevoeiro a subir e a tapar o ecrã, câmara a mostrar a queda para o mar lá em baixo (vertigem), cascos a travar com pedras a cair, cavalo empinado na ponta da rocha, capela a surgir onde estava o nevoeiro",
@@ -212,7 +233,8 @@ for r in R:
     spoken = " ".join(clean_lines)
     f = FONTES[r["id"]]
     r2 = {k: v for k, v in r.items() if k not in ("lines", "extra")}
-    r2.update(estilo="A + desafio", som=SOM_BASE + " Específico: " + r["som"],
+    r2.update(climax=CLIMAX[r["id"]], loop="último plano igual ao enquadramento do 1.º frame", teste=TESTE.get(r["id"], ""),
+              estilo="A + desafio", som=SOM_BASE + " Específico: " + r["som"],
               desenhos=VIS_BASE + " Específico: " + r["desenhos"],
               fontes=f["fontes"], notas=(f["notas"] + (" " + r["extra"] if r["extra"] else "")).strip(),
               tts=tts, narr=narr, lines=clean_lines, chars_tts=len(tts), chars_falados=len(spoken),

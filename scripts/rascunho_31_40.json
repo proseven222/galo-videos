@@ -21,6 +21,9 @@
   "desenhos": "DESAFIO: no fim da L2, carimbo 'DESAFIO' com anel de tempo que se vai enchendo no canto até à resposta; na L7, o anel completa, clarão e a resposta em grande; na L8, cartão 'AMANHÃ' com o ícone do próximo vídeo a entrar de lado. Cada frase com 2 planos ou mais e cada ícone com movimento (nunca parado mais de 1,5 s). Específico: parede de caveiras que se vai preenchendo crânio a crânio (zoom lento), frade a empilhar ossos, cemitério a transbordar, vitrine a acender, contador 0 -> 5 000 na resposta, moldura da inscrição a iluminar-se letra a letra (sem letras legíveis)",
   "som": "DESAFIO: tique-taque a acelerar desde a pergunta do desafio até à L3 (clocktick, accel) e de novo, baixinho, nos 3 s antes de 'A resposta?'; corte da música 0,4 s antes de 'A resposta?' (silêncio) + riser + 'ding' (chime) na resposta; stab no twist; batimento cardíaco (heartbeat) por baixo de cada [whispers]; pop + sopro quando entra o cartão 'AMANHÃ'. Específico: sino grave, vento, sussurro na inscrição; música dark",
   "desc": "💀 Aposto que tu não aguentavas cinco minutos aqui dentro.\n\nNa Capela dos Ossos, em Évora, as paredes estão cobertas com os ossos de cerca de 5 mil pessoas. E à entrada há um aviso para ti.\n\nEntravas ou fugias? 👇 Marca o amigo que fugia primeiro.\n\nSiga para a próxima história improvável! 🐔\n\n#capeladosossos #evora #historia\n\n⚠️ Vídeo feito com IA.",
+  "climax": "zoom a sair de um olho de caveira para revelar a parede inteira de crânios",
+  "loop": "último plano igual ao enquadramento do 1.º frame",
+  "teste": "TESTE imagem IA: o 1.º frame (clímax) é uma imagem realista gerada por IA, em estilo coerente com a marca; o resto com os desenhos habituais. Comparar 0:01 e 0:03 com a média do v32-v36.",
   "estilo": "A + desafio",
   "fontes": [
    "https://en.wikipedia.org/wiki/Capela_dos_Ossos",
@@ -65,6 +68,9 @@
   "desenhos": "DESAFIO: no fim da L2, carimbo 'DESAFIO' com anel de tempo que se vai enchendo no canto até à resposta; na L7, o anel completa, clarão e a resposta em grande; na L8, cartão 'AMANHÃ' com o ícone do próximo vídeo a entrar de lado. Cada frase com 2 planos ou mais e cada ícone com movimento (nunca parado mais de 1,5 s). Específico: porta a fechar com estrondo e luz a apagar, olhos a acender atrás das estantes, revoada de morcegos pelo ecrã, mesa a ser coberta com couro (pano a cair), traça a roer um livro e a ser apanhada a meio, estantes douradas a brilhar",
   "som": "DESAFIO: tique-taque a acelerar desde a pergunta do desafio até à L3 (clocktick, accel) e de novo, baixinho, nos 3 s antes de 'A resposta?'; corte da música 0,4 s antes de 'A resposta?' (silêncio) + riser + 'ding' (chime) na resposta; stab no twist; batimento cardíaco (heartbeat) por baixo de cada [whispers]; pop + sopro quando entra o cartão 'AMANHÃ'. Específico: bater de asas em revoada, chiado curto, porta pesada, relógio à noite; música mystic",
   "desc": "🦇 Esta biblioteca em Portugal está cheia de morcegos. E ninguém os quer expulsar.\n\nNa Biblioteca Joanina, em Coimbra, eles saem à noite de trás das estantes. Por isso as mesas são cobertas com couro. Sabes porquê?\n\nGenial ou nojento? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#bibliotecajoanina #coimbra #historia\n\n⚠️ Vídeo feito com IA.",
+  "climax": "morcego a voar direto para a câmara, asas a abrir o ecrã, estantes douradas atrás",
+  "loop": "último plano igual ao enquadramento do 1.º frame",
+  "teste": "",
   "estilo": "A + desafio",
   "fontes": [
    "https://en.wikipedia.org/wiki/Biblioteca_Joanina",
@@ -110,6 +116,9 @@
   "desenhos": "DESAFIO: no fim da L2, carimbo 'DESAFIO' com anel de tempo que se vai enchendo no canto até à resposta; na L7, o anel completa, clarão e a resposta em grande; na L8, cartão 'AMANHÃ' com o ícone do próximo vídeo a entrar de lado. Cada frase com 2 planos ou mais e cada ícone com movimento (nunca parado mais de 1,5 s). Específico: soldado a sair do mato com a espingarda, panfletos a chover do céu, calendário a voar página a página de 1945 a 1974 (contador de anos), silhuetas dos companheiros a desaparecer uma a uma, viajante com mochila frente a frente, comandante de fato com livros, espada entregue em câmara lenta",
   "som": "DESAFIO: tique-taque a acelerar desde a pergunta do desafio até à L3 (clocktick, accel) e de novo, baixinho, nos 3 s antes de 'A resposta?'; corte da música 0,4 s antes de 'A resposta?' (silêncio) + riser + 'ding' (chime) na resposta; stab no twist; batimento cardíaco (heartbeat) por baixo de cada [whispers]; pop + sopro quando entra o cartão 'AMANHÃ'. Específico: selva (pássaros, insetos), papel a cair, tique-taque dos anos a acelerar; música tense",
   "desc": "⏳ Este soldado passou quase 30 anos numa guerra que já tinha acabado.\n\nHiroo Onoda recebeu ordem de nunca se render e ficou escondido na selva de uma ilha das Filipinas. Sabes quem o conseguiu tirar de lá?\n\nHerói ou teimoso? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#hiroonoda #segundaguerra #historia\n\n⚠️ Vídeo feito com IA.",
+  "climax": "soldado sozinho na selva, espingarda erguida, calendário a rasgar-se atrás dele",
+  "loop": "último plano igual ao enquadramento do 1.º frame",
+  "teste": "",
   "estilo": "A + desafio",
   "fontes": [
    "https://en.wikipedia.org/wiki/Hiroo_Onoda",
@@ -155,6 +164,9 @@
   "desenhos": "DESAFIO: no fim da L2, carimbo 'DESAFIO' com anel de tempo que se vai enchendo no canto até à resposta; na L7, o anel completa, clarão e a resposta em grande; na L8, cartão 'AMANHÃ' com o ícone do próximo vídeo a entrar de lado. Cada frase com 2 planos ou mais e cada ícone com movimento (nunca parado mais de 1,5 s). Específico: contrato a ser carimbado com força, prensa a cuspir notas em rajada, pilha de notas a crescer até sair do ecrã, contador 0 -> 200 000, fachada do banco novo a surgir, lupa a deslizar sobre duas notas iguais com X vermelho piscando (sem dígitos legíveis), algemas a fechar",
   "som": "DESAFIO: tique-taque a acelerar desde a pergunta do desafio até à L3 (clocktick, accel) e de novo, baixinho, nos 3 s antes de 'A resposta?'; corte da música 0,4 s antes de 'A resposta?' (silêncio) + riser + 'ding' (chime) na resposta; stab no twist; batimento cardíaco (heartbeat) por baixo de cada [whispers]; pop + sopro quando entra o cartão 'AMANHÃ'. Específico: prensa em loop, chuva de notas, caixa registadora, carimbo, algemas; música quirky",
   "desc": "💵 Um português enganou o Banco de Portugal com notas verdadeiras.\n\nEm 1925, Alves Reis falsificou contratos e mandou imprimir 200 mil notas de 500 escudos na gráfica oficial, em Londres. Sabes como o apanharam?\n\nGênio ou vigarista? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#alvesreis #bancodeportugal #historia\n\n⚠️ Vídeo feito com IA.",
+  "climax": "prensa a cuspir notas para a câmara, notas a cobrir o ecrã",
+  "loop": "último plano igual ao enquadramento do 1.º frame",
+  "teste": "",
   "estilo": "A + desafio",
   "fontes": [
    "https://en.wikipedia.org/wiki/Alves_dos_Reis",
@@ -200,6 +212,9 @@
   "desenhos": "DESAFIO: no fim da L2, carimbo 'DESAFIO' com anel de tempo que se vai enchendo no canto até à resposta; na L7, o anel completa, clarão e a resposta em grande; na L8, cartão 'AMANHÃ' com o ícone do próximo vídeo a entrar de lado. Cada frase com 2 planos ou mais e cada ícone com movimento (nunca parado mais de 1,5 s). Específico: rei jovem a galopar para a câmara, dois exércitos a crescer (barra pequena contra barra enorme), coroa a rolar e a cair na areia, caixão com ponto de interrogação a abanar, trono vazio, bandeira de Portugal a ser trocada pela de Espanha, silhueta a cavalo a surgir do nevoeiro; no fim, cartão 'PARTE 2 AMANHÃ'",
   "som": "DESAFIO: tique-taque a acelerar desde a pergunta do desafio até à L3 (clocktick, accel) e de novo, baixinho, nos 3 s antes de 'A resposta?'; corte da música 0,4 s antes de 'A resposta?' (silêncio) + riser + 'ding' (chime) na resposta; stab no twist; batimento cardíaco (heartbeat) por baixo de cada [whispers]; pop + sopro quando entra o cartão 'AMANHÃ'. Específico: tambores de guerra, espadas, vento no nevoeiro, relincho ao longe; música dark",
   "desc": "👑 Os portugueses passaram séculos à espera de um rei que desapareceu numa batalha.\n\nEm 1578, Dom Sebastião desapareceu em Alcácer Quibir e nunca se confirmou que o corpo era dele. Sabes quem ficou com o trono?\n\nMorreu ou fugiu? 👇 Parte 2 amanhã.\n\nSiga para a próxima história improvável! 🐔\n\n#domsebastiao #alcacerquibir #historia\n\n⚠️ Vídeo feito com IA.",
+  "climax": "coroa a cair em câmara lenta na areia da batalha, nevoeiro a entrar",
+  "loop": "último plano igual ao enquadramento do 1.º frame",
+  "teste": "",
   "estilo": "A + desafio",
   "fontes": [
    "https://en.wikipedia.org/wiki/Sebastian_of_Portugal",
@@ -245,6 +260,9 @@
   "desenhos": "DESAFIO: no fim da L2, carimbo 'DESAFIO' com anel de tempo que se vai enchendo no canto até à resposta; na L7, o anel completa, clarão e a resposta em grande; na L8, cartão 'AMANHÃ' com o ícone do próximo vídeo a entrar de lado. Cada frase com 2 planos ou mais e cada ícone com movimento (nunca parado mais de 1,5 s). Específico: quatro silhuetas com coroa lado a lado (cada uma acende quando é a sua vez), galé com remos a bater, porta de Lisboa, pastelaria com coroa em cima de um bolo, gôndola de Veneza a deslizar, contador de forcas 0 -> 3 na resposta, nevoeiro a voltar a encher o ecrã",
   "som": "DESAFIO: tique-taque a acelerar desde a pergunta do desafio até à L3 (clocktick, accel) e de novo, baixinho, nos 3 s antes de 'A resposta?'; corte da música 0,4 s antes de 'A resposta?' (silêncio) + riser + 'ding' (chime) na resposta; stab no twist; batimento cardíaco (heartbeat) por baixo de cada [whispers]; pop + sopro quando entra o cartão 'AMANHÃ'. Específico: martelo de juiz por cada falso rei, remos, sino; música tense",
   "desc": "👑 Pelo menos quatro homens juraram ser o rei de Portugal. Parte 2.\n\nDepois de Dom Sebastião desaparecer, apareceram falsos reis em Alcobaça, nos Açores, em Madrigal e em Veneza. Um deles era pasteleiro. Adivinhas quantos acabaram na forca?\n\nAcreditavas ou duvidavas? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#domsebastiao #sebastianismo #historia\n\n⚠️ Vídeo feito com IA.",
+  "climax": "quatro coroas a cair uma a uma em fila, com estrondo",
+  "loop": "último plano igual ao enquadramento do 1.º frame",
+  "teste": "",
   "estilo": "A + desafio",
   "fontes": [
    "https://en.wikipedia.org/wiki/Sebastian_of_Portugal",
@@ -290,6 +308,9 @@
   "desenhos": "DESAFIO: no fim da L2, carimbo 'DESAFIO' com anel de tempo que se vai enchendo no canto até à resposta; na L7, o anel completa, clarão e a resposta em grande; na L8, cartão 'AMANHÃ' com o ícone do próximo vídeo a entrar de lado. Cada frase com 2 planos ou mais e cada ícone com movimento (nunca parado mais de 1,5 s). Específico: tanque a rachar com fissuras a correr, onda castanha a varrer o ecrã da esquerda para a direita, caminhão a voar e a cair na água, pessoa presa até à cintura, velocímetro a subir até 56 km/h ao lado de um corredor que fica para trás, nariz com ondas de cheiro",
   "som": "DESAFIO: tique-taque a acelerar desde a pergunta do desafio até à L3 (clocktick, accel) e de novo, baixinho, nos 3 s antes de 'A resposta?'; corte da música 0,4 s antes de 'A resposta?' (silêncio) + riser + 'ding' (chime) na resposta; stab no twist; batimento cardíaco (heartbeat) por baixo de cada [whispers]; pop + sopro quando entra o cartão 'AMANHÃ'. Específico: rangido metálico a crescer, estrondo, onda, splash; música tense",
   "desc": "🌊 Uma onda gigante atravessou uma cidade. E não era de água.\n\nEm 1919, em Boston, um tanque com mais de 8 milhões de litros de melaço rebentou. 21 pessoas morreram. Adivinhas a que velocidade vinha a onda?\n\nEscapavas ou ficavas? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#boston #desastre #historia\n\n⚠️ Vídeo feito com IA.",
+  "climax": "onda castanha gigante a erguer-se sobre a rua, a cair para a câmara",
+  "loop": "último plano igual ao enquadramento do 1.º frame",
+  "teste": "TESTE versão curta (~35 s): mesma fórmula, sem frases de contexto. Comparar % vista, conclusão e 2.ª vaga com os longos.",
   "estilo": "A + desafio",
   "fontes": [
    "https://en.wikipedia.org/wiki/Great_Molasses_Flood",
@@ -297,21 +318,21 @@
    "https://www.nbcnews.com/news/us-news/great-boston-molasses-flood-1919-killed-21-after-2-million-n958326"
   ],
   "notas": "15/01/1919. Altura da onda varia nas fontes (4,5 a 12 m); 7,6 m (25 pés) na Wikipedia e NBC: 'uns sete metros'. 56 km/h e 21 mortos em todas. Cheiro: 'décadas' (Wikipedia), 'anos' (Britannica): 'dizem que'. 'Mais rápido do que qualquer pessoa a correr': o recorde humano de velocidade de ponta ronda os 44 a 45 km/h (Usain Bolt, 2009), abaixo dos 56 km/h.",
-  "tts": "[excited] Uma onda gigante atravessou uma cidade... e não era de água. [pause]\nDesafio: a que velocidade vinha? Comenta antes do fim. [pause]\nBoston, mil novecentos e dezenove. Rebenta um tanque com mais de oito milhões de litros de melaço. [pause]\nUma onda marrom de uns sete metros invade as ruas. [surprised] Um caminhão vai parar ao porto. [pause]\nE o pior: [serious] com o frio, o melaço engrossa. Quem cai, fica preso. [pause]\nVinte e uma pessoas morreram. [pause]\nA resposta? [surprised] Uns cinquenta e seis quilômetros por hora. Mais rápido do que qualquer pessoa a correr. [pause]\nEscapavas ou ficavas? Manda a quem acha que já viu todos os desastres. Amanhã: o português que desobedeceu a Salazar. [excited] Siga para a próxima história improvável!",
-  "narr": "[excited] Uma onda gigante atravessou uma cidade... e não era de água. [pause]\nDesafio: a que velocidade vinha? Comenta antes do fim. [pause]\nBoston, mil novecentos e dezenove. Rebenta um tanque com mais de oito milhões de litros de melaço. [pause]\nUma onda marrom de uns sete metros invade as ruas. Um caminhão vai parar ao porto. [pause]\nE o pior: com o frio, o melaço engrossa. Quem cai, fica preso. [pause]\nVinte e uma pessoas morreram. [pause]\nA resposta? Uns cinquenta e seis quilômetros por hora. Mais rápido do que qualquer pessoa a correr. [pause]\nEscapavas ou ficavas? Manda a quem acha que já viu todos os desastres. Amanhã: o português que desobedeceu a Salazar. [excited] Siga para a próxima história improvável!",
+  "tts": "[excited] Uma onda gigante atravessou uma cidade... e não era de água. [pause]\nDesafio: a que velocidade vinha? Comenta antes do fim. [pause]\nBoston, mil novecentos e dezenove. [pause]\nRebenta um tanque com mais de oito milhões de litros de melaço. [pause]\n[serious] Com o frio, o melaço engrossa. Quem cai, fica preso. [pause]\nVinte e uma pessoas morreram. [pause]\nA resposta? [surprised] Uns cinquenta e seis quilômetros por hora. Mais rápido do que qualquer pessoa a correr. [pause]\nEscapavas ou ficavas? Amanhã: o português que desobedeceu a Salazar. [excited] Siga para a próxima história improvável!",
+  "narr": "[excited] Uma onda gigante atravessou uma cidade... e não era de água. [pause]\nDesafio: a que velocidade vinha? Comenta antes do fim. [pause]\nBoston, mil novecentos e dezenove. [pause]\nRebenta um tanque com mais de oito milhões de litros de melaço. [pause]\nCom o frio, o melaço engrossa. Quem cai, fica preso. [pause]\nVinte e uma pessoas morreram. [pause]\nA resposta? Uns cinquenta e seis quilômetros por hora. Mais rápido do que qualquer pessoa a correr. [pause]\nEscapavas ou ficavas? Amanhã: o português que desobedeceu a Salazar. [excited] Siga para a próxima história improvável!",
   "lines": [
    "Uma onda gigante atravessou uma cidade... e não era de água.",
    "Desafio: a que velocidade vinha? Comenta antes do fim.",
-   "Boston, mil novecentos e dezenove. Rebenta um tanque com mais de oito milhões de litros de melaço.",
-   "Uma onda marrom de uns sete metros invade as ruas. Um caminhão vai parar ao porto.",
-   "E o pior: com o frio, o melaço engrossa. Quem cai, fica preso.",
+   "Boston, mil novecentos e dezenove.",
+   "Rebenta um tanque com mais de oito milhões de litros de melaço.",
+   "Com o frio, o melaço engrossa. Quem cai, fica preso.",
    "Vinte e uma pessoas morreram.",
    "A resposta? Uns cinquenta e seis quilômetros por hora. Mais rápido do que qualquer pessoa a correr.",
-   "Escapavas ou ficavas? Manda a quem acha que já viu todos os desastres. Amanhã: o português que desobedeceu a Salazar. Siga para a próxima história improvável!"
+   "Escapavas ou ficavas? Amanhã: o português que desobedeceu a Salazar. Siga para a próxima história improvável!"
   ],
-  "chars_tts": 759,
-  "chars_falados": 649,
-  "dur_estimada": 47.0
+  "chars_tts": 605,
+  "chars_falados": 507,
+  "dur_estimada": 36.7
  },
  {
   "id": 38,
@@ -335,6 +356,9 @@
   "desenhos": "DESAFIO: no fim da L2, carimbo 'DESAFIO' com anel de tempo que se vai enchendo no canto até à resposta; na L7, o anel completa, clarão e a resposta em grande; na L8, cartão 'AMANHÃ' com o ícone do próximo vídeo a entrar de lado. Cada frase com 2 planos ou mais e cada ícone com movimento (nunca parado mais de 1,5 s). Específico: fila de refugiados com malas a encher o ecrã, carimbo de visto a bater cada vez mais depressa, pilha de passaportes a crescer, contador de vistos a subir, carta oficial com selo a rasgar-se ao meio, secretária vazia com luz a apagar, Panteão Nacional a acender no fim",
   "som": "DESAFIO: tique-taque a acelerar desde a pergunta do desafio até à L3 (clocktick, accel) e de novo, baixinho, nos 3 s antes de 'A resposta?'; corte da música 0,4 s antes de 'A resposta?' (silêncio) + riser + 'ding' (chime) na resposta; stab no twist; batimento cardíaco (heartbeat) por baixo de cada [whispers]; pop + sopro quando entra o cartão 'AMANHÃ'. Específico: carimbo a acelerar (motivo próprio), comboio ao longe, papel a rasgar; música mystic",
   "desc": "✍️ Portugal castigou o homem que salvou milhares de vidas na Segunda Guerra.\n\nEm junho de 1940, em Bordéus, o cônsul Aristides de Sousa Mendes assinou vistos para milhares de refugiados, contra as ordens de Salazar. Sabes o que lhe aconteceu?\n\nObedecias ou desobedecias? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#aristidesdesousamendes #segundaguerra #historia\n\n⚠️ Vídeo feito com IA.",
+  "climax": "carimbo a bater em grande sobre um passaporte, clarão",
+  "loop": "último plano igual ao enquadramento do 1.º frame",
+  "teste": "",
   "estilo": "A + desafio",
   "fontes": [
    "https://www.yadvashem.org/yv/en/exhibitions/righteous/mendes.asp",
@@ -380,26 +404,29 @@
   "desenhos": "DESAFIO: no fim da L2, carimbo 'DESAFIO' com anel de tempo que se vai enchendo no canto até à resposta; na L7, o anel completa, clarão e a resposta em grande; na L8, cartão 'AMANHÃ' com o ícone do próximo vídeo a entrar de lado. Cada frase com 2 planos ou mais e cada ícone com movimento (nunca parado mais de 1,5 s). Específico: cavaleiro a galopar em direção à câmara, veado a saltar, nevoeiro a subir e a tapar o ecrã, câmara a mostrar a queda para o mar lá em baixo (vertigem), cascos a travar com pedras a cair, cavalo empinado na ponta da rocha, capela a surgir onde estava o nevoeiro",
   "som": "DESAFIO: tique-taque a acelerar desde a pergunta do desafio até à L3 (clocktick, accel) e de novo, baixinho, nos 3 s antes de 'A resposta?'; corte da música 0,4 s antes de 'A resposta?' (silêncio) + riser + 'ding' (chime) na resposta; stab no twist; batimento cardíaco (heartbeat) por baixo de cada [whispers]; pop + sopro quando entra o cartão 'AMANHÃ'. Específico: galope a acelerar até 'parou' (corte seco), pedras a cair, relincho, mar; música mystic",
   "desc": "🐎 Um cavaleiro galopava no nevoeiro direto para um precipício. E se calhar tu já estiveste nesse sítio.\n\nDiz a lenda que, em 1182, na Nazaré, Dom Fuas Roupinho perseguia um veado quando o nevoeiro subiu do mar. Sabes o que o salvou?\n\nMilagre ou lenda? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#nazare #lenda #historia\n\n⚠️ Vídeo feito com IA.",
+  "climax": "cascos do cavalo a travar na ponta da rocha, pedras a cair para o mar",
+  "loop": "último plano igual ao enquadramento do 1.º frame",
+  "teste": "TESTE versão curta (~33 s): idem.",
   "estilo": "A + desafio",
   "fontes": [
    "https://en.wikipedia.org/wiki/Legend_of_Nazar%C3%A9"
   ],
   "notas": "Lenda datada de 14/09/1182; Fuas Roupinho era alcaide de Porto de Mós; o veado 'correu para o alto de um penhasco' (Bico do Milagre). A pegada na rocha não foi confirmada: não se usa. Capela da Memória/Ermida da Memória no Sítio. 'Se calhar tu já estiveste nesse sítio': o Sítio da Nazaré é um local muito visitado; dito como possibilidade, não como facto.",
-  "tts": "[excited] Um cavaleiro galopava no nevoeiro... direto para um precipício. E se calhar tu já lá estiveste. [pause]\nDesafio: o que o salvou? Comenta antes do fim. [pause]\nDiz a lenda que foi em mil cento e oitenta e dois, na Nazaré. Dom Fuas Roupinho caçava um veado. [pause]\nSobe um nevoeiro cerrado do mar. O veado corre para o penhasco. [whispers] E o cavalo vai atrás. [pause]\nMais um passo, e caíam os dois. [pause]\nDom Fuas grita: [shouts] Nossa Senhora, ajuda-me! [pause]\nA resposta? [surprised] O cavalo parou na pontinha da rocha. Ali nasceu a Capela da Memória, que ainda lá está. [pause]\nMilagre ou lenda? Marca quem te levou à Nazaré. Amanhã: a capital de Portugal que foi parar ao Brasil. [excited] Siga para a próxima história improvável!",
-  "narr": "[excited] Um cavaleiro galopava no nevoeiro... direto para um precipício. E se calhar tu já lá estiveste. [pause]\nDesafio: o que o salvou? Comenta antes do fim. [pause]\nDiz a lenda que foi em mil cento e oitenta e dois, na Nazaré. Dom Fuas Roupinho caçava um veado. [pause]\nSobe um nevoeiro cerrado do mar. O veado corre para o penhasco. E o cavalo vai atrás. [pause]\nMais um passo, e caíam os dois. [pause]\nDom Fuas grita: Nossa Senhora, ajuda-me! [pause]\nA resposta? O cavalo parou na pontinha da rocha. Ali nasceu a Capela da Memória, que ainda lá está. [pause]\nMilagre ou lenda? Marca quem te levou à Nazaré. Amanhã: a capital de Portugal que foi parar ao Brasil. [excited] Siga para a próxima história improvável!",
+  "tts": "[excited] Um cavaleiro galopava no nevoeiro... direto para um precipício. [pause]\nDesafio: o que o salvou? Comenta antes do fim. [pause]\nNazaré, mil cento e oitenta e dois, diz a lenda. [pause]\nDom Fuas Roupinho persegue um veado no nevoeiro. [whispers] O veado corre para o penhasco. [pause]\nMais um passo, e o cavalo caía. [pause]\nDom Fuas grita: [shouts] Nossa Senhora, ajuda-me! [pause]\nA resposta? [surprised] O cavalo parou na pontinha da rocha. A capela ainda lá está. [pause]\nMilagre ou lenda? Amanhã: a capital de Portugal que foi parar ao Brasil. [excited] Siga para a próxima história improvável!",
+  "narr": "[excited] Um cavaleiro galopava no nevoeiro... direto para um precipício. [pause]\nDesafio: o que o salvou? Comenta antes do fim. [pause]\nNazaré, mil cento e oitenta e dois, diz a lenda. [pause]\nDom Fuas Roupinho persegue um veado no nevoeiro. O veado corre para o penhasco. [pause]\nMais um passo, e o cavalo caía. [pause]\nDom Fuas grita: Nossa Senhora, ajuda-me! [pause]\nA resposta? O cavalo parou na pontinha da rocha. A capela ainda lá está. [pause]\nMilagre ou lenda? Amanhã: a capital de Portugal que foi parar ao Brasil. [excited] Siga para a próxima história improvável!",
   "lines": [
-   "Um cavaleiro galopava no nevoeiro... direto para um precipício. E se calhar tu já lá estiveste.",
+   "Um cavaleiro galopava no nevoeiro... direto para um precipício.",
    "Desafio: o que o salvou? Comenta antes do fim.",
-   "Diz a lenda que foi em mil cento e oitenta e dois, na Nazaré. Dom Fuas Roupinho caçava um veado.",
-   "Sobe um nevoeiro cerrado do mar. O veado corre para o penhasco. E o cavalo vai atrás.",
-   "Mais um passo, e caíam os dois.",
+   "Nazaré, mil cento e oitenta e dois, diz a lenda.",
+   "Dom Fuas Roupinho persegue um veado no nevoeiro. O veado corre para o penhasco.",
+   "Mais um passo, e o cavalo caía.",
    "Dom Fuas grita: Nossa Senhora, ajuda-me!",
-   "A resposta? O cavalo parou na pontinha da rocha. Ali nasceu a Capela da Memória, que ainda lá está.",
-   "Milagre ou lenda? Marca quem te levou à Nazaré. Amanhã: a capital de Portugal que foi parar ao Brasil. Siga para a próxima história improvável!"
+   "A resposta? O cavalo parou na pontinha da rocha. A capela ainda lá está.",
+   "Milagre ou lenda? Amanhã: a capital de Portugal que foi parar ao Brasil. Siga para a próxima história improvável!"
   ],
-  "chars_tts": 750,
-  "chars_falados": 642,
-  "dur_estimada": 46.5
+  "chars_tts": 607,
+  "chars_falados": 499,
+  "dur_estimada": 36.1
  },
  {
   "id": 40,
@@ -423,6 +450,9 @@
   "desenhos": "DESAFIO: no fim da L2, carimbo 'DESAFIO' com anel de tempo que se vai enchendo no canto até à resposta; na L7, o anel completa, clarão e a resposta em grande; na L8, cartão 'AMANHÃ' com o ícone do próximo vídeo a entrar de lado. Cada frase com 2 planos ou mais e cada ícone com movimento (nunca parado mais de 1,5 s). Específico: mapa-relâmpago com a capital a saltar de Lisboa para o Rio, frota a sair do Tejo à pressa, baú do tesouro a ser atirado para bordo, soldados franceses a chegar ao cais vazio (acenam ao nada), piolho gigante em slam com pente, princesa de cabeça raspada (silhueta), Pão de Açúcar ao nascer do sol; no fim, bandeiras de Portugal e do Brasil frente a frente com placar 0 x 0",
   "som": "DESAFIO: tique-taque a acelerar desde a pergunta do desafio até à L3 (clocktick, accel) e de novo, baixinho, nos 3 s antes de 'A resposta?'; corte da música 0,4 s antes de 'A resposta?' (silêncio) + riser + 'ding' (chime) na resposta; stab no twist; batimento cardíaco (heartbeat) por baixo de cada [whispers]; pop + sopro quando entra o cartão 'AMANHÃ'. Específico: ondas, vento nas velas, risada curta em 'no mar', coceira (rustle) nos piolhos; música warm",
   "desc": "⛵ Durante 13 anos, a capital de Portugal foi no Brasil.\n\nEm 1807, com o exército de Napoleão a entrar em Portugal, Dom João levou a corte inteira para o Rio de Janeiro. E a viagem foi tudo menos bonita.\n\nBrasileiros: obrigado, Napoleão? Portugueses: fuga covarde ou jogada genial? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#familiareal #riodejaneiro #historia\n\n⚠️ Vídeo feito com IA.",
+  "climax": "frota a sair do Tejo com Lisboa a ficar para trás e a bandeira do Brasil ao fundo",
+  "loop": "último plano igual ao enquadramento do 1.º frame",
+  "teste": "",
   "estilo": "A + desafio",
   "fontes": [
    "https://wikiwand.com/EN/Transfer_of_the_Portuguese_Court_to_Brazil",

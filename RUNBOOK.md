@@ -6,7 +6,7 @@ Conversa com o utilizador em **PT-PT**. Vídeo, legendas e descrição em **PT-B
 ## 0. Regras que nunca mudam
 - Estilo: mapa antigo, tinta sépia sobre pergaminho; figuras sem rosto; sem texto legível dentro das cenas; logótipo do galo como marca de água (feito pelo `finish.sh`).
 - Narração: **já gerada** (ElevenLabs, voz Will) em `audio/vNN.mp3`; texto em `scripts/narr_final.json` (chave = número do vídeo). **Não gerar narrações novas** (créditos limitados). Cada narração começa com `[excited]` e acaba com comentário + `Siga para a próxima história improvável!`.
-- Factos: gancho, selos e etiquetas só com factos que estão na narração. Nunca inventar números nem datas.
+- Factos: gancho, selos e etiquetas só com factos que estão na narração. Nunca inventar números nem datas. Única exceção (do vídeo 31 em diante): o **selo de série** "O QUE A ESCOLA / NÃO TE CONTOU" (vídeos de Portugal) ou "O QUE NINGUÉM / TE CONTOU" (mundo), e "PARTE 1 DE 2" / "PARTE 2 DE 2" no par 35–36, que não são factos mas marca da série (3.1.5).
 - Antes de publicar: lembrar na descrição "⚠️ Vídeo feito com IA." e ativar `isAiGenerated`.
 - Um vídeo agendado fica sempre **pelo menos ~1 dia à frente**, para o utilizador o poder rever no Buffer e apagar.
 
@@ -101,6 +101,27 @@ Porquê: o v17 foi o único vídeo, além do v11, que o TikTok voltou a distribu
 5. **Medir em cada execução** (Buffer, ~10–16 h depois de sair): tempo médio, % de gostos e comentários face ao alvo de 2.ª vaga (≥ 11 s, ≥ 4 %, ≥ 1 comentário) e registar em `learnings.md` se houve 2.ª vaga (visualizações a subir na manhã seguinte).
 Não muda: narração, PT-BR, hora 18:00 (a 2.ª vaga veio sozinha às 08h–11h do dia seguinte), hashtags (R4; o #historiadobrasil do v17 não trouxe Brasil: 0,8 %).
 
+### 3.1.5 Formato "Desafio do Galo" (pedido do João a 05/12/2026; **do vídeo 31 em diante**)
+Porquê: subir a retenção nos 3 s e até ao fim, os comentários e os seguidores (alvo 10k–100k). Os guiões 31–40 já estão escritos para isto. Tudo o que é preciso por vídeo está em `scripts/rascunho_31_40.json` (campos `gancho`, `ponte`, `selo`, `versus`, `climax`, `loop`, `som`, `desenhos`, `teste`, `desc`, `fontes`). Usar esses valores no `config.json` em vez de os inventar. A narração (8 frases) segue sempre esta estrutura:
+1. **L1 provocação verdadeira** (afirmação forte, em "tu", sem insultos e sem factos falsos).
+2. **L2 desafio**: "Desafio: …? Comenta antes do fim." No ecrã, no fim da L2, carimbo **DESAFIO** com um anel de tempo no canto que se vai enchendo até à resposta. Som: tique-taque (`clocktick`).
+3. **L3–L6 história**.
+4. **L7 "A resposta? …"**: corte da música 0,4 s antes (silêncio), depois `riser` + `chime`, o anel completa e a resposta aparece em grande.
+5. **L8 fecho**: duas opções (`versus` do JSON), frase de partilha, "Amanhã: …" (cartão **AMANHÃ** com o ícone do vídeo seguinte) e o CTA de sempre, "Siga para a próxima história improvável!".
+
+Regras:
+- **Clímax no 1.º frame:** o plano de 0,0 s é a imagem mais forte da história (campo `climax`), não o início cronológico. Continua a valer a 3.1.1–3.1.4: título sem resposta, ponte, nada parado entre 3,5 e 10 s.
+- **Loop visual:** o último plano (depois do CTA) repete o enquadramento do 1.º frame, para o recomeço parecer contínuo.
+- **Selo de série** desde 1,45 s, em vez do selo de facto (exceção da regra 0).
+- **Ordem fixa 31→40**: cada narração anuncia a seguinte ("Amanhã: …"). Não trocar a ordem. Se um vídeo falhar, o seguinte espera.
+- **Áudio:** as narrações 31–40 foram geradas com tags de emoção (texto em `tts` no JSON). `narr_final.json` guarda só `[excited]`/`[pause]` para o `align.py`. As pausas foram encurtadas a 0,4 s com `tools/edit/tight_pauses.py`. Para alinhar, usar `audio/vNN.mp3` tal como está.
+- **Testes (comparar com a média dos outros):**
+  - v31: 1.º frame com imagem realista gerada por IA, no estilo da marca, e o resto com desenhos (medir 0:01 e 0:03).
+  - v37 e v39: versões curtas (~37 s), para medir a % de quem vê até ao fim.
+  - v35/v36: o par Parte 1/Parte 2, para ver se a parte 2 traz seguidores.
+- **Medir** como na 3.1.4, e também: comentários com resposta ao desafio e seguidores ganhos por vídeo. Registar em `learnings.md`.
+- Sugestão ao João (não automatizável): fixar um comentário com a resposta do desafio e responder aos comentários nas primeiras 2–3 h.
+
 ### 3.2 Render (cerca de 4–6 minutos)
 ```
 cd /home/claude/kit && rm -f out/doneNN.txt && ./renderv.sh NN      # gera out/videoNN_silent.mp4
@@ -178,7 +199,7 @@ O painel do utilizador é um artifact (slug em `state.json` → `dashboard.artif
 Se o painel falhar, não desfazer o agendamento do vídeo: registar em `state.errors` e avisar no resumo (e na notificação) que o calendário ficou por publicar. Na execução seguinte, o `data.js` novo inclui o que ficou em atraso; marcar então o erro como resolvido.
 
 ## 5. Fim da série
-`scripts/narr_final.json` só vai até ao vídeo 30. Se `next_video` > 30: não produzir nada; escrever em `state.json` `"status":"sem guiões"` e avisar o utilizador no resumo final para combinar novos guiões/narrações.
+`scripts/narr_final.json` vai até ao vídeo 40 (31–40 no formato da 3.1.5). Se `next_video` > 40: não produzir nada; escrever em `state.json` `"status":"sem guiões"` e avisar o utilizador no resumo final para combinar novos guiões/narrações.
 
 ## 6. Resumo final (em PT-PT, curto)
 **Na tarefa diária, enviar sempre uma `PushNotification`** (com `<routine_summary>`): primeiro «Vídeo N agendado para DD/MM às 18:00 (tema)», depois até que dia há vídeos agendados no Buffer (confirmar com `list_posts`, estado `scheduled`) e eventuais dias sem vídeo ou posts com erro, e só no fim o estado do calendário. Se o vídeo não ficar agendado, avisar logo, com o motivo e o que é preciso fazer.

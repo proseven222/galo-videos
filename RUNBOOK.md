@@ -167,6 +167,7 @@ Não imprimir os logs de render com `tail` (usam `\r`); verificar com `ls out/do
 - `sfx.kind` possíveis (novos: crow, bubbles, cough, clocktick, heartbeat, pizz, chime): womp, gavel, rumble, bell, bellhi, belllo, thunder, crack, boom, riser, pop, horn, cannon, explosion, splash, door, zap, rain, rustle, step, clack, thump, press, stab, gun, crackle.
 - `music`: dark (tensão/guerra), mystic (lenda/mistério), warm (curiosidade leve), tense (pizzicato investigativo, suspense rápido), quirky (absurdo/cómico).
 - **Marca do Galo**: o CTA final já inclui um cocorico sintetizado subtil. Não o remover.
+- **Sons de mudança de plano** (pedido do João a 05/12, aplicado no `sfx.py` a todos os vídeos produzidos a partir dessa data): nos primeiros 3,5 s ficam como estavam. Depois descem para cerca de metade do volume, a soar só a ambiente, e entram menos vezes: os cortes de frase mantêm-se, os sub-cortes ficam 1 em cada 2 e os sopros dos zooms 1 em cada 3. Não voltar a subir.
 
 ### 3.5 Motivo próprio de cada vídeo (retenção — OBRIGATÓRIO)
 Cada vídeo ganha 1 "assinatura" que o torna diferente do anterior, sempre dentro do visual sépia do kit:

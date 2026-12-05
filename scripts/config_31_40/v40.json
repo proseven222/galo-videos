@@ -1,0 +1,59 @@
+{
+ "abertura": 2,
+ "hook": [
+  "A CAPITAL FOI",
+  "PARA O BRASIL?"
+ ],
+ "stamp": [
+  "O QUE A ESCOLA",
+  "NÃO TE CONTOU"
+ ],
+ "bridge": {
+  "text": "QUAL FOI A PIOR\nPRAGA A BORDO?"
+ },
+ "desafio": {
+  "at": {
+   "word": "Desafio:"
+  },
+  "until": {
+   "word": "resposta?"
+  }
+ },
+ "amanha": {
+  "at": {
+   "word": "AMANHÃ"
+  },
+  "text": "OUTRA QUE A ESCOLA\nNÃO TE CONTOU"
+ },
+ "versus": [
+  {
+   "at": {
+    "word": "covarde"
+   },
+   "text": "COVARDE?",
+   "x": 320
+  },
+  {
+   "at": {
+    "word": "genial?"
+   },
+   "text": "GENIAL?",
+   "x": 770
+  }
+ ],
+ "versus_end": {
+  "word": "AMANHÃ"
+ },
+ "tags": [],
+ "keywords": [],
+ "alert_words": [],
+ "sfx": [],
+ "loops": [],
+ "music": "mystic",
+ "punch_gap": 2.0,
+ "loop_end": true,
+ "_nota": "Base gerada a 05/12 (RUNBOOK 3.1.5). No dia: preencher tags (3-7, incluir a resposta como kind p na L7), keywords, alert_words, sfx do motivo próprio e music. Na história: \"twist\":{\"word\":\"resposta?\"} (a música pára antes da resposta).",
+ "shake_words": [
+  "merd@"
+ ]
+}

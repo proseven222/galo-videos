@@ -1,0 +1,59 @@
+{
+ "abertura": 2,
+ "hook": [
+  "DINHEIRO VERDADEIRO",
+  "IMPRESSO POR UM VIGARISTA?"
+ ],
+ "stamp": [
+  "O QUE A ESCOLA",
+  "NÃO TE CONTOU"
+ ],
+ "bridge": {
+  "text": "COMO O\nAPANHARAM?"
+ },
+ "desafio": {
+  "at": {
+   "word": "Desafio:"
+  },
+  "until": {
+   "word": "resposta?"
+  }
+ },
+ "amanha": {
+  "at": {
+   "word": "AMANHÃ"
+  },
+  "text": "O REI QUE\nDESAPARECEU"
+ },
+ "versus": [
+  {
+   "at": {
+    "word": "Gênio"
+   },
+   "text": "GÊNIO?",
+   "x": 320
+  },
+  {
+   "at": {
+    "word": "vigarista?"
+   },
+   "text": "VIGARISTA?",
+   "x": 770
+  }
+ ],
+ "versus_end": {
+  "word": "AMANHÃ"
+ },
+ "tags": [],
+ "keywords": [],
+ "alert_words": [],
+ "sfx": [],
+ "loops": [],
+ "music": "mystic",
+ "punch_gap": 2.0,
+ "loop_end": true,
+ "_nota": "Base gerada a 05/12 (RUNBOOK 3.1.5). No dia: preencher tags (3-7, incluir a resposta como kind p na L7), keywords, alert_words, sfx do motivo próprio e music. Na história: \"twist\":{\"word\":\"resposta?\"} (a música pára antes da resposta).",
+ "shake_words": [
+  "P@rr@"
+ ]
+}

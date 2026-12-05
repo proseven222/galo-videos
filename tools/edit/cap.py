@@ -32,6 +32,10 @@ flush()
 hdr=open(os.path.join(HERE,'ass_header.txt'),encoding='utf-8').read()
 ACT='&H0000C4FF&'; RED='&H003C3CFF&'; ev=[]
 ALERT=set(norm(x) for x in CFG.get('alert_words',[]))   # palavras de perigo/choque -> vermelho
+# palavras mascaradas com "piii" (v31+: "P@rr@", "merd@"): vermelho + tremor + zoom de impacto
+SHAKE=set(norm(x) for x in CFG.get('shake_words',[])); ALERT|=SHAKE
+SHAKE_FX="\\fscx135\\fscy135\\t(0,90,\\fscx100\\fscy100)\\t(0,50,\\frz6)\\t(50,100,\\frz-6)\\t(100,150,\\frz5)\\t(150,200,\\frz-4)\\t(200,250,\\frz3)\\t(250,300,\\frz0)"
+CFG.setdefault('keywords',[]); CFG['keywords']=list(CFG['keywords'])+list(CFG.get('shake_words',[]))
 isnum=lambda s: re.search(r'\d',s) is not None
 for ui,u in enumerate(units):
     nxt=units[ui+1][0][1] if ui+1<len(units) else 1e9
@@ -44,7 +48,8 @@ for ui,u in enumerate(units):
             col=RED if norm(x[0]) in ALERT else ACT
             parts.append(("{\\1c"+col+"}"+c+"{\\1c&HFFFFFF&}") if j==k and not isnum(c) else c)
         big=isnum(clean(u[k][0]))
-        pop="{\\an5\\pos(540,1290)"+("\\fscx82\\fscy82\\t(0,110,\\fscx100\\fscy100)" if k==0 or big else "")+"}"
+        shk=any(norm(x[0]) in SHAKE for x in u)
+        pop="{\\an5\\pos(540,1290)"+("\\fscx82\\fscy82\\t(0,110,\\fscx100\\fscy100)" if (k==0 or big) and not shk else "")+(SHAKE_FX if shk and norm(u[k][0]) in SHAKE else "")+"}"
         ev.append(f"Dialogue: 1,{T(s)},{T(en2)},Cap,,0,0,0,,{pop}{' '.join(parts)}")
 # ── GANCHO (0-3.45 s) ──
 H=CFG['hook']; S=CFG.get('stamp'); C=CFG.get('counter')
@@ -105,6 +110,47 @@ for j,v in enumerate(CFG.get('versus',[])):
     s0=at(v['at']); e0=at(CFG['versus_end']) if 'versus_end' in CFG else min(s0+3.0,DUR)
     ev.append(f"Dialogue: 3,{T(s0)},{T(e0)},Tag,,0,0,0,,{{\\an5\\pos({v.get('x',300+480*j)},{v.get('y',560)})\\frz{v.get('rot',4 if j==0 else -4)}\\fscx60\\fscy60\\t(0,120,\\fscx118\\fscy118)\\t(120,220,\\fscx100\\fscy100)\\fad(0,150)}} {v['text']} ")
     shown.append((s0,'v')); print(f"versus {s0:.2f}-{e0:.2f} {v['text']!r}")
+# ── Desafio do Galo (v31+, RUNBOOK 3.1.5) ──
+# "desafio":{"at":{"word":"Desafio:"},"until":{"word":"resposta?"}}: carimbo DESAFIO no canto superior esquerdo
+# e anel de tempo que se enche até à resposta (vermelho nos últimos 3 s); na resposta completa, brilha e sai.
+# Som automático: carimbo, tique-taque, riser antes da resposta e chime na resposta (a música pára via "twist" = "resposta?").
+import math
+DS=CFG.get('desafio')
+if DS:
+    s0=at(DS['at']); e0=at(DS['until'])+0.05
+    CX,CY,RO,RI=165,400,96,74
+    def arc(a1,ro=RO,ri=RI):
+        n=max(3,int(64*a1/(2*math.pi))+2)
+        pa=[(-math.pi/2+a1*i/(n-1)) for i in range(n)]
+        o=[(CX+ro*math.cos(a),CY+ro*math.sin(a)) for a in pa]; ii=[(CX+ri*math.cos(a),CY+ri*math.sin(a)) for a in reversed(pa)]
+        pts=o+ii
+        return "m "+" ".join(f"{int(round(x))} {int(round(y))}" + (" l" if j==0 else "") for j,(x,y) in enumerate(pts))
+    # fundo escuro do relógio + anel cinzento
+    ev.append(f"Dialogue: 5,{T(s0)},{T(e0)},Cap,,0,0,0,,{{\\an7\\pos(0,0)\\p1\\1c&H0A1A2A&\\1a&H40&\\bord0\\shad0\\fad(120,0)}}{arc(2*math.pi-1e-3,RO+6,0)}")
+    ev.append(f"Dialogue: 6,{T(s0)},{T(e0)},Cap,,0,0,0,,{{\\an7\\pos(0,0)\\p1\\1c&HFFFFFF&\\1a&HB0&\\bord0\\shad0\\fad(120,0)}}{arc(2*math.pi-1e-3)}")
+    t_=s0; step=0.2
+    while t_<e0-0.01:
+        nt=min(e0,t_+step); fr=(nt-s0)/(e0-s0)
+        col=RED if e0-t_<=3.0 else ACT
+        ev.append(f"Dialogue: 7,{T(t_)},{T(nt)},Cap,,0,0,0,,{{\\an7\\pos(0,0)\\p1\\1c{col}\\bord0\\shad0}}{arc(max(0.05,2*math.pi*fr-1e-3))}"); t_=nt
+    ev.append(f"Dialogue: 7,{T(s0)},{T(e0)},Hook,,0,0,0,,{{\\an5\\pos({CX},{CY+4})\\fs118\\bord7\\fad(120,0)}}?")
+    ev.append(f"Dialogue: 7,{T(s0)},{T(e0+0.6)},Tag,,0,0,0,,{{\\an5\\pos({CX},{CY-150})\\fs66\\frz6\\fscx320\\fscy320\\t(0,140,\\fscx100\\fscy100)\\fad(0,250)}} DESAFIO ")
+    # resposta: anel completo a brilhar e a crescer, "!" no centro
+    ev.append(f"Dialogue: 7,{T(e0)},{T(e0+0.6)},Cap,,0,0,0,,{{\\an7\\pos(0,0)\\p1\\1c&HFFFFFF&\\bord0\\shad0\\fad(0,350)}}{arc(2*math.pi-1e-3)}")
+    ev.append(f"Dialogue: 7,{T(e0)},{T(e0+0.6)},Hook,,0,0,0,,{{\\an5\\pos({CX},{CY+4})\\fs128\\bord7\\1c{ACT}\\fscx160\\fscy160\\t(0,150,\\fscx100\\fscy100)\\fad(0,350)}}!")
+    CFG.setdefault('sfx',[]); CFG.setdefault('loops',[])
+    CFG['sfx']=list(CFG['sfx'])+[{"at":round(s0,2),"kind":"press","gain":0.6},{"at":round(e0-1.3,2),"kind":"riser","gain":0.5},{"at":round(e0+0.02,2),"kind":"chime","gain":0.65}]
+    CFG['loops']=list(CFG['loops'])+[{"kind":"clocktick","from":round(s0+0.3,2),"to":round(s0+3.8,2),"every":0.5,"accel":0.97,"min":0.3,"gain":0.3},
+                                     {"kind":"clocktick","from":round(max(s0+4,e0-3.0),2),"to":round(e0-0.45,2),"every":0.4,"accel":0.9,"min":0.12,"gain":0.35}]
+    shown.append((s0,'d')); print(f"desafio {s0:.2f}-{e0:.2f}")
+# cartão AMANHÃ: "amanha":{"at":{"word":"Amanhã:"},"text":"O REI QUE\nDESAPARECEU"} (entra pela direita; sai no CTA)
+AM=CFG.get('amanha')
+if AM:
+    s0=at(AM['at']); sg_=[w[1] for w in words if clean(w[0])=='SIGA']; e0=(sg_[-1]-0.1) if sg_ else min(s0+3,DUR)
+    tx=AM['text'].replace('\n','\\N  ')
+    ev.append(f"Dialogue: 4,{T(s0)},{T(e0)},Hook,,0,0,0,,{{\\an5\\move(1400,440,540,440,0,220)\\fs92\\bord9\\1c{ACT}\\frz-3}}AMANHÃ")
+    ev.append(f"Dialogue: 4,{T(s0)},{T(e0)},Tag,,0,0,0,,{{\\an5\\move(1500,600,540,600,40,260)\\fs76\\frz-3\\fad(0,150)}}  {tx}  ")
+    shown.append((s0,'d')); print(f"amanha {s0:.2f}-{e0:.2f}")
 os.makedirs(OUT,exist_ok=True)
 open(os.path.join(OUT,'caps.ass'),'w',encoding='utf-8').write(hdr+"\n".join(ev)+"\n")
 # cortes secundarios e reviravolta (gravados pelo retime.py na pasta do align.json)

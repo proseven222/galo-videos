@@ -1,0 +1,56 @@
+{
+ "abertura": 2,
+ "hook": [
+  "ONDE ESTÁ",
+  "O REI DE PORTUGAL?"
+ ],
+ "stamp": [
+  "PARTE 1",
+  "DE 2"
+ ],
+ "bridge": {
+  "text": "QUEM FICOU\nCOM O TRONO?"
+ },
+ "desafio": {
+  "at": {
+   "word": "Desafio:"
+  },
+  "until": {
+   "word": "resposta?"
+  }
+ },
+ "amanha": {
+  "at": {
+   "word": "AMANHÃ"
+  },
+  "text": "PARTE 2: OS\nFALSOS REIS"
+ },
+ "versus": [
+  {
+   "at": {
+    "word": "Morreu"
+   },
+   "text": "MORREU?",
+   "x": 320
+  },
+  {
+   "at": {
+    "word": "fugiu?"
+   },
+   "text": "FUGIU?",
+   "x": 770
+  }
+ ],
+ "versus_end": {
+  "word": "AMANHÃ"
+ },
+ "tags": [],
+ "keywords": [],
+ "alert_words": [],
+ "sfx": [],
+ "loops": [],
+ "music": "mystic",
+ "punch_gap": 2.0,
+ "loop_end": true,
+ "_nota": "Base gerada a 05/12 (RUNBOOK 3.1.5). No dia: preencher tags (3-7, incluir a resposta como kind p na L7), keywords, alert_words, sfx do motivo próprio e music. Na história: \"twist\":{\"word\":\"resposta?\"} (a música pára antes da resposta)."
+}

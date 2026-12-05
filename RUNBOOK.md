@@ -31,6 +31,12 @@ mkdir -p $W && cp audio/vNN.mp3 $W/nar.mp3
 python3 tools/edit/align.py N audio/vNN.mp3 scripts/narr_final.json $W/align.json   # sincroniza o texto com a voz (sem ASR)
 ```
 Ver o resultado: 8 linhas L1..L8; cada pausa deve cair onde há pontuação. Se o custo for muito alto (>40) ou faltarem linhas, rever.
+**Do vídeo 31 em diante, NÃO correr o `align.py` sobre `audio/vNN.mp3`.** As pausas foram encurtadas e ficaram todas iguais, por isso o alinhamento desliza uma ou duas palavras. Usar o alinhamento já feito e verificado:
+```
+cp scripts/align/vNN.json $W/align.json      # feito com tools/edit/align_tight.py (alinha audio/raw/vNN.mp3 e mapeia para o áudio encurtado)
+cp scripts/config_31_40/vNN.json $W/config.json   # base com gancho, selo, ponte, desafio, amanhã, versus (e shake_words no 34/40)
+```
+Para refazer um alinhamento: `python3 tools/edit/align_tight.py NN audio/raw/vNN.mp3 audio/vNN.mp3 scripts/narr_final.json $W/align.json`.
 
 ### 3.1 História visual (8 entradas = 8 linhas da narração, cada uma com 2 planos ou mais)
 Escrever `$W/story_draft.json` com `{"seed":N*10+1,"twist":{"word":"..."},"shots":[...]}`; cada entrada corresponde à linha de narração com o mesmo número (entrada 1 = frase-gancho, entrada 8 = pergunta + CTA). Os tempos (`sec`) são calculados por `retime.py`, por isso põe `"sec":1`. A voz nunca é cortada nem acelerada.
@@ -120,6 +126,12 @@ Regras:
   - v37 e v39: versões curtas (~37 s), para medir a % de quem vê até ao fim.
   - v35/v36: o par Parte 1/Parte 2, para ver se a parte 2 traz seguidores.
   - v34 e v40: **asneira com "piii"** na L1 (pedido do João a 05/12). O áudio já traz o bip: não pôr outro bip por cima. As legendas saem com a palavra mascarada que está em `narr_final.json` ("P@rr@", "merd@"). No ecrã, a palavra mascarada treme, com zoom rápido no instante do bip. Nunca uma asneira dirigida a quem vê. Medir 0:03 e o tempo médio contra o resto do lote. Se ganhar, passa a 1 vídeo em cada 3, só em temas leves.
+- **Edição (já implementado no `cap.py`, testado a 05/12 numa amostra do v34):**
+  - `"desafio":{"at":{"word":"Desafio:"},"until":{"word":"resposta?"}}`: carimbo DESAFIO e anel de tempo no canto superior esquerdo, vermelho nos últimos 3 s; na resposta, brilha com "!". Põe sozinho o som do carimbo, o tique-taque, o riser e o chime.
+  - `"amanha":{"at":{"word":"Amanhã:"},"text":"2 LINHAS"}`: o cartão AMANHÃ entra pela direita e sai no "Siga". `versus_end` = a mesma palavra.
+  - `"shake_words":["P@rr@"]`: a palavra mascarada sai a vermelho, com tremor e zoom.
+  - **Na história:** `"twist":{"word":"resposta?"}`, para a música parar 0,4 s antes da resposta.
+  - Falta preencher no dia: `tags` (3–7, com a resposta como `kind:"p"` na L7), `keywords`, `alert_words`, `sfx`/`loops` do motivo próprio e `music`. Desenhar também os ícones novos de cada vídeo em `tools/kit/icons.js` (os do v34 já existem: `prensa34`, `notaschuva34`, `nota34`, `contrato34`, `bancoalves34`; exemplo de história em `tools/examples/v34_amostra/`).
 - **Medir** como na 3.1.4, e também: comentários com resposta ao desafio e seguidores ganhos por vídeo. Registar em `learnings.md`.
 - Sugestão ao João (não automatizável): fixar um comentário com a resposta do desafio e responder aos comentários nas primeiras 2–3 h.
 

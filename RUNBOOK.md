@@ -5,7 +5,7 @@ Conversa com o utilizador em **PT-PT**. Vídeo, legendas e descrição em **PT-B
 
 ## 0. Regras que nunca mudam
 - Estilo: mapa antigo, tinta sépia sobre pergaminho; figuras sem rosto; sem texto legível dentro das cenas; logótipo do galo como marca de água (feito pelo `finish.sh`).
-- Narração: **já gerada** (ElevenLabs, voz Will) em `audio/vNN.mp3`; texto em `scripts/narr_final.json` (chave = número do vídeo). **Não gerar narrações novas** (créditos limitados). Cada narração começa com `[excited]` e acaba com comentário + `Siga para a próxima história improvável!`.
+- Narração: **já gerada** (ElevenLabs, voz Will `IKpiSijWzlhOL6uX83EH`, modelo `eleven_multilingual_v2`; nunca mudar de voz nem de modelo) em `audio/vNN.mp3`; texto em `scripts/narr_final.json` (chave = número do vídeo). **Não gerar narrações novas** (créditos limitados). Cada narração começa com `[excited]` e acaba com comentário + `Siga para a próxima história improvável!`.
 - Factos: gancho, selos e etiquetas só com factos que estão na narração. Nunca inventar números nem datas. Única exceção (do vídeo 31 em diante): o **selo de série** "O QUE A ESCOLA / NÃO TE CONTOU" (vídeos de Portugal) ou "O QUE NINGUÉM / TE CONTOU" (mundo), e "PARTE 1 DE 2" / "PARTE 2 DE 2" no par 35–36, que não são factos mas marca da série (3.1.5).
 - Antes de publicar: lembrar na descrição "⚠️ Vídeo feito com IA." e ativar `isAiGenerated`.
 - Um vídeo agendado fica sempre **pelo menos ~1 dia à frente**, para o utilizador o poder rever no Buffer e apagar.
@@ -114,7 +114,7 @@ Regras:
 - **Loop visual:** o último plano (depois do CTA) repete o enquadramento do 1.º frame, para o recomeço parecer contínuo.
 - **Selo de série** desde 1,45 s, em vez do selo de facto (exceção da regra 0).
 - **Ordem fixa 31→40**: cada narração anuncia a seguinte ("Amanhã: …"). Não trocar a ordem. Se um vídeo falhar, o seguinte espera.
-- **Áudio:** as narrações 31–40 foram geradas com tags de emoção (texto em `tts` no JSON). `narr_final.json` guarda só `[excited]`/`[pause]` para o `align.py`. As pausas foram encurtadas a 0,4 s com `tools/edit/tight_pauses.py`. Para alinhar, usar `audio/vNN.mp3` tal como está.
+- **Áudio:** as narrações 31–40 usam a **mesma voz e o mesmo modelo dos vídeos 1–30**: Will (`IKpiSijWzlhOL6uX83EH`), `eleven_multilingual_v2`, texto `v2` do `ptbr_all.json`, com `<break time="0.4s" />`. Exigência do João a 05/12: a voz tem de ser sempre igual. O `eleven_v3` muda o timbre, por isso nunca usar outro modelo nem outra voz. `narr_final.json` continua a servir o `align.py`. As pausas foram encurtadas a 0,4 s com `tools/edit/tight_pauses.py`. Para alinhar, usar `audio/vNN.mp3` tal como está.
 - **Testes (comparar com a média dos outros):**
   - v31: 1.º frame com imagem realista gerada por IA, no estilo da marca, e o resto com desenhos (medir 0:01 e 0:03).
   - v37 e v39: versões curtas (~37 s), para medir a % de quem vê até ao fim.

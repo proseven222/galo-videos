@@ -140,7 +140,7 @@
    "video": 18,
    "date": "2026-12-04",
    "time": "18:00",
-   "status": "scheduled",
+   "status": "published",
    "title": "Bartolomeu Dias e o Cabo das Tormentas (1488)",
    "tiktokTitle": "🌪️ O Cabo das Tormentas mudou de nome",
    "hookStyle": "A · Pergunta chocante (abertura v2)",
@@ -179,6 +179,21 @@
    "bufferPostId": "6b129972a70c372f940c5f3f",
    "duration": 52.9,
    "description": "🗺️ A fronteira de Portugal tem séculos. E já mudou de lugar.\n\nEm 1297, em Alcanizes, o rei Dom Dinis assinou um tratado com Castela e Leão. Portugal ficou com terras como Campo Maior, Olivença e Ouguela. Mas Salvaterra do Minho foi perdida em 1643, durante a Guerra da Restauração.\n\nE há uma terra que ainda é disputada. Você sabe qual? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#alcanizes #fronteira #historia\n\n⚠️ Vídeo feito com IA."
+  },
+  {
+   "id": "v21",
+   "video": 21,
+   "date": "2026-12-07",
+   "time": "18:00",
+   "status": "scheduled",
+   "title": "Pastéis de Belém (Lisboa, 1837)",
+   "tiktokTitle": "🥧 O segredo do pastel de Belém",
+   "hookStyle": "A-pergunta chocante",
+   "hookText": "O PASTEL DE BELÉM / TEM UM SEGREDO?",
+   "videoUrl": "https://raw.githubusercontent.com/proseven222/galo-videos/main/videos/galo_pasteis_belem_v21.mp4",
+   "bufferPostId": "6b13ea4e67dfba605a87d845",
+   "duration": 57.4,
+   "description": "🥧 A receita do pastel de Belém é segredo há quase 200 anos.\n\nEm 1834, os mosteiros e conventos foram fechados em Portugal. Para sobreviver, alguém ligado ao Mosteiro dos Jerônimos colocou à venda uns pastéis na loja ao lado. Hoje, só a família e os mestres confeiteiros conhecem a receita.\n\nTodo pastel de Belém é um pastel de nata, mas nem todo pastel de nata é de Belém. Qual você prefere? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#pasteldebelem #pasteldenata #historia\n\n⚠️ Vídeo feito com IA."
   }
  ]
 }

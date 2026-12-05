@@ -106,7 +106,7 @@ R = [
 
  dict(id=34, tema="Alves Reis: o homem que mandou imprimir dinheiro verdadeiro", tipo="Facto PT", selo=SELO_PT,
   lines=[
-   "Um português enganou o Banco de Portugal... com notas verdadeiras.",
+   "P@rr@, um português enganou o Banco de Portugal... com notas verdadeiras.",
    "Desafio: como o apanharam? Comenta antes do fim.",
    "Lisboa, mil novecentos e vinte e cinco. Alves Reis falsificou contratos em nome do banco.",
    "Com eles, enganou a gráfica oficial, em Londres, e mandou imprimir duzentas mil notas de quinhentos escudos.",
@@ -208,7 +208,7 @@ R = [
 
  dict(id=40, tema="A corte que fugiu para o Brasil (1807)", tipo="Facto PT/BR", selo=SELO_PT,
   lines=[
-   "Durante treze anos, a capital de Portugal foi no Brasil. E a viagem foi tudo menos bonita.",
+   "Que viagem de merd@: durante treze anos, a capital de Portugal foi no Brasil.",
    "Desafio: qual foi a pior praga a bordo? Comenta antes do fim.",
    "Mil oitocentos e sete. O exército de Napoleão entra em Portugal.",
    "Dom João mete a corte inteira nos navios, com o tesouro. Entre dez e quinze mil pessoas.",

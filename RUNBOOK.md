@@ -119,6 +119,7 @@ Regras:
   - v31: 1.º frame com imagem realista gerada por IA, no estilo da marca, e o resto com desenhos (medir 0:01 e 0:03).
   - v37 e v39: versões curtas (~37 s), para medir a % de quem vê até ao fim.
   - v35/v36: o par Parte 1/Parte 2, para ver se a parte 2 traz seguidores.
+  - v34 e v40: **asneira com "piii"** na L1 (pedido do João a 05/12). O áudio já traz o bip: não pôr outro bip por cima. As legendas saem com a palavra mascarada que está em `narr_final.json` ("P@rr@", "merd@"). No ecrã, a palavra mascarada treme, com zoom rápido no instante do bip. Nunca uma asneira dirigida a quem vê. Medir 0:03 e o tempo médio contra o resto do lote. Se ganhar, passa a 1 vídeo em cada 3, só em temas leves.
 - **Medir** como na 3.1.4, e também: comentários com resposta ao desafio e seguidores ganhos por vídeo. Registar em `learnings.md`.
 - Sugestão ao João (não automatizável): fixar um comentário com a resposta do desafio e responder aos comentários nas primeiras 2–3 h.
 

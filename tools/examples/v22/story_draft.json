@@ -1,0 +1,530 @@
+{
+ "seed": 221,
+ "twist": {
+  "word": "nunca",
+  "nth": 0
+ },
+ "shots": [
+  {
+   "tpl": "closeup",
+   "cam": "push",
+   "p": {
+    "tod": "gold",
+    "icons": [],
+    "bg": "#1a0e08"
+   },
+   "slam": "abobadavazia",
+   "b": {
+    "tpl": "closeup",
+    "cam": "drift",
+    "p": {
+     "tod": "dusk",
+     "icons": [
+      {
+       "n": "capelaslam",
+       "s": 1.8,
+       "x": 0,
+       "y": 0.56
+      }
+     ],
+     "bg": "#1a0e08"
+    }
+   },
+   "sec": 1
+  },
+  {
+   "tpl": "closeup",
+   "cam": "push",
+   "p": {
+    "tod": "gold",
+    "icons": [
+     {
+      "n": "batalhafachada",
+      "s": 1.7,
+      "x": 0,
+      "y": 0.6
+     }
+    ]
+   },
+   "b": {
+    "tpl": "closeup",
+    "cam": "drift",
+    "p": {
+     "tod": "gold",
+     "icons": [
+      {
+       "n": "crown",
+       "s": 2.0,
+       "x": 0,
+       "y": 0.58
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "Dom",
+     "nth": 0
+    }
+   },
+   "c": {
+    "tpl": "landscape",
+    "cam": "panR",
+    "p": {
+     "tod": "day",
+     "sky": "monastery",
+     "gnd": "stone",
+     "birds": 1,
+     "actors": [
+      {
+       "n": 1,
+       "types": [
+        "king"
+       ],
+       "mode": "point",
+       "x0": 540,
+       "spread": 0,
+       "dir": 1
+      },
+      {
+       "n": 3,
+       "types": [
+        "soldier",
+        "knight"
+       ],
+       "mode": "march",
+       "x0": 180,
+       "spread": 260,
+       "dir": 1
+      }
+     ]
+    },
+    "at": {
+     "word": "mandou",
+     "nth": 0
+    }
+   },
+   "sec": 1,
+   "d": {
+    "tpl": "closeup",
+    "cam": "drift",
+    "p": {
+     "tod": "fire",
+     "icons": [
+      {
+       "n": "sword",
+       "s": 1.7,
+       "x": 0,
+       "y": 0.3
+      }
+     ],
+     "below": [
+      {
+       "n": 4,
+       "mode": "cheer",
+       "types": [
+        "soldier",
+        "knight"
+       ],
+       "h": 300,
+       "y": 1900,
+       "spread": 820
+      }
+     ]
+    },
+    "at": {
+     "word": "vitória",
+     "nth": 0
+    }
+   }
+  },
+  {
+   "tpl": "closeup",
+   "cam": "push",
+   "p": {
+    "tod": "day",
+    "icons": [
+     {
+      "n": "andaime",
+      "s": 1.95,
+      "x": 0,
+      "y": 0.47
+     }
+    ]
+   },
+   "b": {
+    "tpl": "closeup",
+    "cam": "drift",
+    "p": {
+     "tod": "dusk",
+     "icons": [
+      {
+       "n": "hourglass",
+       "s": 2.0,
+       "x": 0,
+       "y": 0.47
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "duraram",
+     "nth": 0
+    }
+   },
+   "c": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "gold",
+     "icons": [
+      {
+       "n": "seterreis",
+       "s": 1.6,
+       "x": 0,
+       "y": 0.47
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "reinado",
+     "nth": 0
+    }
+   },
+   "sec": 1
+  },
+  {
+   "tpl": "interior",
+   "cam": "push",
+   "p": {
+    "kind": "hall",
+    "tod": "dusk",
+    "shaft": 1,
+    "actors": [
+     {
+      "n": 1,
+      "type": "king",
+      "mode": "point",
+      "h": 520,
+      "y": 1560,
+      "spread": 0,
+      "dir": 1,
+      "x0": 330
+     }
+    ],
+    "items": []
+   },
+   "b": {
+    "tpl": "closeup",
+    "cam": "drift",
+    "p": {
+     "tod": "gold",
+     "icons": [
+      {
+       "n": "capelaslam",
+       "s": 1.8,
+       "x": 0,
+       "y": 0.56
+      }
+     ]
+    },
+    "at": {
+     "word": "rotunda",
+     "nth": 0
+    }
+   },
+   "c": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "dusk",
+     "icons": [
+      {
+       "n": "crown",
+       "s": 1.1,
+       "x": 0,
+       "y": 0.28
+      },
+      {
+       "n": "tomb",
+       "s": 2.0,
+       "x": 0,
+       "y": 0.55
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "panteão",
+     "nth": 0
+    }
+   },
+   "d": {
+    "tpl": "closeup",
+    "cam": "pull",
+    "p": {
+     "tod": "gold",
+     "icons": [
+      {
+       "n": "abobadavazia",
+       "s": 2.0,
+       "x": 0,
+       "y": 0.47
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "Capelas",
+     "nth": 0
+    }
+   },
+   "sec": 1
+  },
+  {
+   "tpl": "landscape",
+   "cam": "panL",
+   "p": {
+    "tod": "day",
+    "sky": "monastery",
+    "gnd": "stone",
+    "actors": [
+     {
+      "n": 4,
+      "types": [
+       "man"
+      ],
+      "mode": "march",
+      "x0": 260,
+      "spread": 560,
+      "dir": -1
+     }
+    ]
+   },
+   "b": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "night",
+     "icons": [
+      {
+       "n": "candle",
+       "s": 1.9,
+       "x": 0,
+       "y": 0.4
+      }
+     ],
+     "bg": "#1a0e08",
+     "below": [
+      {
+       "n": 3,
+       "mode": "kneel",
+       "types": [
+        "monk",
+        "priest"
+       ],
+       "h": 300,
+       "y": 1900,
+       "spread": 700
+      }
+     ]
+    },
+    "at": {
+     "word": "Quatro",
+     "nth": 0
+    }
+   },
+   "sec": 1
+  },
+  {
+   "tpl": "closeup",
+   "cam": "pull",
+   "p": {
+    "tod": "grey",
+    "icons": [
+     {
+      "n": "andaime",
+      "s": 1.9,
+      "x": 0,
+      "y": 0.47
+     }
+    ]
+   },
+   "b": {
+    "tpl": "closeup",
+    "cam": "drift",
+    "p": {
+     "tod": "dawn",
+     "icons": [
+      {
+       "n": "capelaslam",
+       "s": 1.8,
+       "x": 0,
+       "y": 0.56
+      }
+     ]
+    },
+    "at": {
+     "word": "abóbada",
+     "nth": 0
+    }
+   },
+   "c": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "dusk",
+     "icons": [
+      {
+       "n": "abobadavazia",
+       "s": 2.05,
+       "x": 0,
+       "y": 0.47
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "nunca",
+     "nth": 0
+    }
+   },
+   "sec": 1
+  },
+  {
+   "tpl": "closeup",
+   "cam": "drift",
+   "p": {
+    "tod": "gold",
+    "icons": [
+     {
+      "n": "capelaslam",
+      "s": 1.8,
+      "x": 0,
+      "y": 0.56
+     }
+    ]
+   },
+   "b": {
+    "tpl": "landscape",
+    "cam": "panR",
+    "p": {
+     "tod": "dawn",
+     "sky": "ruins",
+     "gnd": "stone",
+     "birds": 2
+    },
+    "at": {
+     "word": "ficaram",
+     "nth": 0
+    }
+   },
+   "c": {
+    "tpl": "interior",
+    "cam": "drift",
+    "p": {
+     "kind": "hall",
+     "tod": "gold",
+     "shaft": 1,
+     "actors": [
+      {
+       "n": 3,
+       "types": [
+        "man",
+        "woman",
+        "top"
+       ],
+       "mode": "look",
+       "x0": 300,
+       "spread": 480,
+       "dir": 1
+      }
+     ],
+     "items": []
+    },
+    "at": {
+     "word": "continuam",
+     "nth": 0
+    }
+   },
+   "sec": 1
+  },
+  {
+   "tpl": "closeup",
+   "cam": "push",
+   "p": {
+    "tod": "gold",
+    "icons": [
+     {
+      "n": "seterreis",
+      "s": 1.6,
+      "x": 0,
+      "y": 0.47
+     }
+    ],
+    "bg": "#1a0e08"
+   },
+   "b": {
+    "tpl": "closeup",
+    "cam": "drift",
+    "p": {
+     "tod": "dusk",
+     "icons": [
+      {
+       "n": "hourglass",
+       "s": 2.0,
+       "x": 0,
+       "y": 0.47
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "séculos,",
+     "nth": 0
+    }
+   },
+   "c": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "gold",
+     "icons": [
+      {
+       "n": "question",
+       "s": 2.1,
+       "x": 0,
+       "y": 0.45
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "terminado?",
+     "nth": 0
+    }
+   },
+   "d": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "gold",
+     "icons": [
+      {
+       "n": "abobadavazia",
+       "s": 2.0,
+       "x": 0,
+       "y": 0.45
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "Conte",
+     "nth": 0
+    }
+   },
+   "sec": 1
+  }
+ ]
+}

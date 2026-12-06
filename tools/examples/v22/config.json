@@ -1,0 +1,185 @@
+{
+ "abertura": 2,
+ "hook": [
+  "POR QUE ESTE TETO",
+  "É ASSIM?"
+ ],
+ "bridge": {
+  "text": "DURANTE QUANTOS\nREIS DUROU A OBRA?"
+ },
+ "tags": [
+  {
+   "at": {
+    "word": "construí-lo"
+   },
+   "text": "MOSTEIRO\nDA BATALHA",
+   "dur": 2.0,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "Aljubarrota."
+   },
+   "text": "VITÓRIA EM\nALJUBARROTA",
+   "dur": 1.8,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "1386"
+   },
+   "text": "1386: COMEÇAM\nAS OBRAS",
+   "dur": 2.2,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "reis."
+   },
+   "text": "REINADO DE\nSETE REIS",
+   "dur": 1.8,
+   "kind": "p"
+  },
+  {
+   "at": {
+    "word": "panteão"
+   },
+   "text": "PANTEÃO\nREAL",
+   "dur": 1.6,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "Imperfeitas."
+   },
+   "text": "CAPELAS\nIMPERFEITAS",
+   "dur": 2.2,
+   "kind": "p"
+  },
+  {
+   "at": {
+    "word": "Quatro"
+   },
+   "text": "QUATRO ANOS\nDEPOIS...",
+   "dur": 1.7,
+   "kind": "t"
+  },
+  {
+   "at": {
+    "word": "abóbada"
+   },
+   "text": "SEM ABÓBADA\nCENTRAL",
+   "dur": 2.4,
+   "kind": "p"
+  },
+  {
+   "at": {
+    "word": "gostaria"
+   },
+   "text": "VER TERMINADO\nO QUÊ?",
+   "dur": 2.0,
+   "kind": "d"
+  }
+ ],
+ "keywords": [
+  "teto",
+  "inacabado",
+  "séculos",
+  "Mosteiro",
+  "Batalha",
+  "Aljubarrota",
+  "obras",
+  "1386",
+  "reis",
+  "rotunda",
+  "panteão",
+  "Capelas",
+  "Imperfeitas",
+  "1434",
+  "morreu",
+  "parou",
+  "abóbada",
+  "nunca",
+  "imperfeitas",
+  "terminado"
+ ],
+ "alert_words": [
+  "inacabado",
+  "morreu",
+  "parou",
+  "nunca"
+ ],
+ "sfx": [
+  {
+   "at": 0.06,
+   "kind": "pop",
+   "gain": 0.4
+  },
+  {
+   "at": 1.45,
+   "kind": "rustle",
+   "gain": 0.35
+  },
+  {
+   "at": 6.38,
+   "kind": "bellhi",
+   "gain": 0.3
+  },
+  {
+   "at": 16.95,
+   "kind": "chime",
+   "gain": 0.6
+  },
+  {
+   "at": 20.95,
+   "kind": "thump",
+   "gain": 0.4
+  },
+  {
+   "at": 23.16,
+   "kind": "stab",
+   "gain": 0.6
+  },
+  {
+   "at": 27.28,
+   "kind": "riser",
+   "gain": 0.5
+  },
+  {
+   "at": 30.05,
+   "kind": "belllo",
+   "gain": 0.4
+  },
+  {
+   "at": 32.83,
+   "kind": "stab",
+   "gain": 0.65
+  },
+  {
+   "at": 48.7,
+   "kind": "bellhi",
+   "gain": 0.3
+  }
+ ],
+ "loops": [
+  {
+   "kind": "clack",
+   "from": 10.3,
+   "to": 13.0,
+   "every": 0.55,
+   "gain": 0.3
+  },
+  {
+   "kind": "clocktick",
+   "from": 28.48,
+   "to": 29.9,
+   "every": 0.5,
+   "accel": 0.97,
+   "min": 0.3,
+   "gain": 0.35
+  }
+ ],
+ "music": "dark",
+ "punch_gap": 2.0,
+ "loop_end": true
+}

@@ -155,7 +155,7 @@
    "video": 19,
    "date": "2026-12-05",
    "time": "18:00",
-   "status": "scheduled",
+   "status": "published",
    "title": "Gago Coutinho e Sacadura Cabral cruzam o Atlântico Sul (1922)",
    "tiktokTitle": "✈️ Um oceano, três aviões",
    "hookStyle": "B · Afirmação + contador (abertura v2, título sem desfecho)",
@@ -194,6 +194,21 @@
    "bufferPostId": "6b13ea4e67dfba605a87d845",
    "duration": 57.4,
    "description": "🥧 A receita do pastel de Belém é segredo há quase 200 anos.\n\nEm 1834, os mosteiros e conventos foram fechados em Portugal. Para sobreviver, alguém ligado ao Mosteiro dos Jerônimos colocou à venda uns pastéis na loja ao lado. Hoje, só a família e os mestres confeiteiros conhecem a receita.\n\nTodo pastel de Belém é um pastel de nata, mas nem todo pastel de nata é de Belém. Qual você prefere? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#pasteldebelem #pasteldenata #historia\n\n⚠️ Vídeo feito com IA."
+  },
+  {
+   "id": "v22",
+   "video": 22,
+   "date": "2026-12-08",
+   "time": "18:00",
+   "status": "scheduled",
+   "title": "Capelas Imperfeitas da Batalha (1434)",
+   "tiktokTitle": "🏛️ Por que este teto é assim?",
+   "hookStyle": "F · Pergunta prática (porquê) (abertura v2, título sem desfecho)",
+   "hookText": "POR QUE ESTE TETO É ASSIM? · DURANTE QUANTOS REIS DUROU A OBRA?",
+   "videoUrl": "https://raw.githubusercontent.com/proseven222/galo-videos/main/videos/galo_capelas_batalha_v22.mp4",
+   "bufferPostId": "6b153c501835e1e9e93dafb2",
+   "duration": 51.1,
+   "description": "🏛️ Por que este teto é assim?\n\nNo Mosteiro da Batalha, as obras começaram em 1386 e duraram cerca de dois séculos, no reinado de sete reis. As Capelas Imperfeitas foram encomendadas por Dom Duarte como panteão real, por volta de 1434. Quatro anos depois, o rei morreu e a grande abóbada central nunca chegou a ser construída.\n\nO que você gostaria de ver terminado? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#mosteirodabatalha #capelasimperfeitas #historia\n\n⚠️ Vídeo feito com IA."
   }
  ]
 }

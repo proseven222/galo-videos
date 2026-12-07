@@ -19,7 +19,7 @@ Conversa com o utilizador em **PT-PT**. Vídeo, legendas e descrição em **PT-B
 - Buffer: `get_account` (organização), `list_posts` com `status:["sent"]`, `includeMetrics:true`, canal `6b059f178541f09ecb8a802e` (TikTok `ogalosabetudo`). Se as métricas não vierem (falta de permissão), registar isso e seguir.
 - O Caderno de Regras Ativas tem no máximo 5 regras; a tarefa diária não acrescenta regras ativas novas (correções técnicas vão para este RUNBOOK, ideias para "Experiências"; a auditoria semanal de domingo só apresenta propostas; o Caderno só muda depois de o João concordar).
 - Atualizar a tabela em `learnings.md` (vídeo, estilo de gancho, visualizações, gostos, comentários, partilhas, retenção se existir) e escrever 2–3 linhas de conclusão: que estilo de gancho/overlay funcionou melhor.
-- Escolher o estilo de gancho do vídeo de hoje: usar o que está a ganhar, mas **a cada 3 vídeos testar um estilo diferente** (A/B). Estilos em `learnings.md`.
+- Escolher o estilo de gancho do vídeo de hoje: usar o que está a ganhar, mas **a cada 3 vídeos testar um estilo diferente** (A/B). Estilos em `learnings.md` (o B está retirado desde 07/12, ver 3.1.6).
 - Uma vez por semana (segunda-feira): fazer 2–3 `WebSearch` sobre ganchos que estão a funcionar em TikTok de história/curiosidades (PT-BR) e anotar o que adaptar.
 
 **Acordo com o João (26/11/2026): analisar primeiro, mudar depois.** O João envia as métricas de cada vídeo 24 h depois de sair. Analisa-se o que correu bem ou mal e porquê, e só depois se decide **com ele** o que muda e se vale a pena. A tarefa diária aplica o que já está aprovado (incluindo a alternância de estilos de gancho) e regista ideias novas em `learnings.md` como propostas, sem alterar regras, RUNBOOK ou código por iniciativa própria (exceção: corrigir erros que impeçam ou estraguem a produção, avisando no resumo).
@@ -135,6 +135,13 @@ Regras:
 - **Medir** como na 3.1.4, e também: comentários com resposta ao desafio e seguidores ganhos por vídeo. Registar em `learnings.md`.
 - Sugestão ao João (não automatizável): fixar um comentário com a resposta do desafio e responder aos comentários nas primeiras 2–3 h.
 
+### 3.1.6 Sem contador no gancho; estilo B retirado (pedido do João a 07/12/2026: «altera o necessário para aumentar a retenção e visualizações»; **do vídeo 24 em diante**)
+Porquê: o estilo B (afirmação + contador) tem 3 vídeos e os 3 piores arranques: 0:03 de 41 % (v09), 34 % (v16) e 34 % (v19), com tempo médio de 13,4 %, 12 % e 10,1 % da duração; os A com título pergunta (v11, v14, v17, v18) ficaram entre 42 % e 55 % aos 0:03. O v19 já tinha o título sem desfecho (3.1.3) e mesmo assim ficou em 34 %: o contador com rótulo conta como 2 blocos de texto (4 no total aos 0:03), e o número tapa a «coisa» (v19: «8000» por cima do play).
+- **Nenhum `counter` no gancho.** Só se o número for a própria «coisa» do vídeo (ex.: «400 pessoas dançaram»): nesse caso `"counter_is_thing": true` no `config.json` e **sem rótulo** (`label` vazio). O `check_abertura.py` reprova um vídeo ≥24 com `counter` sem esta marca ou com rótulo.
+- **Máximo 3 blocos de texto nos primeiros 3 s**: título + legenda + selo (opcional). O contador conta como um bloco.
+- **Estilo B retirado da alternância.** O teste de estilo de 3 em 3 vídeos (RUNBOOK 2) escolhe entre C, D, E e F (A continua por omissão), sempre com título sem desfecho (3.1.3) e a fórmula do v17 (3.1.4). Próximo teste: v25. O formato Desafio (v31–v40, 3.1.5) não usa contador.
+- Medir como em 3.1.4. Se os A sem contador não melhorarem o 0:03 médio (hoje 42–55 %), voltar a discutir com o João; a decisão é reversível.
+
 ### 3.2 Render (cerca de 4–6 minutos)
 ```
 cd /home/claude/kit && rm -f out/doneNN.txt && ./renderv.sh NN      # gera out/videoNN_silent.mp4
@@ -148,7 +155,7 @@ Não imprimir os logs de render com `tail` (usam `\r`); verificar com `ls out/do
  "stamp":["SELO L1","SELO L2"],                  // selo âmbar a partir de 1,45 s: facto verificável da narração que não revele o desfecho (3.1.3)
  "abertura":2,                                    // obrigatório do v16 em diante (3.1.2)
  "bridge":{"text":"PERGUNTA\nEM GRANDE"},         // ponte dos 3 s: 2 linhas, 18 caracteres no máximo cada
- "counter":{"to":461,"label":"SOLDADOS · 1859"}, // opcional: contador que sobe no gancho (só se houver um número forte na narração)
+ "counter":{"to":461,"label":"SOLDADOS · 1859"}, // do v24 em diante PROIBIDO no gancho, salvo se o número for a própria «coisa» (`"counter_is_thing":true`, sem rótulo; ver 3.1.6)
  "tags":[{"at":{"word":"1859","nth":0,"off":-0.05},"text":"LINHA A\nLINHA B","dur":2.4,"kind":"d|t|p"}],
  "keywords":["palavra","outra"],                 // palavras que recebem zoom de impacto
  "sfx":[{"at":31.7,"kind":"cannon","gain":0.6}],

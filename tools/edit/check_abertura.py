@@ -68,6 +68,12 @@ if v2:
         erros.append('timing.json sem early_tpl: voltar a correr o retime.py')
     elif any(tpl == 'map' for _, tpl in early):
         erros.append(f'plano "map" antes dos 7 s {[t for t, tpl in early if tpl == "map"]}: usar closeup, objeto ou figuras')
+# contador no gancho: proibido do v24 em diante, salvo se o numero for a propria "coisa" (RUNBOOK 3.1.6)
+if numero is not None and numero >= 24 and CFG.get('counter'):
+    if not CFG.get('counter_is_thing'):
+        erros.append('contador no gancho proibido do v24 em diante (RUNBOOK 3.1.6); so com "counter_is_thing": true se o numero for a propria "coisa"')
+    elif (CFG['counter'].get('label') or '').strip():
+        erros.append('contador sem rotulo (RUNBOOK 3.1.6): retirar "label"')
 # 2) selo entre 3,45 e 7 s: tem de haver um, e nao pode ser so a data
 DATA = r'(\d+|janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro|século|ano|de|do|em|a\.?c\.?|d\.?c\.?|[ivxl]+|[·,.\-/])'
 cedo = [txt for t, txt in tags if 3.45 <= t < 7.0] + ([ponte] if ponte else [])

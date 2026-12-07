@@ -1,0 +1,497 @@
+{
+ "seed": 231,
+ "twist": {
+  "word": "definitiva",
+  "nth": 0
+ },
+ "shots": [
+  {
+   "tpl": "closeup",
+   "cam": "push",
+   "p": {
+    "tod": "gold",
+    "icons": [],
+    "bg": "#1a0e08"
+   },
+   "slam": "univslam",
+   "b": {
+    "tpl": "closeup",
+    "cam": "drift",
+    "p": {
+     "tod": "dusk",
+     "icons": [
+      {
+       "n": "cincoz",
+       "s": 1.7,
+       "x": 0,
+       "y": 0.56
+      }
+     ],
+     "bg": "#1a0e08"
+    }
+   },
+   "sec": 1
+  },
+  {
+   "tpl": "landscape",
+   "cam": "panR",
+   "p": {
+    "tod": "day",
+    "sky": "city",
+    "gnd": "stone",
+    "birds": 1,
+    "actors": [
+     {
+      "n": 1,
+      "types": [
+       "king"
+      ],
+      "mode": "point",
+      "x0": 540,
+      "spread": 0,
+      "dir": 1
+     },
+     {
+      "n": 3,
+      "types": [
+       "scholar",
+       "man"
+      ],
+      "mode": "march",
+      "x0": 180,
+      "spread": 260,
+      "dir": 1
+     }
+    ]
+   },
+   "b": {
+    "tpl": "closeup",
+    "cam": "drift",
+    "p": {
+     "tod": "gold",
+     "icons": [
+      {
+       "n": "crown",
+       "s": 2.0,
+       "x": 0,
+       "y": 0.5
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "rei",
+     "nth": 0
+    }
+   },
+   "c": {
+    "tpl": "landscape",
+    "cam": "panL",
+    "p": {
+     "tod": "dusk",
+     "sky": "port",
+     "gnd": "stone",
+     "birds": 2,
+     "actors": [
+      {
+       "n": 2,
+       "types": [
+        "scholar"
+       ],
+       "mode": "look",
+       "x0": 300,
+       "spread": 300,
+       "dir": 1
+      }
+     ]
+    },
+    "at": {
+     "word": "começou",
+     "nth": 0
+    }
+   },
+   "sec": 1
+  },
+  {
+   "tpl": "closeup",
+   "cam": "push",
+   "p": {
+    "tod": "day",
+    "icons": [
+     {
+      "n": "univcarroca",
+      "s": 1.7,
+      "x": 0,
+      "y": 0.5
+     }
+    ]
+   },
+   "b": {
+    "tpl": "closeup",
+    "cam": "drift",
+    "p": {
+     "tod": "dusk",
+     "icons": [
+      {
+       "n": "hourglass",
+       "s": 2.0,
+       "x": 0,
+       "y": 0.47
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "30",
+     "nth": 0
+    }
+   },
+   "c": {
+    "tpl": "landscape",
+    "cam": "panL",
+    "p": {
+     "tod": "gold",
+     "sky": "city",
+     "gnd": "stone",
+     "actors": [
+      {
+       "n": 4,
+       "types": [
+        "scholar",
+        "man"
+       ],
+       "mode": "march",
+       "x0": 560,
+       "spread": 420,
+       "dir": -1
+      }
+     ]
+    },
+    "at": {
+     "word": "voltou",
+     "nth": 0
+    }
+   },
+   "sec": 1
+  },
+  {
+   "tpl": "closeup",
+   "cam": "drift",
+   "p": {
+    "tod": "gold",
+    "icons": [
+     {
+      "n": "duasuniv",
+      "s": 1.5,
+      "x": 0,
+      "y": 0.5
+     }
+    ]
+   },
+   "b": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "day",
+     "icons": [
+      {
+       "n": "univcarroca",
+       "s": 1.7,
+       "x": 0,
+       "y": 0.5
+      }
+     ]
+    },
+    "at": {
+     "word": "outra",
+     "nth": 0
+    }
+   },
+   "c": {
+    "tpl": "landscape",
+    "cam": "panR",
+    "p": {
+     "tod": "dusk",
+     "sky": "city",
+     "gnd": "stone",
+     "actors": [
+      {
+       "n": 4,
+       "types": [
+        "scholar",
+        "man"
+       ],
+       "mode": "march",
+       "x0": 180,
+       "spread": 420,
+       "dir": 1
+      }
+     ]
+    },
+    "at": {
+     "word": "1377",
+     "nth": 0
+    }
+   },
+   "d": {
+    "tpl": "closeup",
+    "cam": "drift",
+    "p": {
+     "tod": "night",
+     "icons": [
+      {
+       "n": "duasuniv",
+       "s": 1.5,
+       "x": 0,
+       "y": 0.5
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "voltou",
+     "nth": 0
+    }
+   },
+   "sec": 1
+  },
+  {
+   "tpl": "closeup",
+   "cam": "push",
+   "p": {
+    "tod": "dusk",
+    "icons": [
+     {
+      "n": "hourglass",
+      "s": 2.1,
+      "x": 0,
+      "y": 0.47
+     }
+    ],
+    "bg": "#1a0e08"
+   },
+   "b": {
+    "tpl": "interior",
+    "cam": "drift",
+    "p": {
+     "kind": "archive",
+     "tod": "dusk",
+     "shaft": 1,
+     "actors": [
+      {
+       "n": 2,
+       "type": "scholar",
+       "mode": "look",
+       "h": 420,
+       "y": 1560,
+       "spread": 520,
+       "dir": 1,
+       "x0": 300
+      }
+     ],
+     "items": []
+    },
+    "at": {
+     "word": "cerca",
+     "nth": 0
+    }
+   },
+   "sec": 1
+  },
+  {
+   "tpl": "closeup",
+   "cam": "push",
+   "p": {
+    "tod": "gold",
+    "icons": [
+     {
+      "n": "crown",
+      "s": 2.0,
+      "x": 0,
+      "y": 0.5
+     }
+    ],
+    "bg": "#1a0e08"
+   },
+   "b": {
+    "tpl": "closeup",
+    "cam": "drift",
+    "p": {
+     "tod": "day",
+     "icons": [
+      {
+       "n": "scroll",
+       "s": 2.0,
+       "x": 0,
+       "y": 0.5
+      }
+     ]
+    },
+    "at": {
+     "word": "ordenou",
+     "nth": 0
+    }
+   },
+   "c": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "gold",
+     "icons": [
+      {
+       "n": "univslam",
+       "s": 1.9,
+       "x": 0,
+       "y": 0.52
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "definitiva",
+     "nth": 0
+    }
+   },
+   "sec": 1
+  },
+  {
+   "tpl": "landscape",
+   "cam": "panR",
+   "p": {
+    "tod": "day",
+    "sky": "castle",
+    "gnd": "stone",
+    "birds": 1,
+    "actors": [
+     {
+      "n": 4,
+      "types": [
+       "scholar",
+       "man"
+      ],
+      "mode": "march",
+      "x0": 200,
+      "spread": 520,
+      "dir": 1
+     }
+    ]
+   },
+   "b": {
+    "tpl": "closeup",
+    "cam": "drift",
+    "p": {
+     "tod": "gold",
+     "icons": [
+      {
+       "n": "book",
+       "s": 2.0,
+       "x": 0,
+       "y": 0.5
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "faculdades",
+     "nth": 0
+    }
+   },
+   "c": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "dusk",
+     "icons": [
+      {
+       "n": "castle",
+       "s": 1.8,
+       "x": 0,
+       "y": 0.5
+      }
+     ]
+    },
+    "at": {
+     "word": "Paço",
+     "nth": 0
+    }
+   },
+   "sec": 1
+  },
+  {
+   "tpl": "closeup",
+   "cam": "push",
+   "p": {
+    "tod": "gold",
+    "icons": [
+     {
+      "n": "globe",
+      "s": 2.0,
+      "x": 0,
+      "y": 0.47
+     }
+    ],
+    "bg": "#1a0e08"
+   },
+   "b": {
+    "tpl": "closeup",
+    "cam": "drift",
+    "p": {
+     "tod": "dusk",
+     "icons": [
+      {
+       "n": "tower",
+       "s": 2.0,
+       "x": 0,
+       "y": 0.5
+      }
+     ]
+    },
+    "at": {
+     "word": "Patrimônio",
+     "nth": 0
+    }
+   },
+   "c": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "gold",
+     "icons": [
+      {
+       "n": "question",
+       "s": 2.1,
+       "x": 0,
+       "y": 0.45
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "Qual",
+     "nth": 0
+    }
+   },
+   "d": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "gold",
+     "icons": [
+      {
+       "n": "univslam",
+       "s": 1.9,
+       "x": 0,
+       "y": 0.52
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "Diga",
+     "nth": 0
+    }
+   },
+   "sec": 1
+  }
+ ]
+}

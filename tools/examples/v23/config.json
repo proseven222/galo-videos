@@ -1,0 +1,33 @@
+{
+ "abertura": 2,
+ "hook": ["UMA UNIVERSIDADE", "MUDOU DE CIDADE?"],
+ "bridge": {"text": "EM QUE CIDADE\nFICOU DE VEZ?"},
+ "tags": [
+  {"at": {"word": "rei"}, "text": "FUNDADA PELO\nREI DOM DINIS", "dur": 2.0, "kind": "d"},
+  {"at": {"word": "1308"}, "text": "1308:\nPARA COIMBRA", "dur": 2.0, "kind": "d"},
+  {"at": {"word": "1354"}, "text": "1354:\nOUTRA VEZ COIMBRA", "dur": 2.0, "kind": "d"},
+  {"at": {"word": "1377"}, "text": "1377:\nVOLTA A LISBOA", "dur": 2.0, "kind": "d"},
+  {"at": {"word": "Coimbra.", "nth": 3}, "text": "FICOU EM\nCOIMBRA", "dur": 2.2, "kind": "p"},
+  {"at": {"word": "Patrimônio"}, "text": "PATRIMÔNIO\nMUNDIAL", "dur": 2.0, "kind": "d"},
+  {"at": {"word": "Qual"}, "text": "QUAL MARCOU\nVOCÊ?", "dur": 2.0, "kind": "d"}
+ ],
+ "keywords": ["universidade", "cidade", "cinco", "Dinis", "Coimbra", "Lisboa", "1308", "1354", "1377", "definitiva", "UNESCO"],
+ "alert_words": ["mudou", "voltou", "cinco", "definitiva"],
+ "sfx": [
+  {"at": 0.06, "kind": "pop", "gain": 0.4},
+  {"at": 1.45, "kind": "rustle", "gain": 0.35},
+  {"at": 12.0, "kind": "thump", "gain": 0.35},
+  {"at": 19.2, "kind": "thump", "gain": 0.35},
+  {"at": 23.1, "kind": "thump", "gain": 0.35},
+  {"at": 32.98, "kind": "chime", "gain": 0.6},
+  {"at": 48.7, "kind": "bellhi", "gain": 0.3}
+ ],
+ "loops": [
+  {"kind": "clack", "from": 10.0, "to": 12.6, "every": 0.45, "gain": 0.3},
+  {"kind": "clack", "from": 16.2, "to": 18.6, "every": 0.45, "gain": 0.3},
+  {"kind": "clocktick", "from": 24.4, "to": 27.0, "every": 0.5, "accel": 0.97, "min": 0.3, "gain": 0.35}
+ ],
+ "music": "quirky",
+ "punch_gap": 2.0,
+ "loop_end": true
+}

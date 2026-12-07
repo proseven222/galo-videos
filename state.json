@@ -1,6 +1,6 @@
 {
- "next_video": 23,
- "next_publish_date": "2026-12-09",
+ "next_video": 24,
+ "next_publish_date": "2026-12-10",
  "timezone": "Europe/Lisbon",
  "publish_time": "18:00",
  "buffer_channel_id": "6b059f178541f09ecb8a802e",
@@ -131,6 +131,15 @@
    "hook_text": "POR QUE ESTE TETO / É ASSIM?",
    "file": "videos/galo_capelas_batalha_v22.mp4",
    "note": "abertura v2 + fórmula v17; ponte DURANTE QUANTOS REIS DUROU A OBRA?; 25 planos (média 2,05 s); 51,1 s, -1,6 dBTP, 60 MB; ícones novos abobadavazia, capelaslam, batalhafachada, seterreis, andaime"
+  },
+  {
+   "video": 23,
+   "date": "2026-12-09",
+   "post_id": "6b168c7f7112d89e6826263c",
+   "hook_style": "A-pergunta chocante",
+   "hook_text": "UMA UNIVERSIDADE / MUDOU DE CIDADE?",
+   "file": "videos/galo_universidade_coimbra_v23.mp4",
+   "note": "abertura v2 + fórmula v17 (3.1.4); sem selo nem contador; ponte EM QUE CIDADE / FICOU DE VEZ? (resposta aos 33,0 s, FICOU EM COIMBRA); etiqueta FUNDADA PELO REI DOM DINIS aos ~5,9 s; fecho com etiqueta QUAL MARCOU VOCÊ? (pergunta aberta); 24 planos (média 2,13 s, máx. 3,9 s); reviravolta em 'definitiva' (32,0 s); quirky + clack/clocktick/thump; ícones novos univslam, duasuniv, univcarroca, cincoz; 51,1 s, -1,6 dBTP, 57 MB"
   }
  ],
  "errors": [

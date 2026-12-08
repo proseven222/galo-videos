@@ -1,6 +1,6 @@
 {
  "abertura": 2,
- "hook": ["DINHEIRO VERDADEIRO", "IMPRESSO POR UM VIGARISTA?"],
+ "hook": ["DINHEIRO VERDADEIRO", "DE UM VIGARISTA?"],
  "stamp": ["O QUE A ESCOLA", "NÃO TE CONTOU"],
  "bridge": {"text": "COMO O\nAPANHARAM?"},
  "desafio": {"at": {"word": "Desafio:"}, "until": 14.7},

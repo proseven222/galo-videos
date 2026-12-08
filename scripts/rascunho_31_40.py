@@ -114,7 +114,7 @@ R = [
    "[laughs] E para as gastar... abriu o próprio banco.",
    "A resposta? [whispers] Havia notas com o mesmo número de série. Foi preso, e o escândalo abalou a Primeira República.",
    "Gênio ou vigarista? Manda ao amigo que tem sempre um plano para ficar rico. Amanhã: o rei que desapareceu numa batalha. " + CTA],
-  gancho=["DINHEIRO VERDADEIRO", "IMPRESSO POR UM VIGARISTA?"], ponte="COMO O\nAPANHARAM?",
+  gancho=["DINHEIRO VERDADEIRO", "DE UM VIGARISTA?"], ponte="COMO O\nAPANHARAM?",
   resposta="L7: números de série repetidos", twist="mesmo", versus=["GÊNIO?", "VIGARISTA?"],
   desenhos="contrato a ser carimbado com força, prensa a cuspir notas em rajada, pilha de notas a crescer até sair do ecrã, contador 0 -> 200 000, fachada do banco novo a surgir, lupa a deslizar sobre duas notas iguais com X vermelho piscando (sem dígitos legíveis), algemas a fechar",
   som="prensa em loop, chuva de notas, caixa registadora, carimbo, algemas; música quirky",

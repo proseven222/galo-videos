@@ -53,7 +53,7 @@ header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;
 .nav{display:flex;gap:6px}
 .nav button{background:var(--surface-2);border:1px solid var(--line);border-radius:10px;height:34px;min-width:34px;padding:0 12px;font-weight:600;font-size:13px}
 .nav button:hover{border-color:var(--amber)}
-.dow,.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.dow,.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
 .dow div{font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--ink-3);text-align:center;padding-bottom:6px}
 .day{position:relative;aspect-ratio:1/1.12;min-height:62px;border-radius:10px;background:var(--surface-2);padding:5px 6px;overflow:hidden;border:1.5px solid transparent;text-align:left;display:block;width:100%}
 .day.out{opacity:.38}
@@ -67,6 +67,11 @@ header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;
 .day.has .vn{position:absolute;right:6px;top:4px;z-index:2;font-size:11px;font-weight:700;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
 .day.has.sel{outline:3px solid var(--amber);outline-offset:1px}
 .day.done::before{content:"✓";position:absolute;z-index:3;right:6px;bottom:3px;font-size:13px;font-weight:800;color:#fff;background:var(--ok);border-radius:50%;width:18px;height:18px;line-height:18px;text-align:center}
+.day.has.plan{background:var(--surface);border:1.5px dashed var(--ink-3)}
+.day.has.plan::after{display:none}
+.day.has.plan .n{color:var(--ink-2);text-shadow:none}
+.day.has.plan .vn{display:block;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;font-size:14px;color:var(--ink-2);text-shadow:none}
+.day.has.plan .t{background:var(--surface-2);color:var(--ink-3)}
 .legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:12.5px;color:var(--ink-2)}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
 
@@ -78,6 +83,7 @@ header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;
 .badge{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;background:var(--amber-soft);color:var(--amber-ink)}
 .badge.ok{background:var(--ok-soft);color:var(--ok)}
 .badge.err{background:var(--warn-soft);color:var(--warn)}
+.badge.plan{background:var(--surface-2);color:var(--ink-2);border:1px dashed var(--ink-3)}
 .when{font-size:14px;font-weight:600;margin-top:8px}
 .when span{color:var(--ink-3);font-weight:500}
 .detail .body{padding:0 16px 16px}
@@ -88,6 +94,9 @@ header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;
 .btn{display:inline-flex;align-items:center;gap:6px;border-radius:10px;padding:8px 14px;font-weight:600;font-size:13.5px;text-decoration:none;border:1px solid var(--line);background:var(--surface-2)}
 .btn.pri{background:var(--amber);color:#1b1200;border-color:transparent}
 .btn:hover{filter:brightness(1.06)}
+.ph{display:flex;align-items:center;justify-content:center;border:1.5px dashed var(--ink-3);color:var(--ink-3);font-weight:700}
+.item .ph{width:42px;aspect-ratio:9/16;border-radius:7px;flex:none;font-size:13px}
+.poster.ph{font-size:20px;border:1.5px dashed var(--ink-3)}
 .empty{padding:28px 16px;text-align:center;color:var(--ink-3)}
 
 .list{padding:6px 8px 8px}
@@ -103,7 +112,7 @@ header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;
 .foot{margin-top:22px;font-size:12.5px;color:var(--ink-3);text-align:center}
 
 @media (max-width:900px){
-  .grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:minmax(0,1fr)}
   .kpis{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:480px){
@@ -113,6 +122,7 @@ header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;
   .day{min-height:52px;padding:3px 4px}
   .day.has .t{font-size:10px;line-height:16px;padding:0 4px}
   .day.has .vn{display:none}
+  .day.has.plan .vn{display:block;font-size:12px}
   .poster{width:80px}
   .upd{text-align:left}
 }
@@ -138,6 +148,7 @@ header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;
       <div class="legend">
         <span><i style="background:var(--amber)"></i>Agendado (hora de Lisboa)</span>
         <span><i style="background:var(--ok)"></i>Já publicado</span>
+        <span><i style="border:1.5px dashed var(--ink-3)"></i>Por agendar (data prevista)</span>
       </div>
     </section>
 
@@ -155,7 +166,7 @@ header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;
 (function(){
   var D = window.GALO_DATA || {posts:[]};
   var posts = (D.posts||[]).slice().sort(function(a,b){return (a.date+a.time)<(b.date+b.time)?-1:1});
-  var TOTAL = (D.meta && D.meta.totalScripts) || 30;
+  var TOTAL = (D.meta && D.meta.totalScripts) || 40;
   var MONTHS = ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
   var WD = ['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
 
@@ -172,7 +183,9 @@ header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;
   function key(y,m,d){return y+'-'+pad(m+1)+'-'+pad(d)}
   function fmtDate(date){var p=date.split('-').map(Number);var d=new Date(Date.UTC(p[0],p[1]-1,p[2]));return WD[d.getUTCDay()]+', '+p[2]+' de '+MONTHS[p[1]-1]+' de '+p[0]}
   function isDone(p){return p.status==='published'||(p.status==='scheduled'&&lisbon(p.date,p.time)<Date.now())}
+  function isPlan(p){return p.status==='planned'}
   function badge(p){
+    if(isPlan(p)) return '<span class="badge plan">Por agendar</span>';
     if(p.status==='error') return '<span class="badge err">Erro</span>';
     if(isDone(p)) return '<span class="badge ok">Publicado</span>';
     return '<span class="badge">Agendado</span>';
@@ -181,27 +194,29 @@ header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;
 
   var byDate={}; posts.forEach(function(p){byDate[p.date]=p});
   var now=new Date();
-  var upcoming=posts.filter(function(p){return !isDone(p) && p.status!=='error'});
+  var upcoming=posts.filter(function(p){return !isDone(p) && !isPlan(p) && p.status!=='error'});
+  var planned=posts.filter(isPlan);
   var sel = upcoming[0] || posts[posts.length-1] || null;
   var view = sel ? {y:+sel.date.slice(0,4), m:+sel.date.slice(5,7)-1} : {y:now.getFullYear(), m:now.getMonth()};
 
   function kpis(){
-    var next=upcoming[0], last=posts.length?posts[posts.length-1]:null;
-    var lastNum = posts.reduce(function(a,p){return Math.max(a,p.video||0)},0);
-    var left = Math.max(0,TOTAL-lastNum);
+    var made=posts.filter(function(p){return !isPlan(p) && p.status!=='error'});
+    var next=upcoming[0], last=made.length?made[made.length-1]:null;
+    var left = planned.length;
+    var end = left ? planned[left-1] : null;
     var nv='—', ns='Sem vídeos agendados';
     if(next){
       var ms=lisbon(next.date,next.time)-Date.now(), h=Math.floor(ms/3600000), d=Math.floor(h/24);
       nv = d>=1 ? 'em '+d+' d '+(h%24)+' h' : 'em '+h+' h '+pad(Math.floor(ms%3600000/60000))+' min';
       ns = next.date.slice(8)+'/'+next.date.slice(5,7)+' às '+next.time+' · '+next.title;
     }
-    var cov = last ? ('até '+last.date.slice(8)+'/'+last.date.slice(5,7)) : '—';
+    var cov = last ? (last.date.slice(8)+'/'+last.date.slice(5,7)) : '—';
     var covS = upcoming.length ? (upcoming.length+(upcoming.length===1?' dia':' dias')+' à frente') : 'Nada à frente';
     document.getElementById('kpis').innerHTML =
       '<div class="kpi hl"><div class="l">Próximo vídeo</div><div class="v">'+nv+'</div><div class="s">'+esc(ns)+'</div></div>'+
       '<div class="kpi"><div class="l">Agendados</div><div class="v">'+upcoming.length+'</div><div class="s">vídeos à espera de publicar</div></div>'+
-      '<div class="kpi"><div class="l">Cobertura</div><div class="v">'+cov+'</div><div class="s">'+covS+'</div></div>'+
-      '<div class="kpi"><div class="l">Roteiros por usar</div><div class="v">'+left+'</div><div class="s">de '+TOTAL+' · último: vídeo '+lastNum+'</div></div>';
+      '<div class="kpi"><div class="l">Agendado até</div><div class="v">'+cov+'</div><div class="s">'+covS+'</div></div>'+
+      '<div class="kpi"><div class="l">Guiões por agendar</div><div class="v">'+left+'</div><div class="s">de '+TOTAL+(end?' · chegam até '+end.date.slice(8)+'/'+end.date.slice(5,7):' · é preciso escrever mais')+'</div></div>';
     var u=D.updated?new Date(D.updated):null;
     document.getElementById('upd').innerHTML = u ? 'Última atualização<br><b>'+u.toLocaleString('pt-PT',{timeZone:'Europe/Lisbon',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'})+'</b>' : '';
   }
@@ -221,7 +236,7 @@ header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;
     document.getElementById('days').innerHTML = cells.map(function(c){
       var p=byDate[c.k], cls='day'+(c.out?' out':'')+(c.k===td?' today':'');
       if(p){
-        cls+=' has'+(isDone(p)?' done':'')+(sel&&sel.date===c.k?' sel':'');
+        cls+=' has'+(isPlan(p)?' plan':'')+(isDone(p)?' done':'')+(sel&&sel.date===c.k?' sel':'');
         return '<button class="'+cls+'" data-k="'+c.k+'" aria-label="Vídeo '+p.video+' em '+c.d+'">'+
           (p.thumb?'<img alt="" src="'+p.thumb+'">':'')+
           '<span class="n">'+c.d+'</span><span class="vn">#'+p.video+'</span><span class="t">'+esc(p.time)+'</span></button>';
@@ -238,14 +253,17 @@ header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;
     if(!sel){el.innerHTML='<div class="empty">Ainda não há vídeos agendados.</div>';return}
     var p=sel;
     el.innerHTML =
-      '<div class="top">'+(p.thumb?'<img class="poster" alt="" src="'+p.thumb+'">':'<div class="poster"></div>')+
+      '<div class="top">'+(p.thumb?'<img class="poster" alt="" src="'+p.thumb+'">':'<div class="poster'+(isPlan(p)?' ph':'')+'">'+(isPlan(p)?'#'+p.video:'')+'</div>')+
       '<div><div>'+badge(p)+'</div><h3>Vídeo '+p.video+' · '+esc(p.title)+'</h3>'+
-      '<div class="when">'+fmtDate(p.date)+' <span>às</span> '+esc(p.time)+'</div></div></div>'+
+      '<div class="when">'+(isPlan(p)?'<span>Previsto:</span> ':'')+fmtDate(p.date)+' <span>às</span> '+esc(p.time)+'</div></div></div>'+
       '<div class="body">'+
       (p.hookText?'<div class="lab">Gancho (primeiros 3 s)</div><div class="hook">'+esc(p.hookText)+(p.hookStyle?' · estilo '+esc(p.hookStyle):'')+'</div>':'')+
-      '<div class="lab">Descrição no TikTok</div><div class="desc" id="desc">'+esc(p.description)+'</div>'+
-      '<div class="acts"><button class="btn pri" id="copy">Copiar descrição</button>'+
-      (p.videoUrl?'<a class="btn" target="_blank" rel="noopener" href="'+esc(p.videoUrl)+'">Abrir vídeo ↗</a>':'')+'</div></div>';
+      (isPlan(p)
+        ? '<div class="lab">Guião (narração já gravada)</div><div class="desc">'+esc(p.script)+'</div></div>'
+        : '<div class="lab">Descrição no TikTok</div><div class="desc" id="desc">'+esc(p.description)+'</div>'+
+          '<div class="acts"><button class="btn pri" id="copy">Copiar descrição</button>'+
+          (p.videoUrl?'<a class="btn" target="_blank" rel="noopener" href="'+esc(p.videoUrl)+'">Abrir vídeo ↗</a>':'')+'</div></div>');
+    if(isPlan(p)) return;
     document.getElementById('copy').onclick=function(){
       var b=this, t=p.description||'';
       function ok(){b.textContent='Copiado ✓';setTimeout(function(){b.textContent='Copiar descrição'},1600)}
@@ -256,17 +274,17 @@ header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;
 
   function list(){
     var el=document.getElementById('list');
-    var items=posts.slice().reverse();
-    items=upcoming.concat(posts.filter(function(p){return upcoming.indexOf(p)<0}).reverse());
+    var items=upcoming.concat(planned, posts.filter(function(p){return upcoming.indexOf(p)<0 && !isPlan(p)}).reverse());
     el.innerHTML='<h2>Todos os vídeos</h2>'+(items.length?items.map(function(p){
       return '<button class="item'+(sel&&sel.id===p.id?' sel':'')+'" data-id="'+p.id+'">'+
-        (p.thumb?'<img alt="" src="'+p.thumb+'">':'<span></span>')+
+        (p.thumb?'<img alt="" src="'+p.thumb+'">':'<span class="ph">#'+p.video+'</span>')+
         '<span class="m"><div class="d">'+p.date.slice(8)+'/'+p.date.slice(5,7)+' · '+esc(p.time)+'</div><div class="ti">#'+p.video+' '+esc(p.title)+'</div></span>'+badge(p)+'</button>';
     }).join(''):'<div class="empty">Sem vídeos.</div>');
     Array.prototype.forEach.call(el.querySelectorAll('.item'),function(b){
       b.onclick=function(){
         sel=posts.filter(function(p){return p.id===b.dataset.id})[0];
         view={y:+sel.date.slice(0,4),m:+sel.date.slice(5,7)-1}; render();
+        document.getElementById('detail').scrollIntoView({behavior:'smooth',block:'nearest'});
       };
     });
   }

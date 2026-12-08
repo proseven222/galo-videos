@@ -1,0 +1,35 @@
+{
+ "abertura": 2,
+ "hook": ["A LIVRARIA MAIS", "ANTIGA DO MUNDO?"],
+ "bridge": {"text": "EM QUE RUA\nELA REABRIU?"},
+ "tags": [
+  {"at": {"word": "livreiro"}, "text": "LIVREIRO FRANCÊS\nEM LISBOA", "dur": 2.4, "kind": "d"},
+  {"at": {"word": "1755,"}, "text": "E ENTÃO\nVEIO 1755...", "dur": 2.0, "kind": "t"},
+  {"at": {"word": "devastou"}, "text": "LIVRARIA\nDEVASTADA", "dur": 1.8, "kind": "p"},
+  {"at": {"word": "desistiu."}, "text": "PIERRE\nDESISTIU", "dur": 1.5, "kind": "d"},
+  {"at": {"word": "Rua"}, "text": "RUA GARRETT\nNO CHIADO", "dur": 2.4, "kind": "p"},
+  {"at": {"word": "Guinness,"}, "text": "RECORDE DO\nGUINNESS", "dur": 2.4, "kind": "p"},
+  {"at": {"word": "Qual"}, "text": "E O SEU\nÚLTIMO LIVRO?", "dur": 2.8, "kind": "d"}
+ ],
+ "keywords": ["livraria", "mundo", "portuguesa", "Faure", "Bertrand,", "Bertrand.", "terremoto", "devastou", "irmão,", "Chiado.", "Guinness,", "atividade."],
+ "alert_words": ["terremoto", "devastou", "desistiu"],
+ "sfx": [
+  {"at": 0.06, "kind": "pop", "gain": 0.4},
+  {"at": 1.45, "kind": "rustle", "gain": 0.4},
+  {"at": 7.95, "kind": "bellhi", "gain": 0.3},
+  {"at": 15.44, "kind": "riser", "gain": 0.4},
+  {"at": 18.9, "kind": "rumble", "gain": 0.55},
+  {"at": 19.64, "kind": "crack", "gain": 0.55},
+  {"at": 19.64, "kind": "stab", "gain": 0.6},
+  {"at": 33.7, "kind": "bellhi", "gain": 0.3},
+  {"at": 33.72, "kind": "chime", "gain": 0.6},
+  {"at": 39.46, "kind": "chime", "gain": 0.6}
+ ],
+ "loops": [
+  {"kind": "rustle", "from": 10.4, "to": 15.0, "every": 1.1, "gain": 0.22},
+  {"kind": "rustle", "from": 43.4, "to": 46.4, "every": 0.9, "gain": 0.25}
+ ],
+ "music": "warm",
+ "punch_gap": 2.0,
+ "loop_end": true
+}

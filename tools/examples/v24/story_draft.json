@@ -1,0 +1,500 @@
+{
+ "seed": 241,
+ "twist": {
+  "word": "devastou",
+  "nth": 0
+ },
+ "shots": [
+  {
+   "tpl": "closeup",
+   "cam": "push",
+   "p": {
+    "tod": "gold",
+    "icons": [],
+    "bg": "#1a0e08"
+   },
+   "slam": "bertrandslam",
+   "b": {
+    "tpl": "closeup",
+    "cam": "drift",
+    "p": {
+     "tod": "dusk",
+     "icons": [
+      {
+       "n": "pilhalivros24",
+       "s": 1.4,
+       "x": 0,
+       "y": 0.6
+      }
+     ],
+     "bg": "#1a0e08"
+    }
+   },
+   "sec": 1
+  },
+  {
+   "tpl": "closeup",
+   "cam": "drift",
+   "p": {
+    "tod": "day",
+    "icons": [
+     {
+      "n": "chaveporta24",
+      "s": 1.45,
+      "x": 0,
+      "y": 0.57
+     }
+    ]
+   },
+   "b": {
+    "tpl": "landscape",
+    "cam": "panR",
+    "p": {
+     "tod": "gold",
+     "sky": "city",
+     "gnd": "stone",
+     "actors": [
+      {
+       "n": 1,
+       "types": [
+        "top"
+       ],
+       "mode": "march",
+       "x0": 420,
+       "spread": 0,
+       "dir": 1
+      },
+      {
+       "n": 2,
+       "types": [
+        "man",
+        "woman"
+       ],
+       "mode": "look",
+       "x0": 760,
+       "spread": 200,
+       "dir": -1
+      }
+     ],
+     "birds": 1
+    },
+    "at": {
+     "word": "livreiro",
+     "nth": 0
+    }
+   },
+   "c": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "gold",
+     "icons": [
+      {
+       "n": "fachada24",
+       "s": 1.8,
+       "x": 0,
+       "y": 0.5
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "abriu",
+     "nth": 0
+    }
+   },
+   "sec": 1
+  },
+  {
+   "tpl": "interior",
+   "cam": "push",
+   "p": {
+    "kind": "hall",
+    "tod": "gold",
+    "shaft": 1,
+    "actors": [
+     {
+      "n": 2,
+      "type": "top",
+      "mode": "point",
+      "h": 460,
+      "y": 1560,
+      "spread": 420,
+      "dir": 1,
+      "x0": 330
+     }
+    ],
+    "items": []
+   },
+   "b": {
+    "tpl": "closeup",
+    "cam": "drift",
+    "p": {
+     "tod": "dusk",
+     "icons": [
+      {
+       "n": "chaveporta24",
+       "s": 1.7,
+       "x": 0,
+       "y": 0.5
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "entrou",
+     "nth": 0
+    }
+   },
+   "c": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "day",
+     "icons": [
+      {
+       "n": "tabuleta24",
+       "s": 1.6,
+       "x": 0,
+       "y": 0.46
+      }
+     ]
+    },
+    "at": {
+     "word": "nome",
+     "nth": 0
+    }
+   },
+   "sec": 1
+  },
+  {
+   "tpl": "landscape",
+   "cam": "panL",
+   "p": {
+    "tod": "grey",
+    "sky": "city",
+    "gnd": "stone",
+    "actors": [
+     {
+      "n": 4,
+      "types": [
+       "man",
+       "woman"
+      ],
+      "mode": "look",
+      "x0": 220,
+      "spread": 600,
+      "dir": 1
+     }
+    ],
+    "birds": 3
+   },
+   "b": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "fire",
+     "icons": [
+      {
+       "n": "livrariaruina24",
+       "s": 1.9,
+       "x": 0,
+       "y": 0.5
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "devastou",
+     "nth": 0
+    }
+   },
+   "sec": 1
+  },
+  {
+   "tpl": "closeup",
+   "cam": "drift",
+   "p": {
+    "tod": "night",
+    "icons": [
+     {
+      "n": "velaapagada",
+      "s": 1.9,
+      "x": 0,
+      "y": 0.5
+     }
+    ],
+    "bg": "#1a0e08"
+   },
+   "b": {
+    "tpl": "closeup",
+    "cam": "panR",
+    "p": {
+     "tod": "day",
+     "icons": [
+      {
+       "n": "univcarroca",
+       "s": 1.6,
+       "x": 0,
+       "y": 0.5
+      }
+     ]
+    },
+    "at": {
+     "word": "irmão,",
+     "nth": 0
+    }
+   },
+   "c": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "dusk",
+     "icons": [
+      {
+       "n": "capela24",
+       "s": 1.8,
+       "x": 0,
+       "y": 0.5
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "perto",
+     "nth": 0
+    }
+   },
+   "d": {
+    "tpl": "interior",
+    "cam": "drift",
+    "p": {
+     "kind": "archive",
+     "tod": "gold",
+     "shaft": 1,
+     "actors": [
+      {
+       "n": 1,
+       "type": "top",
+       "mode": "point",
+       "h": 480,
+       "y": 1560,
+       "spread": 0,
+       "dir": 1,
+       "x0": 420
+      }
+     ],
+     "items": []
+    },
+    "at": {
+     "word": "continuou",
+     "nth": 0
+    }
+   },
+   "sec": 1
+  },
+  {
+   "tpl": "landscape",
+   "cam": "panR",
+   "p": {
+    "tod": "dawn",
+    "sky": "city",
+    "gnd": "stone",
+    "actors": [
+     {
+      "n": 3,
+      "types": [
+       "top",
+       "man"
+      ],
+      "mode": "march",
+      "x0": 200,
+      "spread": 420,
+      "dir": 1
+     }
+    ],
+    "birds": 2
+   },
+   "b": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "gold",
+     "icons": [
+      {
+       "n": "ruachiado24",
+       "s": 1.8,
+       "x": 0,
+       "y": 0.52
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "Baixa",
+     "nth": 0
+    }
+   },
+   "c": {
+    "tpl": "closeup",
+    "cam": "drift",
+    "p": {
+     "tod": "day",
+     "icons": [
+      {
+       "n": "fachada24",
+       "s": 1.85,
+       "x": 0,
+       "y": 0.5
+      }
+     ]
+    },
+    "at": {
+     "word": "Rua",
+     "nth": 0
+    }
+   },
+   "sec": 1
+  },
+  {
+   "tpl": "closeup",
+   "cam": "drift",
+   "p": {
+    "tod": "dusk",
+    "icons": [
+     {
+      "n": "hourglass",
+      "s": 2.0,
+      "x": 0,
+      "y": 0.5
+     }
+    ],
+    "bg": "#1a0e08"
+   },
+   "b": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "gold",
+     "icons": [
+      {
+       "n": "diploma24",
+       "s": 1.75,
+       "x": 0,
+       "y": 0.5
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "recorde",
+     "nth": 0
+    }
+   },
+   "c": {
+    "tpl": "interior",
+    "cam": "drift",
+    "p": {
+     "kind": "archive",
+     "tod": "day",
+     "shaft": 1,
+     "actors": [
+      {
+       "n": 3,
+       "type": "scholar",
+       "mode": "look",
+       "h": 400,
+       "y": 1560,
+       "spread": 600,
+       "dir": 1,
+       "x0": 240
+      }
+     ],
+     "items": []
+    },
+    "at": {
+     "word": "ligado",
+     "nth": 0
+    }
+   },
+   "d": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "gold",
+     "icons": [
+      {
+       "n": "fachada24",
+       "s": 1.8,
+       "x": 0,
+       "y": 0.5
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "ainda",
+     "nth": 0
+    }
+   },
+   "sec": 1
+  },
+  {
+   "tpl": "closeup",
+   "cam": "push",
+   "p": {
+    "tod": "gold",
+    "icons": [
+     {
+      "n": "question",
+      "s": 2.1,
+      "x": 0,
+      "y": 0.45
+     }
+    ],
+    "bg": "#1a0e08"
+   },
+   "b": {
+    "tpl": "closeup",
+    "cam": "drift",
+    "p": {
+     "tod": "dusk",
+     "icons": [
+      {
+       "n": "livroaberto24",
+       "s": 1.8,
+       "x": 0,
+       "y": 0.52
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "livro",
+     "nth": 0
+    }
+   },
+   "c": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "gold",
+     "icons": [
+      {
+       "n": "bertrandslam",
+       "s": 1.8,
+       "x": 0,
+       "y": 0.52
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "Comente!",
+     "nth": 0
+    }
+   },
+   "sec": 1
+  }
+ ]
+}

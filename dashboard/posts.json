@@ -185,7 +185,7 @@
    "video": 21,
    "date": "2026-12-07",
    "time": "18:00",
-   "status": "scheduled",
+   "status": "published",
    "title": "Pastéis de Belém (Lisboa, 1837)",
    "tiktokTitle": "🥧 O segredo do pastel de Belém",
    "hookStyle": "A-pergunta chocante",
@@ -224,6 +224,21 @@
    "bufferPostId": "6b168c7f7112d89e6826263c",
    "duration": 51.1,
    "description": "🎓 Uma universidade mudou de cidade cinco vezes.\n\nCriada em 1290 pelo rei Dom Dinis, começou em Lisboa e foi e voltou entre Lisboa e Coimbra até 1537, quando Dom João Terceiro ordenou a mudança definitiva para Coimbra. Em 2013, foi declarada Patrimônio Mundial da UNESCO.\n\nQual universidade mais marcou você? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#universidadedecoimbra #coimbra #historia\n\n⚠️ Vídeo feito com IA."
+  },
+  {
+   "id": "v24",
+   "video": 24,
+   "date": "2026-12-10",
+   "time": "18:00",
+   "status": "scheduled",
+   "title": "Livraria Bertrand, a mais antiga (Lisboa, 1732)",
+   "tiktokTitle": "📚 A livraria mais antiga do mundo?",
+   "hookStyle": "A-pergunta chocante",
+   "hookText": "A LIVRARIA MAIS / ANTIGA DO MUNDO?",
+   "videoUrl": "https://raw.githubusercontent.com/proseven222/galo-videos/main/videos/galo_livraria_bertrand_v24.mp4",
+   "bufferPostId": "6b17defb1c781cfeae6d8429",
+   "duration": 49.9,
+   "description": "📚 A livraria mais antiga do mundo é portuguesa.\n\nEm 1732, o livreiro francês Pedro Faure abriu uma livraria em Lisboa. O terremoto de 1755 devastou a casa, mas o negócio continuou e, em 1773, ela reabriu no Chiado.\n\nQual foi o último livro que você comprou numa livraria? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#livrariabertrand #livros #historia\n\n⚠️ Vídeo feito com IA."
   }
  ]
 }

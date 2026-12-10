@@ -215,7 +215,7 @@
    "video": 23,
    "date": "2026-12-09",
    "time": "18:00",
-   "status": "scheduled",
+   "status": "published",
    "title": "Universidade que mudou de cidade cinco vezes (Lisboa e Coimbra, 1290)",
    "tiktokTitle": "🎓 Uma universidade mudou de cidade cinco vezes",
    "hookStyle": "A · Pergunta chocante (abertura v2, fórmula do v17)",
@@ -254,6 +254,21 @@
    "bufferPostId": "6b192fdbeb5b90a482046606",
    "duration": 55.3,
    "description": "🤝 Este tratado tem séculos e ainda está em vigor.\n\nFoi redigido em maio de 1386 e assinado em fevereiro de 1387. O casamento de Dom João Primeiro com Filipa de Lencastre selou a aliança, e Churchill a chamou de aliança sem paralelo.\n\nVocê acha que alguma aliança de hoje vai durar tanto? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#tratadodewindsor #aliancainglesa #historia\n\n⚠️ Vídeo feito com IA."
+  },
+  {
+   "id": "v26",
+   "video": 26,
+   "date": "2026-12-12",
+   "time": "18:00",
+   "status": "scheduled",
+   "title": "Curupira, o guardião da floresta (lenda do Brasil)",
+   "tiktokTitle": "🌳 O ser que faz você andar em círculos",
+   "hookStyle": "D · Ameaça (teste de estilo; abertura v2, sem contador)",
+   "hookText": "ELE FAZ VOCÊ / ANDAR EM CÍRCULOS · QUAL É O SEGREDO DOS PÉS DELE?",
+   "videoUrl": "https://raw.githubusercontent.com/proseven222/galo-videos/main/videos/galo_curupira_v26.mp4",
+   "bufferPostId": "6b1a8219ec85215d557dd1d5",
+   "duration": 47.6,
+   "description": "🌳 Na floresta, este ser faz você andar em círculos.\n\nÉ o Curupira, do folclore brasileiro, de origem amazônica: um homem pequeno, protetor das florestas, com os pés virados para trás. As pegadas levam de volta ao ponto de partida.\n\nVocê já se perdeu na mata? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#curupira #folclorebrasileiro #historia\n\n⚠️ Vídeo feito com IA."
   }
  ]
 }

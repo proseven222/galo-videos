@@ -1,6 +1,6 @@
 {
- "next_video": 26,
- "next_publish_date": "2026-12-12",
+ "next_video": 27,
+ "next_publish_date": "2026-12-13",
  "timezone": "Europe/Lisbon",
  "publish_time": "18:00",
  "buffer_channel_id": "6b059f178541f09ecb8a802e",
@@ -158,6 +158,15 @@
    "hook_text": "ESTE TRATADO TEM / QUANTOS ANOS?",
    "file": "videos/galo_tratado_windsor_v25.mp4",
    "note": "abertura v2 + fórmula v17 + 3.1.6 (sem selo nem contador); ponte QUEM GARANTIU / O TRONO? (resposta aos 12,7 s, ARQUEIROS INGLESES); 27 planos (média 2,05 s, máx. 3,8 s); reviravolta em 'duradouro' (38,8 s); tense + press/chime/clocktick; versus DURA?/ACABA?; ícones novos tratadoslam, tratadoanos25, arco25, duascopias25; 55,3 s, -1,5 dBTP, 64 MB"
+  },
+  {
+   "video": 26,
+   "date": "2026-12-12",
+   "post_id": "6b1a8219ec85215d557dd1d5",
+   "hook_style": "D-ameaça (teste de estilo)",
+   "hook_text": "ELE FAZ VOCÊ / ANDAR EM CÍRCULOS",
+   "file": "videos/galo_curupira_v26.mp4",
+   "note": "abertura v2 + fórmula v17 + 3.1.6; sem selo nem contador; ponte QUAL É O SEGREDO / DOS PÉS DELE? (resposta aos 16,5 s); 22 planos (média 2,17 s, máx. 3,9 s); reviravolta em 'virados'; mystic + passos/coração; versus JÁ!/NUNCA!; 47,6 s, -1,4 dBTP, 56 MB"
   }
  ],
  "errors": [

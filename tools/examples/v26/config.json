@@ -1,0 +1,187 @@
+{
+ "abertura": 2,
+ "hook": [
+  "ELE FAZ VOCÊ",
+  "ANDAR EM CÍRCULOS"
+ ],
+ "bridge": {
+  "text": "QUAL É O SEGREDO\nDOS PÉS DELE?"
+ },
+ "tags": [
+  {
+   "at": {
+    "word": "folclore"
+   },
+   "text": "CURUPIRA:\nFOLCLORE DO BRASIL",
+   "dur": 2.4,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "segredo:"
+   },
+   "text": "AGORA,\nO SEGREDO...",
+   "dur": 1.6,
+   "kind": "t"
+  },
+  {
+   "at": {
+    "word": "virados"
+   },
+   "text": "PÉS VIRADOS\nPARA TRÁS",
+   "dur": 2.6,
+   "kind": "p"
+  },
+  {
+   "at": {
+    "word": "assobio"
+   },
+   "text": "ASSOBIO\nAGUDO",
+   "dur": 2.0,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "protetor"
+   },
+   "text": "PROTETOR DAS\nFLORESTAS",
+   "dur": 2.2,
+   "kind": "p"
+  },
+  {
+   "at": {
+    "word": "penas"
+   },
+   "text": "OFERENDAS:\nPENAS E FLECHAS",
+   "dur": 2.4,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "Anchieta,"
+   },
+   "text": "ATRIBUÍDA A\nANCHIETA · 1560",
+   "dur": 2.4,
+   "kind": "d"
+  }
+ ],
+ "versus": [
+  {
+   "at": {
+    "word": "Você",
+    "nth": 1
+   },
+   "text": "JÁ!",
+   "x": 300
+  },
+  {
+   "at": {
+    "word": "perdeu"
+   },
+   "text": "NUNCA!",
+   "x": 780
+  }
+ ],
+ "versus_end": {
+  "word": "Siga"
+ },
+ "keywords": [
+  "círculos.",
+  "Curupira.",
+  "tupi.",
+  "ruivo",
+  "trás.",
+  "partida.",
+  "assobio",
+  "loucura.",
+  "protetor",
+  "oferendas,",
+  "perdeu"
+ ],
+ "alert_words": [
+  "círculos.",
+  "fogo.",
+  "loucura.",
+  "Castiga"
+ ],
+ "music": "mystic",
+ "punch_gap": 2.0,
+ "loop_end": true,
+ "sfx": [
+  {
+   "at": 0.06,
+   "kind": "pop",
+   "gain": 0.4
+  },
+  {
+   "at": 1.45,
+   "kind": "rustle",
+   "gain": 0.4
+  },
+  {
+   "at": 13.9,
+   "kind": "crackle",
+   "gain": 0.45
+  },
+  {
+   "at": 13.76,
+   "kind": "riser",
+   "gain": 0.4
+  },
+  {
+   "at": 16.52,
+   "kind": "stab",
+   "gain": 0.6
+  },
+  {
+   "at": 26.19,
+   "kind": "chime",
+   "gain": 0.55
+  },
+  {
+   "at": 27.86,
+   "kind": "thump",
+   "gain": 0.55
+  },
+  {
+   "at": 31.7,
+   "kind": "rustle",
+   "gain": 0.4
+  },
+  {
+   "at": 43.7,
+   "kind": "rustle",
+   "gain": 0.35
+  }
+ ],
+ "loops": [
+  {
+   "kind": "step",
+   "from": 1.5,
+   "to": 3.2,
+   "every": 0.42,
+   "gain": 0.25
+  },
+  {
+   "kind": "step",
+   "from": 18.0,
+   "to": 20.5,
+   "every": 0.42,
+   "gain": 0.35
+  },
+  {
+   "kind": "pizz",
+   "from": 21.0,
+   "to": 22.3,
+   "every": 0.45,
+   "gain": 0.3
+  },
+  {
+   "kind": "heartbeat",
+   "from": 23.3,
+   "to": 25.2,
+   "every": 0.8,
+   "gain": 0.4
+  }
+ ]
+}

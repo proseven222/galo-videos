@@ -1,0 +1,470 @@
+{
+ "seed": 261,
+ "twist": {
+  "word": "virados"
+ },
+ "shots": [
+  {
+   "tpl": "closeup",
+   "cam": "push",
+   "p": {
+    "tod": "gold",
+    "icons": [],
+    "bg": "#1a0e08"
+   },
+   "slam": "curupiraslam",
+   "sec": 1,
+   "b": {
+    "tpl": "closeup",
+    "cam": "drift",
+    "p": {
+     "tod": "dusk",
+     "icons": [
+      {
+       "n": "semsaida26",
+       "s": 1.7,
+       "x": 0,
+       "y": 0.35
+      }
+     ],
+     "bg": "#1a0e08"
+    }
+   }
+  },
+  {
+   "tpl": "closeup",
+   "cam": "push",
+   "p": {
+    "tod": "dusk",
+    "icons": [
+     {
+      "n": "curupiraoculto26",
+      "s": 1.7,
+      "x": 0,
+      "y": 0.65
+     }
+    ],
+    "bg": "#1a0e08"
+   },
+   "sec": 1,
+   "b": {
+    "tpl": "landscape",
+    "cam": "panR",
+    "p": {
+     "tod": "gold",
+     "sky": "jungle",
+     "gnd": "grass",
+     "birds": 3,
+     "props": [
+      {
+       "t": "tree",
+       "x": 0.1,
+       "s": 1.2
+      },
+      {
+       "t": "tree",
+       "x": 0.92,
+       "s": 1.0,
+       "k": 3
+      }
+     ],
+     "actors": [
+      {
+       "n": 1,
+       "types": [
+        "povo"
+       ],
+       "mode": "look",
+       "x0": 540,
+       "spread": 0,
+       "h": 420,
+       "y": 1240
+      }
+     ]
+    },
+    "at": {
+     "word": "É"
+    }
+   },
+   "c": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "gold",
+     "icons": [
+      {
+       "n": "book",
+       "s": 1.7,
+       "x": 0,
+       "y": 0.25
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "nome"
+    }
+   }
+  },
+  {
+   "tpl": "closeup",
+   "cam": "drift",
+   "p": {
+    "tod": "night",
+    "icons": [
+     {
+      "n": "curupiraoculto26",
+      "s": 1.15,
+      "x": 0,
+      "y": 0.25
+     }
+    ],
+    "bg": "#1a0e08",
+    "orbit": []
+   },
+   "sec": 1,
+   "b": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "fire",
+     "icons": [
+      {
+       "n": "curupiraoculto26",
+       "s": 2.5,
+       "x": 0,
+       "y": 0.55
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "cabelo"
+    }
+   }
+  },
+  {
+   "tpl": "closeup",
+   "cam": "push",
+   "p": {
+    "tod": "night",
+    "icons": [
+     {
+      "n": "lupa",
+      "s": 1.8,
+      "x": 0,
+      "y": 0.2
+     }
+    ],
+    "bg": "#1a0e08"
+   },
+   "sec": 1,
+   "b": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "gold",
+     "icons": [
+      {
+       "n": "pesvirados26",
+       "s": 1.65,
+       "x": 0,
+       "y": 0.45
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "os"
+    }
+   },
+   "c": {
+    "tpl": "closeup",
+    "cam": "drift",
+    "p": {
+     "tod": "dusk",
+     "icons": [
+      {
+       "n": "pegadasvolta26",
+       "s": 1.8,
+       "x": 0,
+       "y": 0.15
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "As"
+    }
+   }
+  },
+  {
+   "tpl": "landscape",
+   "cam": "panL",
+   "p": {
+    "tod": "night",
+    "sky": "jungle",
+    "gnd": "grass",
+    "props": [
+     {
+      "t": "tree",
+      "x": 0.88,
+      "s": 1.3
+     },
+     {
+      "t": "tree",
+      "x": 0.08,
+      "s": 1.1,
+      "k": 4
+     }
+    ],
+    "actors": [
+     {
+      "n": 2,
+      "types": [
+       "man"
+      ],
+      "mode": "look",
+      "x0": 540,
+      "spread": 420,
+      "h": 440,
+      "y": 1250
+     }
+    ]
+   },
+   "sec": 1,
+   "b": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "dusk",
+     "icons": [
+      {
+       "n": "assobio26",
+       "s": 1.75,
+       "x": 0,
+       "y": 0.35
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "assobio"
+    }
+   },
+   "c": {
+    "tpl": "closeup",
+    "cam": "drift",
+    "p": {
+     "tod": "storm",
+     "icons": [
+      {
+       "n": "loucura26",
+       "s": 1.75,
+       "x": 0,
+       "y": 0.15
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "pode"
+    }
+   }
+  },
+  {
+   "tpl": "closeup",
+   "cam": "pull",
+   "p": {
+    "tod": "gold",
+    "icons": [
+     {
+      "n": "protetor26",
+      "s": 1.65,
+      "x": 0,
+      "y": 0.2
+     }
+    ],
+    "bg": "#1a0e08"
+   },
+   "sec": 1,
+   "b": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "fire",
+     "icons": [
+      {
+       "n": "machado26",
+       "s": 1.7,
+       "x": 0,
+       "y": 0.15
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "Castiga"
+    }
+   }
+  },
+  {
+   "tpl": "landscape",
+   "cam": "panR",
+   "p": {
+    "tod": "dusk",
+    "sky": "jungle",
+    "gnd": "grass",
+    "props": [
+     {
+      "t": "tree",
+      "x": 0.9,
+      "s": 1.2
+     }
+    ],
+    "actors": [
+     {
+      "n": 3,
+      "types": [
+       "povo"
+      ],
+      "mode": "kneel",
+      "x0": 470,
+      "spread": 420,
+      "h": 460,
+      "dir": 1,
+      "y": 1230
+     }
+    ]
+   },
+   "sec": 1,
+   "b": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "gold",
+     "icons": [
+      {
+       "n": "oferendas26",
+       "s": 1.7,
+       "x": 0,
+       "y": 0.2
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "oferendas"
+    }
+   },
+   "c": {
+    "tpl": "closeup",
+    "cam": "drift",
+    "p": {
+     "tod": "night",
+     "icons": [
+      {
+       "n": "curupiraoculto26",
+       "s": 1.6,
+       "x": 0,
+       "y": 0.2
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "para"
+    }
+   }
+  },
+  {
+   "tpl": "interior",
+   "cam": "push",
+   "p": {
+    "kind": "monastery",
+    "tod": "night",
+    "actors": [
+     {
+      "n": 1,
+      "type": "priest",
+      "mode": "look",
+      "h": 620,
+      "y": 1500,
+      "x0": 540,
+      "spread": 0
+     }
+    ],
+    "items": [
+     {
+      "n": "scroll",
+      "x": 0.32,
+      "s": 1.0
+     },
+     {
+      "n": "candle",
+      "x": 0.74,
+      "s": 1.0
+     }
+    ]
+   },
+   "sec": 1,
+   "b": {
+    "tpl": "closeup",
+    "cam": "drift",
+    "p": {
+     "tod": "gold",
+     "icons": [
+      {
+       "n": "quill",
+       "s": 1.7,
+       "x": 0,
+       "y": 0.45
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "Anchieta"
+    }
+   },
+   "c": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "dusk",
+     "icons": [
+      {
+       "n": "question",
+       "s": 1.6,
+       "x": 0,
+       "y": 0.3
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "Você"
+    }
+   },
+   "d": {
+    "tpl": "closeup",
+    "cam": "push",
+    "p": {
+     "tod": "gold",
+     "icons": [
+      {
+       "n": "curupiraslam",
+       "s": 1.75,
+       "x": 0,
+       "y": 0.35
+      }
+     ],
+     "bg": "#1a0e08"
+    },
+    "at": {
+     "word": "Diga"
+    }
+   }
+  }
+ ]
+}

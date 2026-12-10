@@ -15,6 +15,7 @@ function fig(q, type, x, y, h, o = {}) {
   // tronco
   q.beginPath(); q.moveTo(-13, -84); q.lineTo(13, -84);
   if (type === 'top' || type === 'man' || type === 'scholar' || type === 'king' || type === 'prince' || type === 'marques' || type === 'capitao') { q.lineTo(17, -52); q.lineTo(21, -24); q.lineTo(-21, -24); q.lineTo(-17, -52); }
+  else if (type === 'povo') { q.lineTo(14, -50); q.lineTo(16, -32); q.lineTo(-16, -32); q.lineTo(-14, -50); }
   else { q.lineTo(15, -50); q.lineTo(-15, -50); }
   q.closePath(); q.fill();
   if (type === 'king') { q.beginPath(); q.moveTo(-14, -84); q.lineTo(-30, -6); q.lineTo(-10, -30); q.closePath(); q.fill(); }

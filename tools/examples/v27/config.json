@@ -1,0 +1,39 @@
+{"abertura":2,
+ "hook":["COBRA DE FOGO","ATRÁS DE VOCÊ?"],
+ "bridge":{"text":"O QUE ELA COMEU\nANTES DE BRILHAR?"},
+ "tags":[
+  {"at":{"word":"serpente"},"text":"SERPENTE DE FOGO:\nFOLCLORE DO BRASIL","dur":2.4,"kind":"d"},
+  {"at":{"word":"noite","nth":1},"text":"NOITE\nSEM FIM...","dur":1.1,"kind":"t"},
+  {"at":{"word":"comeu"},"text":"COMEU OS OLHOS\nDOS ANIMAIS","dur":2.2,"kind":"p"},
+  {"at":{"word":"boitatá."},"text":"O NOME DELA:\nBOITATÁ","dur":1.6,"kind":"p"},
+  {"at":{"word":"protege"},"text":"PROTEGE MATAS\nE CAMPOS","dur":2.2,"kind":"d"},
+  {"at":{"word":"fogo-fátuo."},"text":"A CIÊNCIA DIZ:\nFOGO-FÁTUO","dur":2.4,"kind":"p"},
+  {"at":{"word":"Anchieta"},"text":"PADRE ANCHIETA\nEM 1560","dur":2.2,"kind":"d"}
+ ],
+ "versus":[
+  {"at":{"word":"Lenda"},"text":"LENDA?","x":300},
+  {"at":{"word":"ciência?"},"text":"CIÊNCIA?","x":780}
+ ],
+ "versus_end":{"word":"Siga"},
+ "keywords":["noite.","serpente","escuro.","olhos","luminosa.","boitatá.","protege","queima","fogo-fátuo.","Anchieta","Lenda"],
+ "alert_words":["olhos","cego,","morrer","enlouquecer."],
+ "music":"dark",
+ "punch_gap":2.0,
+ "loop_end":true,
+ "sfx":[
+  {"at":0.06,"kind":"crackle","gain":0.45},
+  {"at":1.45,"kind":"rustle","gain":0.4},
+  {"at":4.68,"kind":"crackle","gain":0.45},
+  {"at":14.8,"kind":"splash","gain":0.4},
+  {"at":14.76,"kind":"riser","gain":0.4},
+  {"at":17.07,"kind":"stab","gain":0.6},
+  {"at":24.47,"kind":"chime","gain":0.55},
+  {"at":34.1,"kind":"crackle","gain":0.55},
+  {"at":38.39,"kind":"chime","gain":0.55},
+  {"at":39.8,"kind":"bubbles","gain":0.4}
+ ],
+ "loops":[
+  {"kind":"crackle","from":6.1,"to":9.0,"every":1.0,"gain":0.25},
+  {"kind":"heartbeat","from":25.7,"to":29.2,"every":0.8,"gain":0.4}
+ ]
+}

@@ -2,15 +2,6 @@
  "items": [
   {
    "data": "2026-12-11",
-   "hora_provavel": "tarde",
-   "tema": "Reforma do ensino básico e secundário (Conselho de Ministros)",
-   "termo": "reforma da educação",
-   "verificar": "15:40 de 11/12",
-   "fonte": "https://eco.sapo.pt/2026/12/11/governo-prepara-revolucao-na-educacao-da-primaria-ao-secundario-saiba-o-muda/",
-   "nota": "Às 12:36 ainda sem anúncio oficial; os meios citam todos o Expresso (conta como uma fonte). Só avançar com comunicado ou conferência do Governo. ECO e Observador divergem nas datas de entrada em vigor."
-  },
-  {
-   "data": "2026-12-11",
    "hora_provavel": "fim do dia",
    "tema": "Portaria do ISP e valores finais dos combustíveis (afeta o vídeo 901, já publicado)",
    "termo": "preço do gasóleo",
@@ -35,6 +26,15 @@
    "verificar": "07:40 de 14/12",
    "fonte": "https://cmjornal.pt/economia/detalhe/precisa-de-abastecer-combustiveis-voltam-a-descer-na-proxima-semana",
    "nota": "Só vídeo novo se houver desenvolvimento importante face ao 901."
+  },
+  {
+   "data": "2026-12-14",
+   "hora_provavel": "semana de 14/12, dia por confirmar",
+   "tema": "Governo apresenta a reforma da educação aos diretores das escolas",
+   "termo": "reforma da educação",
+   "verificar": "15:40 de 14/12",
+   "fonte": "https://www.dn.pt/sociedade/governo-prepara-revoluo-na-educao-veja-o-que-vai-mudar",
+   "nota": "DN (11/12): «apresentação pública aos diretores das escolas na próxima semana», dia por confirmar. Só vídeo novo se houver novidade importante face ao 902 (datas oficiais, disciplinas, recuo)."
   },
   {
    "data": "2026-12-18",

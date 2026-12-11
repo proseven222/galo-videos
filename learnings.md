@@ -319,3 +319,4 @@ Só encontrei 3 vídeos que cumprem o critério 1 e nenhum cumpre o critério 2 
 
 ## Notícias (radar)
 - 901 (11/12/2026): preço do gasóleo na semana de 14/12 · post 6b1bef38a2410f7c1708b652 · publicado às 12:42 com OK do João · fecho de partilha · 35,6 s (não conta nas comparações da série).
+- 902 (11/12/2026): reforma da educação (proposta para o básico e secundário) · post 6b1c1f21b64bd9c0f1d2f067 · publicado sozinho às 16:07 (não sensível) · fecho de escolha · 30,0 s (não conta nas comparações da série).

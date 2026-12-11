@@ -1,5 +1,5 @@
 {
- "ultima_execucao": "2026-12-11T12:18:00Z",
+ "ultima_execucao": "2026-12-11T15:40:00Z",
  "items": [
   {
    "id": 901,
@@ -32,7 +32,18 @@
    "estado": "publicado (com OK do João)",
    "caracteres_gastos": 461,
    "creditos_gastos": 231,
-   "metricas": [],
+   "metricas": [
+    {
+     "tipo": "primeira leitura",
+     "lida_em": "2026-12-11T16:05:00Z",
+     "visualizacoes": "não disponível",
+     "gostos": "não disponível",
+     "comentarios": "não disponível",
+     "partilhas": "não disponível",
+     "tempo_medio_s": "não disponível",
+     "nota": "Buffer ainda não atualizou desde antes da publicação (metricsUpdatedAt 12:40:24Z; os zeros não são valores reais)"
+    }
+   ],
    "teste": true,
    "hora_publicacao": "12:42",
    "link": "https://tiktok.com/@ogalosabetudo/video/7718025461623704871",
@@ -79,7 +90,113 @@
     "1.º e 2.º ciclos juntos num ciclo de seis anos, com Inglês desde o 1.º ano",
     "Matemática obrigatória até ao 12.º ano"
    ],
-   "estado": "em produção"
+   "estado": "publicado",
+   "categoria": "Política, economia e bolso",
+   "gatilho": "Efeito café (debate)",
+   "pontuacao": {
+    "total": 10,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar (só veio uma cópia antiga, de 26/10)",
+   "fontes": [
+    {
+     "link": "https://executivedigest.sapo.pt/governo-acaba-com-os-quatro-cursos-cientifico-humanisticos-do-secundario/",
+     "lido": "2026-12-11, entre 15:43 e 15:50 (Lisboa)",
+     "frase": "deixam de existir os quatro cursos científicos-humanísticos, acabando a escolha precoce da área",
+     "nota": "com Lusa, publicado às 15:29"
+    },
+    {
+     "link": "https://cnnportugal.iol.pt/matematica-obrigatoria/filosofia-obrigatoria/matematica-e-filosofia-obrigatorias-nos-tres-anos-do-ensino-secundario/20261211/6b1c14990cf29f111c0f68d0",
+     "lido": "2026-12-11, entre 15:43 e 15:50 (Lisboa)",
+     "frase": "A proposta foi apresentada esta sexta-feira pelo ministro",
+     "nota": "Agência Lusa, 15:31; conta como a mesma origem que a anterior"
+    },
+    {
+     "link": "https://www.noticiasaominuto.com/pais/3098122/ensino-com-2-ciclos-alinhado-com-qualificacoes-a-nivel-internacional",
+     "lido": "2026-12-11, entre 15:43 e 15:50 (Lisboa)",
+     "frase": "Vamos ter dois ciclos: um ciclo a que chamamos do ensino primário, do 1.º ao 6.ºano.",
+     "nota": "citação do ministro no briefing; 15:26; pode derivar da Lusa"
+    },
+    {
+     "link": "https://cnnportugal.iol.pt/revolucao-na-educacao/ingles-obrigatorio/ingles-desde-o-1-ano-fim-das-areas-no-ensino-secundario-e-matematica-obrigatoria-para-todos-governo-prepara-revolucao-na-educacao/20261211/6b1bbd910cf22114c912abb6",
+     "lido": "2026-12-11, entre 15:43 e 15:50 (Lisboa)",
+     "frase": "O Inglês passa a ser obrigatório desde o 1.º ano",
+     "nota": "revista de imprensa da entrevista ao Expresso, 09:57; segunda origem"
+    },
+    {
+     "link": "https://www.dn.pt/sociedade/governo-prepara-revoluo-na-educao-veja-o-que-vai-mudar",
+     "lido": "2026-12-11, entre 15:43 e 15:50 (Lisboa)",
+     "frase": "vai ser discutida com partidos políticos, sindicatos e toda a comunidade",
+     "nota": "12:43; Matemática até ao fim do secundário, com níveis diferentes"
+    },
+    {
+     "link": "https://www.diariocoimbra.pt/2026/12/11/ministro-da-educacao-quer-curriculos-menos-dispersos-e-focados-em-conhecimentos-estruturantes/",
+     "lido": "2026-12-11, entre 15:43 e 15:50 (Lisboa)",
+     "frase": "independentemente do curso escolhido no secundário",
+     "nota": "12:39; Matemática obrigatória até ao 12.º"
+    },
+    {
+     "link": "https://executivedigest.sapo.pt/as-escolas-nao-sao-laboratorios-e-os-alunos-nao-sao-cobaias-fenprof-arrasa-reforma-da-educacao-aprovada-pelo-governo/",
+     "lido": "2026-12-11, entre 15:43 e 15:50 (Lisboa)",
+     "frase": "as escolas não são laboratórios e os alunos e os professores não são cobaias em experiências ministeriais",
+     "nota": "crítica da Fenprof, 15:42"
+    },
+    {
+     "link": "https://www.fenprof.pt/fenprof-exige-respostas-concretas-para-a-monodocencia-e-rejeita-que-a-fusao-dos-ciclos-seja-usada-para-esconder-problemas-que-continuam-por-resolver",
+     "lido": "2026-12-11, entre 15:43 e 15:50 (Lisboa)",
+     "frase": "A fusão dos ciclos não pode ser uma resposta administrativa à falta de professores.",
+     "nota": "site oficial da Fenprof, 23/09/2026"
+    }
+   ],
+   "verificacao_antes_de_publicar": "2026-12-11 ~16:04: duas novas pesquisas, sem desmentido nem mudança",
+   "sensivel": false,
+   "motivo_classificacao": "proposta de política pública; sem vítimas, crimes, acusações, casos concretos com menores ou saúde pública",
+   "titulo_ecra": "REFORMA DA EDUCAÇÃO / E AGORA?",
+   "ponte": "QUEM ESCAPA À MATEMÁTICA?",
+   "tipo_fecho": "escolha",
+   "comentario_para_fixar": "Mais um detalhe da proposta: Inglês e Educação Física seriam disciplinas obrigatórias logo desde o 1.º ano. E Matemática até ao 12.º para todos: SIM ou NÃO? 👇",
+   "titulo_post": "📚 Reforma da educação: e agora?",
+   "duracao_s": 30.0,
+   "video": "videos/noticias/galo_news_reforma_educacao_v902.mp4",
+   "post_id": "6b1c1f21b64bd9c0f1d2f067",
+   "caracteres_gastos": 428,
+   "creditos_gastos": 217.5,
+   "metricas": [],
+   "avaliacao": {
+    "conversa": "3 — vários meios no mesmo dia (CNN Portugal, Executive Digest, Notícias ao Minuto, DNotícias, DN, ECO, Observador, Jornal Económico; títulos na RR e TSF) e crítica imediata da Fenprof",
+    "atualidade": "2 — apresentada pelo ministro no briefing do Conselho de Ministros desta tarde; artigos entre as 15:16 e as 15:45",
+    "interesse": "3 — mexe com alunos, pais e professores e abre debate",
+    "pesquisa": "2 — \"reforma da educação\" é um juízo próprio, sem dados de pesquisa",
+    "o_que_se_desenha": "frasco de laboratório sobre livros, encruzilhada, emblemas das quatro áreas, degraus dos seis anos, balão de Inglês, quadro de Matemática, balões de debate, 12 degraus",
+    "antirrepeticao": "nada sobre a reforma da educação publicado nos últimos 7 dias",
+    "divergencias": "Lusa/Executive Digest titula «aprovou» e no texto «propõe» (o vídeo diz proposta); Filosofia como obrigatória só em textos da Lusa (ficou de fora); datas de arranque diferentes entre meios (não se disse nenhuma data); não foi encontrado comunicado oficial do Governo",
+    "outros_candidatos": [
+     "Benfica contra a Liga (reunião dos direitos TV desmarcada após ação em tribunal): 7 (3/2/1/1); seria sensível",
+     "Greve dos enfermeiros: cerca de 7 (3/1/2/1); saúde, notícia da manhã",
+     "Alerta da GNR sobre «mulas bancárias»: cerca de 7 (2/2/2/1); crime",
+     "Combustíveis da semana de 14/12: antirrepetição (mesmos valores ACP do 901)",
+     "Gemínidas: ainda não é o dia (13/12)",
+     "Aviso amarelo de nevoeiro: abaixo de laranja",
+     "Muse IA em Portugal: de 08/12, fora da janela"
+    ],
+    "categorias": {
+     "1 meteorologia": "só aviso amarelo de nevoeiro (Bragança, Viseu, Guarda, Vila Real)",
+     "2 política, economia e bolso": "reforma da educação, greve dos enfermeiros, combustíveis",
+     "3 desporto": "Benfica e a centralização dos direitos TV",
+     "4 televisão": "nada relevante na janela",
+     "5 cultura pop e música": "nada forte (cantor que cancela concertos por doença; temas do Brasil sem relevo cá)",
+     "6 consumo": "alerta da GNR sobre mulas bancárias; sem nova recolha da ASAE encontrada",
+     "7 arte e cinema": "nada forte",
+     "8 tecnologia": "Muse (antigo), função anti-burla do WhatsApp (fonte não portuguesa), funções do TikTok (antigas)",
+     "9 datas": "nada relevante para 11/12"
+    }
+   },
+   "publicado_em": "2026-12-11T16:07:04Z",
+   "hora_publicacao": "16:07",
+   "link": "https://tiktok.com/@ogalosabetudo/video/7718078249833614631"
   }
  ]
 }

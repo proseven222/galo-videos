@@ -1,5 +1,5 @@
 {
- "ultima_execucao": "2026-12-11T15:40:00Z",
+ "ultima_execucao": "2026-12-11T22:40:00Z",
  "items": [
   {
    "id": 901,
@@ -198,6 +198,98 @@
    "hora_publicacao": "16:07",
    "link": "https://tiktok.com/@ogalosabetudo/video/7718078249833614631",
    "minutos_desde_o_inicio": 27
+  },
+  {
+   "id": 903,
+   "data": "2026-12-11",
+   "hora_inicio": "22:40",
+   "chave": "combustiveis-portaria-isp-2026-12-14",
+   "tema": "Portaria de 11/12 corta o desconto no ISP do gasóleo e da gasolina; a descida prevista para 14/12 pode ser menor",
+   "factos_chave": [
+    "desconto ISP gasóleo 67,45→54,42 €/mil litros, gasolina 29,33→26,01, em vigor a 14/12",
+    "Lusa: o corte deverá atenuar a descida",
+    "24 Notícias: cerca de 1,6 cêntimos/l a mais no gasóleo (cálculo do jornal)"
+   ],
+   "categoria": "Política, economia e bolso",
+   "gatilho": "Dor no bolso",
+   "pontuacao": {
+    "total": 10,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "não estava nos 25 primeiros de 99 termos lidos",
+   "fontes": [
+    {
+     "link": "https://executivedigest.sapo.pt/governo-reduz-desconto-no-isp-do-gasoleo-e-da-gasolina-a-partir-de-2-a-feira/",
+     "lido": "2026-12-11 22:30",
+     "frase": "deverá, contudo, atenuar a descida dos preços",
+     "nota": "Lusa 19:24; igual no SOL, Jornal Económico e CM"
+    },
+    {
+     "link": "https://24noticias.sapo.pt/economia/artigos/governo-reduz-desconto-no-isp-do-gasoleo-e-da-gasolina-a-partir-de-segunda-feira",
+     "lido": "2026-12-11 22:30",
+     "frase": "a partir de segunda-feira, 14 de dezembro",
+     "nota": "texto próprio, 20:33; cálculo de 1,60 cêntimos/l"
+    },
+    {
+     "link": "https://eco.sapo.pt/2026/12/11/governo-corta-desconto-sobre-isp-do-gasoleo-e-gasolina-com-perspetiva-de-descida-dos-precos/",
+     "lido": "2026-12-11 22:25",
+     "frase": "portaria publicada nesta sexta-feira em Diário da República",
+     "nota": "17:15; cita Anarec (-5 cêntimos), só nesta fonte"
+    }
+   ],
+   "sensivel": false,
+   "anti_repeticao": "mesmo tema do 901; facto novo: portaria publicada e corte do desconto no ISP; a previsão de 8 cêntimos deverá ser atenuada",
+   "titulo_ecra": "PREÇO DO GASÓLEO / DESCE MENOS?",
+   "ponte": "QUANTO ENCOLHE, POR LITRO?",
+   "tipo_fecho": "partilha",
+   "proposta": "news/propostas/903.md",
+   "estado": "proposta"
+  },
+  {
+   "id": 904,
+   "data": "2026-12-11",
+   "hora_inicio": "22:40",
+   "chave": "greve-easyjet-2026-12-30",
+   "tema": "Tripulantes da easyJet (SNPVAC) entregam pré-aviso de greve de 30/12 a 3/1",
+   "factos_chave": [
+    "pré-aviso de greve de 30 de dezembro a 3 de janeiro",
+    "88% dos votantes rejeitaram a proposta",
+    "greve de 19 a 23/12 tinha sido desconvocada a 18/11"
+   ],
+   "categoria": "Sociedade, consumo e alertas",
+   "gatilho": "Utilidade prática / debate (passa por margem)",
+   "pontuacao": {
+    "total": 9,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 2,
+    "pesquisa": 2
+   },
+   "google_trends": "não estava nos 25 primeiros de 99 termos lidos",
+   "fontes": [
+    {
+     "link": "https://observador.pt/2026/12/11/tripulantes-da-easyjet-em-greve-de-cinco-dias-na-passagem-de-ano-apos-88-rejeitarem-proposta-da-empresa/",
+     "lido": "2026-12-11 22:30",
+     "frase": "não existe mais espaço para negociação sem que exista mais orçamento",
+     "nota": "Lusa 17:26; igual no SOL, Dinheiro Vivo e Rádio Comercial"
+    },
+    {
+     "link": "https://eco.sapo.pt/2026/12/11/tripulantes-da-easyjet-convocam-greve-de-cinco-dias-para-o-final-do-ano/",
+     "lido": "2026-12-11 22:20",
+     "frase": "dias 30 e 31 de dezembro e 1, 2 e 3 de janeiro",
+     "nota": "texto próprio, 16:40; 293 voos só aqui"
+    }
+   ],
+   "sensivel": false,
+   "anti_repeticao": "sem registo nem post nos últimos 7 dias",
+   "titulo_ecra": "GREVE EASYJET: / VOO EM RISCO?",
+   "ponte": "E A GREVE DE ANTES DO NATAL?",
+   "tipo_fecho": "partilha",
+   "proposta": "news/propostas/904.md",
+   "estado": "proposta"
   }
  ]
 }

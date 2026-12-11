@@ -31,7 +31,8 @@
    "estado": "rascunho (à espera de OK)",
    "caracteres_gastos": 461,
    "creditos_gastos": 231,
-   "metricas": []
+   "metricas": [],
+   "teste": true
   }
  ]
 }

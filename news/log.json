@@ -67,6 +67,19 @@
    "publicado_em": "2026-12-11T12:42:07Z",
    "titulo_ecra": "PREÇO DO GASÓLEO / QUANTO MUDA?",
    "ponte": "E A GASOLINA?"
+  },
+  {
+   "id": 902,
+   "data": "2026-12-11",
+   "hora_inicio": "15:40",
+   "chave": "reforma-educacao-2026-12-11",
+   "tema": "Reforma do ensino básico e secundário (proposta apresentada pelo ministro da Educação)",
+   "factos_chave": [
+    "fim das quatro áreas científico-humanísticas do secundário (proposta)",
+    "1.º e 2.º ciclos juntos num ciclo de seis anos, com Inglês desde o 1.º ano",
+    "Matemática obrigatória até ao 12.º ano"
+   ],
+   "estado": "em produção"
   }
  ]
 }

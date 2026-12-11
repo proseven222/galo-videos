@@ -1,6 +1,6 @@
 {
- "next_video": 27,
- "next_publish_date": "2026-12-13",
+ "next_video": 28,
+ "next_publish_date": "2026-12-14",
  "timezone": "Europe/Lisbon",
  "publish_time": "18:00",
  "buffer_channel_id": "6b059f178541f09ecb8a802e",
@@ -167,6 +167,15 @@
    "hook_text": "ELE FAZ VOCÊ / ANDAR EM CÍRCULOS",
    "file": "videos/galo_curupira_v26.mp4",
    "note": "abertura v2 + fórmula v17 + 3.1.6; sem selo nem contador; ponte QUAL É O SEGREDO / DOS PÉS DELE? (resposta aos 16,5 s); 22 planos (média 2,17 s, máx. 3,9 s); reviravolta em 'virados'; mystic + passos/coração; versus JÁ!/NUNCA!; 47,6 s, -1,4 dBTP, 56 MB"
+  },
+  {
+   "video": 27,
+   "date": "2026-12-13",
+   "post_id": "6b1bd3d17b7f7683b5f5c958",
+   "hook_style": "A-pergunta chocante",
+   "hook_text": "COBRA DE FOGO / ATRÁS DE VOCÊ?",
+   "file": "videos/galo_boitata_v27.mp4",
+   "note": "abertura v2 + fórmula v17 + 3.1.6 (sem selo nem contador); ponte O QUE ELA COMEU / ANTES DE BRILHAR? (resposta aos 17,1 s, olhos); 26 planos (média 2,06 s, máx. 4,4 s); reviravolta em 'comeu'; dark + crepitar/coração; versus LENDA?/CIÊNCIA?; 53,6 s, -1,5 dBTP, -14,4 LUFS, 62 MB"
   }
  ],
  "errors": [

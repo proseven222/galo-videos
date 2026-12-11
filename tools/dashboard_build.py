@@ -11,7 +11,10 @@ def ler(f): return json.load(open(os.path.join(R,f),encoding='utf-8'))
 S=ler('state.json'); NARR=ler('scripts/narr_final.json')
 TEMA={i['id']:i.get('tema','') for i in ler('scripts/ptbr_all.json')}
 GANCHO={i['id']:' / '.join(i['gancho']) for i in ler('scripts/rascunho_31_40.json') if i.get('gancho')}
-total=max(map(int,NARR))
+# só a série (números seguidos): vídeos especiais como o 99 (10/12) ficam de fora do calendário
+nums={int(k) for k in NARR}
+total=min(nums)
+while total+1 in nums: total+=1
 ultimo=max([p['video'] for p in P],default=0)
 d=datetime.date.fromisoformat
 base=max([d(S['next_publish_date']),datetime.date.today()]+[d(p['date'])+datetime.timedelta(1) for p in P])

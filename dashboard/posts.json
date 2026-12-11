@@ -230,7 +230,7 @@
    "video": 24,
    "date": "2026-12-10",
    "time": "18:00",
-   "status": "scheduled",
+   "status": "published",
    "title": "Livraria Bertrand, a mais antiga (Lisboa, 1732)",
    "tiktokTitle": "📚 A livraria mais antiga do mundo?",
    "hookStyle": "A-pergunta chocante",
@@ -269,6 +269,21 @@
    "bufferPostId": "6b1a8219ec85215d557dd1d5",
    "duration": 47.6,
    "description": "🌳 Na floresta, este ser faz você andar em círculos.\n\nÉ o Curupira, do folclore brasileiro, de origem amazônica: um homem pequeno, protetor das florestas, com os pés virados para trás. As pegadas levam de volta ao ponto de partida.\n\nVocê já se perdeu na mata? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#curupira #folclorebrasileiro #historia\n\n⚠️ Vídeo feito com IA."
+  },
+  {
+   "id": "v27",
+   "video": 27,
+   "date": "2026-12-13",
+   "time": "18:00",
+   "status": "scheduled",
+   "title": "Boitatá, a cobra de fogo (lenda do Brasil)",
+   "tiktokTitle": "🔥 Boitatá, a cobra de fogo",
+   "hookStyle": "A · Pergunta chocante (abertura v2, fórmula do v17, sem contador)",
+   "hookText": "COBRA DE FOGO / ATRÁS DE VOCÊ? · O QUE ELA COMEU ANTES DE BRILHAR?",
+   "videoUrl": "https://raw.githubusercontent.com/proseven222/galo-videos/main/videos/galo_boitata_v27.mp4",
+   "bufferPostId": "6b1bd3d17b7f7683b5f5c958",
+   "duration": 53.6,
+   "description": "🔥 A cobra de fogo persegue quem anda de noite.\n\nÉ o Boitatá, do folclore brasileiro: o nome vem do tupi e quer dizer coisa de fogo. Quem o encontra pode ficar cego, morrer ou enlouquecer, mas ele também protege as matas e os campos. A ciência dá outra explicação: o fogo-fátuo.\n\nLenda ou ciência? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#boitata #folclorebrasileiro #historia\n\n⚠️ Vídeo feito com IA."
   }
  ]
 }

@@ -1,13 +1,13 @@
 {
  "items": [
   {
-   "data": "2026-12-11",
-   "hora_provavel": "fim do dia",
-   "tema": "Portaria do ISP e valores finais dos combustíveis (afeta o vídeo 901, já publicado)",
-   "termo": "preço do gasóleo",
-   "verificar": "22:40 de 11/12",
-   "fonte": "https://eco.sapo.pt/2026/12/04/governo-aumenta-desconto-sobre-isp-do-gasoleo-e-gasolina-com-perspetiva-de-subida-dos-precos/",
-   "nota": "O 901 foi publicado às 12:42 de 11/12. Se os 8 cêntimos deixarem de ser válidos, avisar o João logo; não apagar nem republicar sem OK dele."
+   "data": "2026-12-12",
+   "hora_provavel": "manhã",
+   "tema": "Portal e app dos Jogos Santa Casa em baixo desde 11/12 (Lusa, 11:28): confirmar se voltaram, a causa e o efeito no Euromilhões",
+   "termo": "Jogos Santa Casa",
+   "verificar": "07:40 de 12/12",
+   "fonte": "https://www.noticiasaominuto.com/pais/3097930/portal-e-aplicacao-dos-jogos-santa-casa-em-baixo-sem-previsao-para-quando-voltam-a-estar-ativos",
+   "nota": "Só uma fonte (Lusa); o site oficial não abriu. Ninguém falou em ciberataque."
   },
   {
    "data": "2026-12-13",
@@ -25,7 +25,7 @@
    "termo": "preço do gasóleo",
    "verificar": "07:40 de 14/12",
    "fonte": "https://cmjornal.pt/economia/detalhe/precisa-de-abastecer-combustiveis-voltam-a-descer-na-proxima-semana",
-   "nota": "Só vídeo novo se houver desenvolvimento importante face ao 901."
+   "nota": "A portaria de 11/12 (corte do desconto no ISP) entra em vigor hoje. Ver proposta 903; só vídeo novo se 903 não tiver sido feito e houver preços reais nos postos."
   },
   {
    "data": "2026-12-14",
@@ -37,6 +37,24 @@
    "nota": "DN (11/12): «apresentação pública aos diretores das escolas na próxima semana», dia por confirmar. Só vídeo novo se houver novidade importante face ao 902 (datas oficiais, disciplinas, recuo)."
   },
   {
+   "data": "2026-12-14",
+   "hora_provavel": "dia",
+   "tema": "Greve da easyJet (pré-aviso 30/12 a 3/1): posição da empresa, serviços mínimos, possível desconvocação",
+   "termo": "greve easyJet",
+   "verificar": "15:40 de 14/12",
+   "fonte": "https://eco.sapo.pt/2026/12/11/tripulantes-da-easyjet-convocam-greve-de-cinco-dias-para-o-final-do-ano/",
+   "nota": "Ver proposta 904. A greve de 19 a 23/12 foi desconvocada a 18/11."
+  },
+  {
+   "data": "2026-12-15",
+   "hora_provavel": "terça-feira",
+   "tema": "Orçamento do Estado 2027 segue para promulgação do Presidente (20 dias para decidir)",
+   "termo": "Orçamento do Estado 2027",
+   "verificar": "15:40 de 15/12",
+   "fonte": "https://www.cmjornal.pt/politica/detalhe/decreto-do-orcamento-do-estado-para-2027-publicado-no-diario-da-assembleia-da-republica",
+   "nota": "Chega e Governo em desacordo sobre a norma do IVA zero em alimentos; só factos e posições."
+  },
+  {
    "data": "2026-12-18",
    "hora_provavel": "manhã",
    "tema": "Previsão dos combustíveis para a semana de 21/12 (Natal)",
@@ -44,6 +62,33 @@
    "verificar": "15:40 de 18/12",
    "fonte": "https://www.acp.pt/o-clube/revista-acp/atualidade",
    "nota": "Rotina de sexta-feira."
+  },
+  {
+   "data": "2026-12-24",
+   "hora_provavel": "dia",
+   "tema": "Tolerância de ponto na função pública (24 e 31/12, segundo o CM)",
+   "termo": "tolerância de ponto",
+   "verificar": "15:40 de 21/12",
+   "fonte": "https://www.cmjornal.pt/economia/detalhe/tolerancia-de-ponto-da-pausa-de-quatro-dias-a-funcao-publica",
+   "nota": "Confirmar com despacho oficial antes de fazer vídeo."
+  },
+  {
+   "data": "2026-12-27",
+   "hora_provavel": "27 e 28/12",
+   "tema": "Greve dos trabalhadores de handling da Ryanair (por confirmar; só vi o título de uma ligação no ECO)",
+   "termo": "greve Ryanair",
+   "verificar": "15:40 de 14/12",
+   "fonte": "https://eco.sapo.pt/2026/12/11/falha-de-seguranca-expoe-dados-pessoais-de-500-mil-passageiros-da-ryanair/",
+   "nota": "Não confirmado."
+  },
+  {
+   "data": "2027-01-06",
+   "hora_provavel": "dia",
+   "tema": "Iniciativa do BE para IVA zero nos alimentos, se o Governo não a aplicar a 1/1 (RTP)",
+   "termo": "IVA zero alimentos",
+   "verificar": "15:40 de 1/1/2027",
+   "fonte": "https://www.rtp.pt/noticias/economia/oe2027-redacao-final-aprovada-apos-chega-juntar-declaracao-sobre-iva-zero_n1784672",
+   "nota": "Lista de produtos e data de aplicação por confirmar."
   }
  ]
 }

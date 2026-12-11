@@ -42,6 +42,17 @@
      "partilhas": "não disponível",
      "tempo_medio_s": "não disponível",
      "nota": "Buffer ainda não atualizou desde antes da publicação (metricsUpdatedAt 12:40:24Z; os zeros não são valores reais)"
+    },
+    {
+     "tipo": "leitura intermédia (ainda sem 24 h)",
+     "lida_em": "2026-12-11T22:40:00Z",
+     "metricsUpdatedAt": "2026-12-11T20:47:51Z",
+     "visualizacoes": 243,
+     "gostos": 1,
+     "comentarios": 0,
+     "partilhas": 0,
+     "tempo_medio_s": 7.27,
+     "tempo_medio_sobre_duracao": 0.204
     }
    ],
    "teste": true,
@@ -77,7 +88,8 @@
    ],
    "publicado_em": "2026-12-11T12:42:07Z",
    "titulo_ecra": "PREÇO DO GASÓLEO / QUANTO MUDA?",
-   "ponte": "E A GASOLINA?"
+   "ponte": "E A GASOLINA?",
+   "nota_22h40": "Portaria de 11/12 (Lusa 19:24, 24 Notícias 20:33) corta o desconto no ISP e deverá atenuar a descida de 8 cêntimos; avisado o João (proposta 903)."
   },
   {
    "id": 902,
@@ -164,7 +176,20 @@
    "post_id": "6b1c1f21b64bd9c0f1d2f067",
    "caracteres_gastos": 428,
    "creditos_gastos": 217.5,
-   "metricas": [],
+   "metricas": [
+    {
+     "tipo": "primeira leitura",
+     "lida_em": "2026-12-11T22:40:00Z",
+     "metricsUpdatedAt": "2026-12-11T20:47:51Z",
+     "visualizacoes": 265,
+     "gostos": 4,
+     "comentarios": 0,
+     "partilhas": 1,
+     "tempo_medio_s": 7.17,
+     "tempo_medio_sobre_duracao": 0.239,
+     "nota": "alcance aparece a 0 no Buffer; não usado"
+    }
+   ],
    "avaliacao": {
     "conversa": "3 — vários meios no mesmo dia (CNN Portugal, Executive Digest, Notícias ao Minuto, DNotícias, DN, ECO, Observador, Jornal Económico; títulos na RR e TSF) e crítica imediata da Fenprof",
     "atualidade": "2 — apresentada pelo ministro no briefing do Conselho de Ministros desta tarde; artigos entre as 15:16 e as 15:45",

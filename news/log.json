@@ -157,7 +157,7 @@
    "titulo_ecra": "REFORMA DA EDUCAÇÃO / E AGORA?",
    "ponte": "QUEM ESCAPA À MATEMÁTICA?",
    "tipo_fecho": "escolha",
-   "comentario_para_fixar": "Mais um detalhe da proposta: Inglês e Educação Física seriam disciplinas obrigatórias logo desde o 1.º ano. E Matemática até ao 12.º para todos: SIM ou NÃO? 👇",
+   "comentario_para_fixar": "Um detalhe: segundo o DN, a Matemática seria obrigatória até ao 12.º ano, mas com níveis diferentes. Para todos: SIM ou NÃO? 👇",
    "titulo_post": "📚 Reforma da educação: e agora?",
    "duracao_s": 30.0,
    "video": "videos/noticias/galo_news_reforma_educacao_v902.mp4",
@@ -172,7 +172,7 @@
     "pesquisa": "2 — \"reforma da educação\" é um juízo próprio, sem dados de pesquisa",
     "o_que_se_desenha": "frasco de laboratório sobre livros, encruzilhada, emblemas das quatro áreas, degraus dos seis anos, balão de Inglês, quadro de Matemática, balões de debate, 12 degraus",
     "antirrepeticao": "nada sobre a reforma da educação publicado nos últimos 7 dias",
-    "divergencias": "Lusa/Executive Digest titula «aprovou» e no texto «propõe» (o vídeo diz proposta); Filosofia como obrigatória só em textos da Lusa (ficou de fora); datas de arranque diferentes entre meios (não se disse nenhuma data); não foi encontrado comunicado oficial do Governo",
+    "divergencias": "Lusa/Executive Digest titula «aprovou» e no texto «propõe» (o vídeo diz proposta); Filosofia como obrigatória só em textos da Lusa (ficou de fora); datas de arranque diferentes entre meios (não se disse nenhuma data); não foi encontrado comunicado oficial do Governo; o DN diz que a Matemática obrigatória teria níveis diferentes (o vídeo não refere os níveis; vai no comentário para fixar)",
     "outros_candidatos": [
      "Benfica contra a Liga (reunião dos direitos TV desmarcada após ação em tribunal): 7 (3/2/1/1); seria sensível",
      "Greve dos enfermeiros: cerca de 7 (3/1/2/1); saúde, notícia da manhã",
@@ -196,7 +196,8 @@
    },
    "publicado_em": "2026-12-11T16:07:04Z",
    "hora_publicacao": "16:07",
-   "link": "https://tiktok.com/@ogalosabetudo/video/7718078249833614631"
+   "link": "https://tiktok.com/@ogalosabetudo/video/7718078249833614631",
+   "minutos_desde_o_inicio": 27
   }
  ]
 }

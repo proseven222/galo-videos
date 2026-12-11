@@ -1,0 +1,18 @@
+{"seed":9011,"twist":{"word":"menos"},"shots":[
+ {"sec":1,"tpl":"closeup","cam":"push","slam":"bombaslam901","p":{"tod":"gold","icons":[]},
+  "b":{"tpl":"closeup","cam":"drift","p":{"tod":"dusk","icons":[{"n":"abastece901","s":2.3,"y":0.2}]}},
+  "c":{"at":{"word":"por"},"tpl":"closeup","cam":"pull","p":{"tod":"gold","icons":[{"n":"quedagasoleo901","s":2.2,"y":0.42}]}}},
+ {"sec":1,"tpl":"closeup","cam":"panR","p":{"tod":"day","icons":[{"n":"carro901","s":2.4,"y":0.4}]},
+  "b":{"at":{"word":"Automóvel"},"tpl":"landscape","cam":"drift","p":{"tod":"day","sky":"city","gnd":"stone","props":[{"t":"icon","n":"carro901","x":0.5,"y":1180,"s":2.6}]}},
+  "c":{"at":{"word":"semana"},"tpl":"closeup","cam":"push","p":{"tod":"gold","icons":[{"n":"calendario901","s":2.3,"y":0.2}]}}},
+ {"sec":1,"tpl":"closeup","cam":"orbit","p":{"tod":"dusk","icons":[{"n":"bomba901","s":2.6,"y":0.3}]},
+  "b":{"at":{"word":"só"},"tpl":"closeup","cam":"push","p":{"tod":"gold","icons":[{"n":"setas901","s":2.4,"y":0.3}]}}},
+ {"sec":1,"tpl":"closeup","cam":"pull","p":{"tod":"day","icons":[{"n":"calendario901","s":2.4,"y":0.3}]},
+  "b":{"at":{"word":"chegam"},"tpl":"landscape","cam":"panL","p":{"tod":"dawn","sky":"village","gnd":"stone","props":[{"t":"icon","n":"posto901x","x":0.5,"y":1160,"s":2.8}]}}},
+ {"sec":1,"tpl":"closeup","cam":"push","p":{"tod":"dusk","icons":[{"n":"deposito901","s":2.6,"y":0.25}]},
+  "b":{"at":{"word":"menos"},"tpl":"closeup","cam":"push","p":{"tod":"gold","icons":[{"n":"poupa901","s":2.4,"y":0.3}]}}},
+ {"sec":1,"tpl":"closeup","cam":"drift","p":{"tod":"grey","icons":[{"n":"balanca","s":2.4,"y":0.3}]},
+  "b":{"at":{"word":"variam"},"tpl":"closeup","cam":"panR","p":{"tod":"day","icons":[{"n":"postos901","s":2.4,"y":0.3}]}}},
+ {"sec":1,"tpl":"closeup","cam":"push","b":false,"p":{"tod":"gold","icons":[{"n":"partilha901","s":2.5,"y":0.3}]}},
+ {"sec":1,"tpl":"closeup","cam":"pull","p":{"tod":"gold","icons":[{"n":"bomba901","s":3.0}]},"b":false}
+]}

@@ -1,0 +1,19 @@
+{"hook":["PREÇO DO GASÓLEO","QUANTO MUDA?"],
+ "abertura":2,
+ "bridge":{"text":"E A GASOLINA?"},
+ "tags":[
+  {"at":{"word":"Automóvel"},"text":"PREVISÃO\nDO ACP","dur":2.2,"kind":"d"},
+  {"at":{"word":"14"},"text":"SEMANA DE\n14 DE DEZEMBRO","dur":2.2,"kind":"d"},
+  {"at":{"word":"cêntimo"},"text":"GASOLINA:\n-1,5 CÊNTIMOS","dur":2.0,"kind":"p"},
+  {"at":{"word":"segunda-feira"},"text":"PREVISTO PARA\nSEGUNDA-FEIRA","dur":2.2,"kind":"d"},
+  {"at":{"word":"quatro"},"text":"50 LITROS:\n-4 EUROS","dur":1.7,"kind":"p"},
+  {"at":{"word":"mudar"},"text":"AINDA PODE\nMUDAR","dur":2.2,"kind":"d"},
+  {"at":{"word":"Envie"},"text":"ENVIE A QUEM\nANDA DE CARRO","dur":2.1,"kind":"d"}
+ ],
+ "keywords":["gasóleo","cêntimos","gasolina","descer","preços","euros"],
+ "alert_words":["cair","descer","menos"],
+ "sfx":[{"at":14.29,"kind":"chime","gain":0.55},{"at":24.48,"kind":"stab","gain":0.55}],
+ "loops":[{"kind":"clocktick","from":0.2,"to":3.0,"every":0.35,"gain":0.3},{"kind":"clocktick","from":20.6,"to":23.5,"every":0.35,"accel":0.93,"min":0.14,"gain":0.35}],
+ "music":"warm",
+ "punch_gap":2.0,
+ "loop_end":true}

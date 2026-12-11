@@ -1,0 +1,22 @@
+{"seed":9021,"twist":{"word":"Ninguém:"},
+ "gancho_visual":"frascoslam902: balão de laboratório a borbulhar em cima de dois livros (o curso de Ciências), que depois é riscado",
+ "shots":[
+ {"sec":1,"tpl":"closeup","cam":"push","slam":"frascoslam902","p":{"tod":"gold","icons":[]},
+  "b":{"tpl":"closeup","cam":"drift","p":{"tod":"dusk","icons":[{"n":"frascofim902","s":2.2,"y":0.36}]}}},
+ {"sec":1,"tpl":"closeup","cam":"panR","p":{"tod":"day","icons":[{"n":"mochila902","s":2.3,"y":0.4}]},
+  "b":{"at":{"word":"deixaria"},"tpl":"closeup","cam":"push","p":{"tod":"gold","icons":[{"n":"setas4_902","s":2.2,"y":0.32}]}}},
+ {"sec":1,"tpl":"closeup","cam":"drift","p":{"tod":"dusk","icons":[{"n":"pulpito902","s":2.2,"y":0.48}]},
+  "b":{"at":{"word":"fim"},"tpl":"closeup","cam":"pull","p":{"tod":"gold","icons":[{"n":"quatrofim902","s":2.15,"y":0.48}]}}},
+ {"sec":1,"tpl":"landscape","cam":"panL","p":{"tod":"day","sky":"village","gnd":"stone","props":[{"t":"icon","n":"mochila902","x":0.5,"y":1180,"s":2.6}]},
+  "b":{"at":{"word":"um"},"tpl":"closeup","cam":"push","p":{"tod":"gold","icons":[{"n":"ciclo6_902","s":2.3,"y":0.34}]}},
+  "c":{"at":{"word":"Inglês"},"tpl":"closeup","cam":"orbit","p":{"tod":"day","icons":[{"n":"ingmochila902","s":2.4,"y":0.34}]}}},
+ {"sec":1,"tpl":"closeup","cam":"push","p":{"tod":"grey","icons":[{"n":"critica902","s":2.15,"y":0.48}]},
+  "b":{"at":{"word":"que"},"tpl":"closeup","cam":"panR","p":{"tod":"dusk","icons":[{"n":"discussao902","s":2.15,"y":0.46}]}}},
+ {"sec":1,"tpl":"closeup","cam":"drift","p":{"tod":"dusk","icons":[{"n":"foge902","s":2.4,"y":0.3}]},
+  "b":{"at":{"word":"Ninguém:"},"tpl":"closeup","cam":"push","p":{"tod":"storm","icons":[{"n":"mate902","s":2.6,"y":0.28}]}},
+  "c":{"at":{"word":"até"},"tpl":"closeup","cam":"tiltUp","p":{"tod":"gold","icons":[{"n":"doze902","s":2.3,"y":0.42}]}}},
+ {"sec":1,"tpl":"closeup","cam":"pull","p":{"tod":"day","icons":[{"n":"matetodos902","s":2.3,"y":0.34}]},
+  "b":{"at":{"word":"concorda"},"tpl":"closeup","cam":"push","p":{"tod":"gold","icons":[{"n":"frasco902","s":2.5,"y":0.3}]}}},
+ {"sec":1,"tpl":"closeup","cam":"drift","p":{"tod":"gold","icons":[{"n":"frasco902","s":2.7,"y":0.1}]},
+  "b":{"at":{"word":"próxima"},"frame":{"s":1.25,"x":0.5,"y":0.46}}}
+]}

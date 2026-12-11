@@ -1,0 +1,21 @@
+{"hook":["REFORMA DA EDUCAÇÃO","E AGORA?"],
+ "abertura":2,
+ "bridge":{"text":"QUEM ESCAPA\nÀ MATEMÁTICA?"},
+ "tags":[
+  {"at":{"word":"propôs"},"text":"PROPOSTA\nDE HOJE","dur":1.4,"kind":"d"},
+  {"at":{"word":"quatro"},"text":"FIM DAS\n4 ÁREAS?","dur":1.7,"kind":"p"},
+  {"at":{"word":"sexto"},"text":"UM CICLO\nDE 6 ANOS?","dur":2.3,"kind":"p"},
+  {"at":{"word":"Inglês"},"text":"INGLÊS DESDE\nO INÍCIO","dur":1.5,"kind":"d"},
+  {"at":{"word":"Fenprof"},"text":"FENPROF\nCRITICA","dur":1.5,"kind":"d"},
+  {"at":{"word":"ainda"},"text":"AINDA É\nPROPOSTA","dur":1.8,"kind":"d"},
+  {"at":{"word":"décimo","nth":1},"text":"ATÉ AO\n12.º ANO","dur":1.15,"kind":"p"}
+ ],
+ "versus":[{"at":24.15,"text":"SIM","x":300},{"at":24.35,"text":"NÃO","x":780}],
+ "versus_end":{"word":"Siga"},
+ "keywords":["educação","Ciências","área","ciclo","Inglês","Matemática","concorda"],
+ "alert_words":["acabar.","fim","critica","Ninguém:"],
+ "sfx":[{"at":1.5,"kind":"bellhi","gain":0.4},{"at":9.49,"kind":"stab","gain":0.55},{"at":11.66,"kind":"chime","gain":0.55},{"at":22.85,"kind":"stab","gain":0.55}],
+ "loops":[{"kind":"clocktick","from":0.2,"to":3.0,"every":0.35,"gain":0.3},{"kind":"clocktick","from":19.5,"to":21.0,"every":0.35,"accel":0.9,"min":0.14,"gain":0.35}],
+ "music":"tense",
+ "punch_gap":2.0,
+ "loop_end":true}

@@ -1,1 +1,49 @@
-{"items":[]}
+{
+ "items": [
+  {
+   "data": "2026-12-11",
+   "hora_provavel": "tarde",
+   "tema": "Reforma do ensino básico e secundário (Conselho de Ministros)",
+   "termo": "reforma da educação",
+   "verificar": "15:40 de 11/12",
+   "fonte": "https://eco.sapo.pt/2026/12/11/governo-prepara-revolucao-na-educacao-da-primaria-ao-secundario-saiba-o-muda/",
+   "nota": "Às 12:36 ainda sem anúncio oficial; os meios citam todos o Expresso (conta como uma fonte). Só avançar com comunicado ou conferência do Governo. ECO e Observador divergem nas datas de entrada em vigor."
+  },
+  {
+   "data": "2026-12-11",
+   "hora_provavel": "fim do dia",
+   "tema": "Portaria do ISP e valores finais dos combustíveis (afeta o rascunho 901)",
+   "termo": "preço do gasóleo",
+   "verificar": "22:40 de 11/12",
+   "fonte": "https://eco.sapo.pt/2026/12/04/governo-aumenta-desconto-sobre-isp-do-gasoleo-e-gasolina-com-perspetiva-de-subida-dos-precos/",
+   "nota": "Se os 8 cêntimos deixarem de ser válidos, avisar o João e não publicar o 901 como está."
+  },
+  {
+   "data": "2026-12-13",
+   "hora_provavel": "noite de 13 para 14",
+   "tema": "Chuva de estrelas Gemínidas (pico)",
+   "termo": "chuva de estrelas",
+   "verificar": "15:40 de 13/12",
+   "fonte": "https://starwalk.space/pt/news/geminid-meteor-shower",
+   "nota": "Confirmar com segunda fonte e com a previsão de nuvens do IPMA."
+  },
+  {
+   "data": "2026-12-14",
+   "hora_provavel": "manhã",
+   "tema": "Novos preços dos combustíveis nos postos",
+   "termo": "preço do gasóleo",
+   "verificar": "07:40 de 14/12",
+   "fonte": "https://cmjornal.pt/economia/detalhe/precisa-de-abastecer-combustiveis-voltam-a-descer-na-proxima-semana",
+   "nota": "Só vídeo novo se houver desenvolvimento importante face ao 901."
+  },
+  {
+   "data": "2026-12-18",
+   "hora_provavel": "manhã",
+   "tema": "Previsão dos combustíveis para a semana de 21/12 (Natal)",
+   "termo": "combustíveis próxima semana",
+   "verificar": "15:40 de 18/12",
+   "fonte": "https://www.acp.pt/o-clube/revista-acp/atualidade",
+   "nota": "Rotina de sexta-feira."
+  }
+ ]
+}

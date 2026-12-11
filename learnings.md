@@ -318,4 +318,4 @@ Só encontrei 3 vídeos que cumprem o critério 1 e nenhum cumpre o critério 2 
 - (2026-12-11, especial v100, a pedido do João) Tordesilhas refeito (substitui o v17, que ficou com 0:03 de 48 %, 11,1 s, 3,8 % completo, 54 gostos, 0 partilhas, 1 seguidor em 1 198 vistas; todo o alcance no 1.º dia). Teste: gancho com facto surpreendente verdadeiro («pela linha de 1494, a maior parte do Brasil seria espanhola»), ícone novo do Brasil cortado pela linha desde 0,0 s, ponte «QUEM TRAÇOU ESSA LINHA?», formato Desafio (370 léguas), fecho com JUSTO?/INJUSTO? e «manda a um brasileiro», loop para o ícone do 1.º frame. Sem selo de série (sobrepunha o título). Medir 0:01/0:03 (v17: 76 %/48 %), tempo médio (alvo ≥ 11 s) e partilhas.
 
 ## Notícias (radar)
-- 901 (11/12/2026): preço do gasóleo na semana de 14/12 · post 6b1bedfb43afa77c5338ffd6 · rascunho à espera de OK · fecho de partilha · 35,6 s (não conta nas comparações da série).
+- 901 (11/12/2026): preço do gasóleo na semana de 14/12 · post 6b1bef38a2410f7c1708b652 · publicado às 12:42 com OK do João · fecho de partilha · 35,6 s (não conta nas comparações da série).

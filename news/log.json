@@ -27,12 +27,36 @@
    "tipo_fecho": "partilha",
    "duracao_s": 35.58,
    "video": "videos/noticias/galo_news_combustiveis_v901.mp4",
-   "post_id": "6b1bedfb43afa77c5338ffd6",
-   "estado": "rascunho (à espera de OK)",
+   "post_id": "6b1bef38a2410f7c1708b652",
+   "estado": "publicado (com OK do João)",
    "caracteres_gastos": 461,
    "creditos_gastos": 231,
    "metricas": [],
-   "teste": true
+   "teste": true,
+   "hora_publicacao": "12:42",
+   "link": "https://tiktok.com/@ogalosabetudo/video/7718025461623704871",
+   "titulo_post": "⛽ Gasóleo: quanto desce na próxima semana?",
+   "avaliacao": {
+    "conversa": "3 — mexe no bolso de quem anda de carro e dá motivo para partilhar",
+    "atualidade": "2 — previsão divulgada a 11/12, para a semana de 14/12",
+    "interesse": "3 — afeta diretamente muitos portugueses",
+    "pesquisa": "2 — \"preço do gasóleo\" é um juízo próprio, sem dados de pesquisa",
+    "divergencias": "ACP -8; CNN Portugal (via Away) -7,5; Pplware (10/12) -6",
+    "excluidos_sem_pontuacao_formal": [
+     "reforma da educação (sem anúncio oficial)",
+     "greve dos enfermeiros",
+     "Gemínidas",
+     "Benfica",
+     "aviso amarelo de nevoeiro"
+    ],
+    "categorias_nao_pesquisadas": [
+     "4 TV",
+     "5 cultura pop",
+     "7 arte/cinema",
+     "8 tecnologia",
+     "9 datas"
+    ]
+   }
   }
  ]
 }

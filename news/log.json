@@ -1,1 +1,37 @@
-{"items":[]}
+{
+ "items": [
+  {
+   "id": 901,
+   "data": "2026-12-11",
+   "hora_inicio": "12:18",
+   "hora_rascunho": "12:35",
+   "tema": "Preço do gasóleo e da gasolina na semana de 14/12 (previsão do ACP)",
+   "categoria": "Política, economia e bolso",
+   "pontuacao": {
+    "total": 10,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "não verificado (só veio uma cópia antiga, de 26-27/10)",
+   "fontes": [
+    "https://cmjornal.pt/economia/detalhe/precisa-de-abastecer-combustiveis-voltam-a-descer-na-proxima-semana",
+    "https://sol.iol.pt/economia/noticias/combustiveis-vao-ficar-mais-baratos-na-proxima-semana-mas-ha-uma-diferenca-que-salta-a-vista/20261211/6b1bdb850cf2c0fc744b96d1",
+    "https://away.iol.pt/preco-do-gasoleo/gasoleo-7-5-centimos/vem-ai-uma-descida-expressiva-no-preco-do-gasoleo-mas-ha-mas-noticias-para-quem-conduz-carros-a-gasolina/20261211/6b1bc1620cf29f111c0f67e3",
+    "https://pplware.sapo.pt/motores/combustiveis-voltam-a-descer-na-segunda-feira-com-o-gasoleo-a-liderar-a-queda/"
+   ],
+   "factos": "ACP: gasóleo -8 cênt./l, gasolina -1,5 (CM, SOL). Fonte de mercado via CNN Portugal: -7,5 e menos de 1 (Away). Setor, 10/12: -6 e -1 (Pplware). São previsões; o Governo pode mexer no ISP.",
+   "sensivel": false,
+   "motivo_rascunho": "primeiro vídeo de notícias",
+   "tipo_fecho": "partilha",
+   "duracao_s": 35.58,
+   "video": "videos/noticias/galo_news_combustiveis_v901.mp4",
+   "post_id": "6b1bedfb43afa77c5338ffd6",
+   "estado": "rascunho (à espera de OK)",
+   "caracteres_gastos": 461,
+   "creditos_gastos": 231,
+   "metricas": []
+  }
+ ]
+}

@@ -809,7 +809,7 @@
    "data": "2026-12-12",
    "hora_inicio": "22:40",
    "google_trends": "estava (lido às ~23:00 de 12/12, a pedido do João): «avioneta galiza», 10 mil+, +1000%, ativo, iniciado há 10 h",
-   "estado": "proposta",
+   "estado": "em produção",
    "chave": "avioneta-galiza-oia-2026-12-12",
    "tema": "Avioneta na Galiza: encontrados os corpos dos três portugueses",
    "factos_chave": [
@@ -847,15 +847,27 @@
      "link": "https://www.eldebate.com/espana/galicia/20261212/hallan-cuerpos-tres-portugueses-interior-avioneta-siniestrada-oia_491061.html",
      "lido": "2026-12-12, ~23:00 (Lisboa)",
      "frase": "a unos 70 metros de profundidad"
+    },
+    {
+     "link": "https://www.cmjornal.pt/portugal/detalhe/localizados-dois-dos-corpos-dos-tres-portugueses-a-bordo-da-avioneta-que-caiu-na-galiza",
+     "lido": "2026-12-12, ~23:15 (Lisboa)",
+     "frase": "Acabámos de confirmar que apareceram os três corpos"
+    },
+    {
+     "link": "https://www.sabado.pt/portugal/detalhe/localizados-os-corpos-dos-tres-portugueses-a-bordo-da-avioneta-que-caiu-na-galiza",
+     "lido": "2026-12-12, ~23:15 (Lisboa)",
+     "frase": "Ainda não foi apontada qualquer causa para o acidente."
     }
    ],
    "sensivel": true,
    "motivo_classificacao": "três mortes num acidente",
    "anti_repeticao": "mesmo acontecimento da 908; facto novo: corpos encontrados",
    "titulo_ecra": "AVIONETA NA GALIZA / O DESFECHO",
-   "ponte": "QUANDO SAEM / DO FUNDO DO MAR?",
+   "ponte": "COMO FORAM / ENCONTRADOS?",
    "tipo_fecho": "sóbrio",
-   "proposta": "news/propostas/912.md"
+   "proposta": "news/propostas/912.md",
+   "confirmado": "2026-12-12 ~23:10: «Gera 912 sóbrio de forma impactante»; fim sóbrio sem canto do galo nem «Siga» autorizado pelo João",
+   "verificacao_antes_de_gerar": "~23:15: três corpos confirmados (Guarda Civil via Lusa, CM); «dois» era um título inicial; causa ainda não apontada (CM, Sábado)"
   },
   {
    "id": 913,

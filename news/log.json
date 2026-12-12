@@ -1,5 +1,5 @@
 {
- "ultima_execucao": "2026-12-11T22:40:00Z",
+ "ultima_execucao": "2026-12-12T07:40:00Z",
  "items": [
   {
    "id": 901,
@@ -314,6 +314,201 @@
    "ponte": "E A GREVE DE ANTES DO NATAL?",
    "tipo_fecho": "partilha",
    "proposta": "news/propostas/904.md",
+   "estado": "proposta"
+  },
+  {
+   "id": 905,
+   "data": "2026-12-12",
+   "hora_inicio": "07:40",
+   "chave": "manifestacao-habitacao-2026-12-12",
+   "tema": "Manifestação pela habitação em 18 cidades, hoje 12/12 (Lisboa e Porto às 15h)",
+   "factos_chave": [
+    "protesto em 18 cidades a 12/12 (Plataforma Casa para Viver)",
+    "Lisboa: 15h, Praça Luís de Camões; Porto: 15h, Reitoria",
+    "lei do arrendamento aprovada na generalidade a 30/9; falta a votação final global",
+    "Governo: objetivo de aumentar a oferta de casas"
+   ],
+   "categoria": "Política, economia e bolso",
+   "gatilho": "Efeito café (debate) e utilidade hoje",
+   "pontuacao": {
+    "total": 10,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar (o pedido para abrir a página ficou sem resposta)",
+   "fontes": [
+    {
+     "link": "https://www.noticiasaominuto.com/pais/3098460/habitacao-dia-de-luta-contra-vidas-esmagadas-pelos-precos-das-casas",
+     "lido": "2026-12-12, entre 07:42 e 07:53 (Lisboa)",
+     "frase": "a manifestação sai às 15:00 da praça Luís de Camões, seguindo até ao Largo José Saramago",
+     "nota": "Lusa, 12/12 06:17; dá também as 18 cidades, a Reitoria no Porto às 15:00 e a exigência «retirada da lei que revê o regime do arrendamento» e «regulação das rendas»"
+    },
+    {
+     "link": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2591/",
+     "lido": "2026-12-12, entre 07:42 e 07:53 (Lisboa)",
+     "frase": "A plataforma Casa para Viver organiza hoje um protesto nacional que envolve manifestações em 18 cidades diferentes.",
+     "nota": "noticiário próprio, 07:14, transcrição automática; independente da Lusa; o das 6h dá as 15h no Porto"
+    },
+    {
+     "link": "https://www.rtp.pt/noticias/politica/parlamento-aprova-nova-lei-do-arrendamento-com-abstencao-do-chega_e1768638",
+     "lido": "2026-12-12, entre 07:42 e 07:53 (Lisboa)",
+     "frase": "passou com a abstenção do Chega",
+     "nota": "30/09; aprovação na generalidade; citação do primeiro-ministro: «o Governo apresenta uma proposta de lei ao Parlamento que é equilibrada»"
+    },
+    {
+     "link": "https://jornaleconomico.sapo.pt/noticias/lei-do-arrendamento-proposta-aprovada-na-generalidade-apos-acordo-para-alteracoes-entre-governo-e-chega/",
+     "lido": "2026-12-12, entre 07:42 e 07:53 (Lisboa)",
+     "frase": "é imperativo aumentar a oferta de casas em Portugal",
+     "nota": "Lusa, 01/10; secretária de Estado da Habitação (posição do Governo)"
+    },
+    {
+     "link": "https://postal.pt/economia/casa-para-viver-anuncia-nova-manifestacao-pela-habitacao-e-revela-a-data/",
+     "lido": "2026-12-12, entre 07:42 e 07:53 (Lisboa)",
+     "frase": "reversão da nova lei do arrendamento",
+     "nota": "14/11, texto próprio; confirma as exigências (lei e regulação das rendas) e a data de 12/12"
+    },
+    {
+     "link": "https://www.41n.pt/2026/10/01/abstencao-do-chega-levou-a-aprovacao-da-nova-lei-do-arrendamento/",
+     "lido": "2026-12-12, entre 07:42 e 07:53 (Lisboa)",
+     "frase": "autorização legislativa",
+     "nota": "01/10, texto próprio; confirma a aprovação na generalidade e o objetivo do Governo de levar mais casas ao arrendamento"
+    },
+    {
+     "link": "https://oregioes.pt/lei-arrendamento-urbano-regressa-parlamento-janeiro/",
+     "lido": "2026-12-12, entre 07:42 e 07:53 (Lisboa)",
+     "frase": "ainda não passou pela votação final global nem foi promulgada",
+     "nota": "09/12; só esta fonte diz que o trabalho volta em janeiro (o guião não diz a data)"
+    }
+   ],
+   "sensivel": false,
+   "motivo_classificacao": "protesto e política pública; sem vítimas, crimes ou acusações no guião",
+   "anti_repeticao": "nada sobre habitação no registo nem no Buffer (últimos 7 dias)",
+   "titulo_ecra": "PROTESTO PELA / HABITAÇÃO HOJE",
+   "ponte": "A LEI DAS RENDAS / JÁ ESTÁ EM VIGOR?",
+   "tipo_fecho": "partilha",
+   "proposta": "news/propostas/905.md",
+   "estado": "proposta"
+  },
+  {
+   "id": 906,
+   "data": "2026-12-12",
+   "hora_inicio": "07:40",
+   "chave": "ciberataque-jogos-santa-casa-2026-12-12",
+   "tema": "Ciberataque aos Jogos Santa Casa expôs dados pessoais de uma pequena fração dos apostadores",
+   "factos_chave": [
+    "dados pessoais de uma pequena fração dos apostadores expostos (comunicado de 12/12 às 00:30)",
+    "apostas, saldos de cartão e prémios não afetados",
+    "e-mail enviado a todos os registados com procedimentos obrigatórios e recomendados",
+    "serviços repostos"
+   ],
+   "categoria": "Sociedade, consumo e alertas",
+   "gatilho": "Utilidade nas próximas 48 horas (ver o e-mail) e curiosidade",
+   "pontuacao": {
+    "total": 9,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 2,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar (o pedido para abrir a página ficou sem resposta)",
+   "fontes": [
+    {
+     "link": "https://executivedigest.sapo.pt/ciberataque-aos-jogos-santa-casa-expos-dados-de-pequena-fracao-de-apostadores/",
+     "lido": "2026-12-12, entre 07:42 e 07:53 (Lisboa)",
+     "frase": "expôs dados pessoais de uma pequena fração do número de apostadores",
+     "nota": "Lusa, 12/12 01:04, cita o comunicado; também «Não foram afetados dados de apostas, de saldos de cartão de jogador ou de prémios», «foi enviado um e-mail a todos os apostadores registados no Portal», «os serviços afetados foram repostos». Mesmo texto no CM e no Notícias ao Minuto: contam como uma"
+    },
+    {
+     "link": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2485/",
+     "lido": "2026-12-12, entre 07:42 e 07:53 (Lisboa)",
+     "frase": "expôs dados pessoais de uma pequena fração do número de apostadores",
+     "nota": "noticiário próprio, 04:13, transcrição automática, cita o mesmo comunicado"
+    },
+    {
+     "link": "https://pt.euronews.com/2026/12/11/jogos-santa-casa-alvo-de-ciberataque-apostas-estao-salvaguardadas",
+     "lido": "2026-12-12, entre 07:42 e 07:53 (Lisboa)",
+     "frase": "Os Jogos Santa Casa foram alvo de um ciberataque na quinta-feira que afetou o funcionamento das suas plataformas web e aplicação móvel.",
+     "nota": "texto próprio, 11/12 16:17; confirma o ataque e a falha do portal"
+    }
+   ],
+   "sensivel": true,
+   "motivo_classificacao": "ciberataque (crime) contra uma entidade identificável, com dados pessoais expostos",
+   "anti_repeticao": "nada no registo nem no Buffer (últimos 7 dias); estava na agenda desde as 22:40",
+   "titulo_ecra": "JOGOS SANTA CASA: / DADOS EXPOSTOS",
+   "ponte": "E AS APOSTAS / ESTÃO SEGURAS?",
+   "tipo_fecho": "sóbrio",
+   "proposta": "news/propostas/906.md",
+   "estado": "proposta"
+  },
+  {
+   "id": 907,
+   "data": "2026-12-12",
+   "hora_inicio": "07:40",
+   "chave": "neemias-nba-cup-2026",
+   "tema": "Neemias Queta e os Boston Celtics ganham a NBA Cup (94-84 aos Spurs)",
+   "factos_chave": [
+    "Celtics 94-84 Spurs na final da NBA Cup, em Indianápolis",
+    "Neemias: 7 pontos em 22 minutos",
+    "primeira NBA Cup dos Celtics",
+    "604 985 dólares por jogador com contrato normal"
+   ],
+   "categoria": "Futebol e desporto",
+   "gatilho": "Curiosidade (quanto vale o título) e efeito café (melhor de sempre?)",
+   "pontuacao": {
+    "total": 9,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 2,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar (o pedido para abrir a página ficou sem resposta)",
+   "fontes": [
+    {
+     "link": "https://executivedigest.sapo.pt/neemias-queta-ajuda-boston-celtics-a-conquistar-nba-cup/",
+     "lido": "2026-12-12, entre 07:42 e 07:53 (Lisboa)",
+     "frase": "ao vencerem na final os San Antonio Spurs por 94-84, em Indianápolis, nos Estados Unidos.",
+     "nota": "Lusa, 12/12 03:39; «contribuiu com sete pontos, cinco ressaltos e três assistências, em 22.16 minutos»; titular e ressaltos só nesta fonte, por isso ficam fora do guião"
+    },
+    {
+     "link": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2591/",
+     "lido": "2026-12-12, entre 07:42 e 07:53 (Lisboa)",
+     "frase": "Neemias Queta",
+     "nota": "noticiário próprio, 07:14: confirma 7 pontos, 22 minutos e o 94-84"
+    },
+    {
+     "link": "https://espn.com.br/nba/artigo/_/id/17630591/nba-celtics-dominam-spurs-conquistam-titulo-inedito-nba-cup",
+     "lido": "2026-12-12, entre 07:42 e 07:53 (Lisboa)",
+     "frase": "o time celta conquista a copa pela primeira vez",
+     "nota": "texto próprio; confirma o 94-84"
+    },
+    {
+     "link": "https://bleacherreport.com/articles/25544296-nba-cup-2026-prize-money-revealed-jayson-tatums-celtics-wembys-spurs-after-championship",
+     "lido": "2026-12-12, entre 07:42 e 07:53 (Lisboa)",
+     "frase": "The Celtics' win gave them their first NBA Cup title.",
+     "nota": "11/12; prémio de 604 985 dólares por jogador dos Celtics"
+    },
+    {
+     "link": "https://sports.yahoo.com/nba/articles/nba-cup-2026-much-money-141254948.html",
+     "lido": "2026-12-12, entre 07:42 e 07:53 (Lisboa)",
+     "frase": "Player on championship team: $604,985",
+     "nota": "NBC Sports, 10/12"
+    },
+    {
+     "link": "https://www.nacionale.com/en/articles/nba-cup-prize-money-2026-how-much-each-celtics-player-gets-spurs-payout",
+     "lido": "2026-12-12, entre 07:42 e 07:53 (Lisboa)",
+     "frase": "Each Boston Celtics player on a standard contract earns $604,985.",
+     "nota": "11/12; atribui a tabela à Sports Illustrated e Hoops Rumors"
+    }
+   ],
+   "sensivel": false,
+   "motivo_classificacao": "conquista desportiva",
+   "anti_repeticao": "nada no registo nem no Buffer (últimos 7 dias)",
+   "titulo_ecra": "NEEMIAS QUETA / NOVO TÍTULO",
+   "ponte": "QUANTO VALE / ESTE TÍTULO?",
+   "tipo_fecho": "escolha",
+   "proposta": "news/propostas/907.md",
    "estado": "proposta"
   }
  ]

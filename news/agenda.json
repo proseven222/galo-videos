@@ -2,12 +2,30 @@
  "items": [
   {
    "data": "2026-12-12",
-   "hora_provavel": "manhã",
-   "tema": "Portal e app dos Jogos Santa Casa em baixo desde 11/12 (Lusa, 11:28): confirmar se voltaram, a causa e o efeito no Euromilhões",
+   "hora_provavel": "15h",
+   "tema": "Manifestações pela habitação em 18 cidades: adesão, incidentes, resposta do Governo",
+   "termo": "manifestação habitação",
+   "verificar": "15:40 de 12/12",
+   "fonte": "https://www.noticiasaominuto.com/pais/3098460/habitacao-dia-de-luta-contra-vidas-esmagadas-pelos-precos-das-casas",
+   "nota": "Ver proposta 905. Se houver feridos ou detenções, o tema passa a sensível."
+  },
+  {
+   "data": "2026-12-12",
+   "hora_provavel": "noite (jogo às 20:30)",
+   "tema": "Liga, 14.ª jornada: Sporting-Gil Vicente",
+   "termo": "Sporting Gil Vicente",
+   "verificar": "22:40 de 12/12",
+   "fonte": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2591/",
+   "nota": "Só com polémica ou resultado fora do normal."
+  },
+  {
+   "data": "2026-12-12",
+   "hora_provavel": "dia",
+   "tema": "Jogos Santa Casa: novidades sobre o ciberataque (número de afetados, dados, autoridades)",
    "termo": "Jogos Santa Casa",
-   "verificar": "07:40 de 12/12",
-   "fonte": "https://www.noticiasaominuto.com/pais/3097930/portal-e-aplicacao-dos-jogos-santa-casa-em-baixo-sem-previsao-para-quando-voltam-a-estar-ativos",
-   "nota": "Só uma fonte (Lusa); o site oficial não abriu. Ninguém falou em ciberataque."
+   "verificar": "15:40 de 12/12",
+   "fonte": "https://executivedigest.sapo.pt/ciberataque-aos-jogos-santa-casa-expos-dados-de-pequena-fracao-de-apostadores/",
+   "nota": "Ver proposta 906."
   },
   {
    "data": "2026-12-13",
@@ -46,6 +64,15 @@
    "nota": "Ver proposta 904. A greve de 19 a 23/12 foi desconvocada a 18/11."
   },
   {
+   "data": "2026-12-14",
+   "hora_provavel": "noite (jogo às 20:15)",
+   "tema": "Liga: Benfica-SC Braga, sem Durán (um jogo de castigo; Benfica contesta)",
+   "termo": "Benfica Braga",
+   "verificar": "22:40 de 14/12",
+   "fonte": "https://diadejogo.pt/noticias/benfica-sobre-duran-timing-nao-e-certamente-inocente-2026-12-11",
+   "nota": "O castigo saiu a 11/12 antes da janela de hoje; só vídeo com o jogo ou facto novo."
+  },
+  {
    "data": "2026-12-15",
    "hora_provavel": "terça-feira",
    "tema": "Orçamento do Estado 2027 segue para promulgação do Presidente (20 dias para decidir)",
@@ -80,6 +107,15 @@
    "verificar": "15:40 de 14/12",
    "fonte": "https://eco.sapo.pt/2026/12/11/falha-de-seguranca-expoe-dados-pessoais-de-500-mil-passageiros-da-ryanair/",
    "nota": "Não confirmado."
+  },
+  {
+   "data": "2027-01-05",
+   "hora_provavel": "dia",
+   "tema": "Lei do arrendamento volta à comissão no Parlamento (só uma fonte)",
+   "termo": "lei das rendas",
+   "verificar": "15:40 de 5/1/2027",
+   "fonte": "https://oregioes.pt/lei-arrendamento-urbano-regressa-parlamento-janeiro/",
+   "nota": "Confirmar no Parlamento antes de usar a data."
   },
   {
    "data": "2027-01-06",

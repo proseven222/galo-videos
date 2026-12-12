@@ -45,3 +45,14 @@ node kit3d/render.js $W video SEGUNDOS         # -> $W/v3d.mp4 (sem som)
 O som (voz, efeitos, música) continua a vir de `tools/edit/` e as regras do `RUNBOOK.md` (abertura, legendas, verificações, etiqueta de IA) mantêm-se.
 
 Estado: o teste validou só os primeiros 5 s. Um vídeo inteiro em 3D ainda não foi feito nem medido.
+
+## Revisão obrigatória (pedido do João, 12/12/2026)
+
+Fazer sempre depois de gerar imagens e outra vez no vídeo pronto, antes de enviar. Correr `python3 kit3d/previa.py CENA PASTA_3D W revisao` (início, meio e fim de cada plano) e ver TODAS as folhas. Depois de corrigir, voltar a correr. Ver pelo menos uma imagem em tamanho real em cada cenário com muitos objetos (nas miniaturas há erros que não se vêem).
+
+- **Tamanhos reais.** Referência: adulto de 1,70 m = 3 unidades (1 unidade ≈ 0,57 m). Porta ≈ 3,5; casas e capela com escala ×1,9–2; castelo ×2,3 e afastado (z -26); ponte ×1,7 (≈ 2 m de altura); anta ×1,65 (≈ 2,5 m); pinheiros 7–11, com tronco proporcional à altura; pão ≈ 40 cm (escala .34); saleiro ≈ 13 cm (.24); moeda raio .075; pente .22.
+- **Bonecos.** Braços e mãos não atravessam o próprio corpo nem os outros; ombros ligados; ninguém dentro de paredes, tanques ou pedras; quem está perto de algo que cai afasta-se.
+- **Objetos.** Nada a flutuar, cortado pela margem ou meio enterrado; efeitos (anéis, halos) acompanham a figura.
+- **Composição.** Etiquetas, legendas e adereços não tapam caras nem o objeto da história; etiqueta não passa para o plano seguinte; árvores e casas não tapam o que interessa.
+- **Luz.** Sem brancos queimados (caras, toalhas) nem cores chapadas.
+- **No vídeo.** Além do 3.4 do RUNBOOK, ver o movimento: entradas, quedas, transições e o ciclo final.

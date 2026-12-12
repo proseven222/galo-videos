@@ -7,8 +7,8 @@ function tesouro(parent, noEdge) {
   const dome = mesh(new THREE.CylinderGeometry(.53, .53, 1.7, 20, 1, false, 0, Math.PI), toon(0xa0582c), lid, 0, 0, .52); dome.rotation.z = Math.PI / 2; dome.material.side = THREE.DoubleSide;
   for (const x of [-.6, 0, .6]) { const b = mesh(new THREE.TorusGeometry(.54, .05, 8, 20, Math.PI), toon(ouro), lid, x, 0, .52); b.rotation.y = Math.PI / 2; }
   mesh(BOX(.22, .28, .08), toon(ouro), grp, 0, .72, .55);
-  const moeda = CYL(.13, .13, .035, 14);
-  for (let i = 0; i < 150; i++) { const fora = i > 105; const a = r() * 6.3, d = r();
+  const moeda = CYL(.075, .075, .022, 12);
+  for (let i = 0; i < 340; i++) { const fora = i > 240; const a = r() * 6.3, d = r();
     const x = fora ? Math.cos(a) * (1 + d * .9) : (r() - .5) * 1.45, z = fora ? Math.abs(Math.sin(a)) * (.7 + d * .6) : (r() - .5) * .82;
     const y = fora ? .03 + r() * .05 : .72 + r() * .2 + (1 - Math.abs(x) / .8) * .18;
     const m = mesh(moeda, toon(i % 4 ? ouro : 0xffe27a), grp, x, y, z); m.rotation.set((r() - .5) * (fora ? .3 : 1.3), 0, (r() - .5) * (fora ? .3 : 1.3)); }

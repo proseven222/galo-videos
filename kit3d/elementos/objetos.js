@@ -30,7 +30,7 @@ function coracao(parent, noEdge) {
   glow(g_, 0xff5a8a, 2.4, .45, noEdge).position.z = .3; return g_;
 }
 function cadeado(parent) {
-  const g_ = new THREE.Group(); parent.add(g_); mesh(BOX(.9, .75, .34), toon(0xffc832), g_, 0, 0, 0);
+  const g_ = new THREE.Group(); parent.add(g_); mesh(BOX(.9, .75, .34), new THREE.MeshToonMaterial({ color: 0xffc832, gradientMap: GRAD, emissive: 0x6a4a00 }), g_, 0, 0, 0);
   mesh(new THREE.TorusGeometry(.3, .09, 10, 24, Math.PI), toon(0xaab2cc), g_, 0, .46, 0); for (const x of [-.3, .3]) mesh(CYL(.09, .09, .12, 10), toon(0xaab2cc), g_, x, .42, 0);
   mesh(CYL(.1, .1, .06, 14), toon(0x35203a), g_, 0, .06, .18).rotation.x = Math.PI / 2; mesh(BOX(.08, .24, .06), toon(0x35203a), g_, 0, -.1, .18); return g_;
 }
@@ -49,7 +49,7 @@ function nota(parent, noEdge, cor = 0xfff1a8) {
   noEdge.push(h, v, f); glow(g_, cor, .9, .5, noEdge); return g_;
 }
 function interroga(parent, noEdge) {
-  const g_ = new THREE.Group(); parent.add(g_); const m = toon(0xffd000);
+  const g_ = new THREE.Group(); parent.add(g_); const m = flat(0xffd000);
   const c = new THREE.CatmullRomCurve3([V3(-.42, .55, 0), V3(-.3, .95, 0), V3(.12, 1.05, 0), V3(.45, .8, 0), V3(.36, .45, 0), V3(.04, .22, 0), V3(0, -.12, 0)]);
   mesh(new THREE.TubeGeometry(c, 40, .13, 10), m, g_); mesh(SPH(.13), m, g_, -.42, .55, 0); mesh(SPH(.13), m, g_, 0, -.12, 0); mesh(SPH(.17), m, g_, 0, -.55, 0);
   glow(g_, 0xffc040, 2.2, .35, noEdge).position.z = -.2; return g_;

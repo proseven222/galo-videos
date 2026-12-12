@@ -7,7 +7,7 @@ def spread(ws, a, b):
     wl = [len(x[0].strip('.,')) + 1.5 for x in ws]; t = a
     for x, l in zip(ws, wl):
         d = (b - a) * l / sum(wl); x[1] = round(t, 3); x[2] = round(t + d, 3); t += d
-spread(w[j:i], 19.11, 21.20)
+spread(w[j:i], 19.11, 21.06)
 spread(w[i:i + 5], 21.40, 22.48)
 json.dump(A, open(W + '/align.json', 'w'), ensure_ascii=False)
 # planos: inicios de frase (automaticos no cap.py) + cortes dentro da frase

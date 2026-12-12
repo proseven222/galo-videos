@@ -16,6 +16,7 @@ function chapel(parent, x, z, noEdge) {
   mesh(BOX(.09, .7, .09), toon(0xffd860), gr, 1.55, 6.0, .3); mesh(BOX(.4, .09, .09), toon(0xffd860), gr, 1.55, 6.1, .3);
   mesh(BOX(.8, 1.3, .06), toon(0x2f6fb0), gr, -.2, .65, 1.02);
   const o = mesh(new THREE.CircleGeometry(.36, 24), flat(0xffd860), gr, -.2, 2.1, 1.03, false); noEdge.push(o); glow(gr, 0xffc040, 2, .4, noEdge).position.set(-.2, 2.1, 1.3);
+  return gr;
 }
 function palm(parent, x, z, h, seed) { const r = R(seed), gr = new THREE.Group(); gr.position.set(x, 0, z); parent.add(gr);
   const b = bone(gr, .17, .1, toon(0x6a4326)); const top = V3((r() - .5) * .9, h, 0); b(V3(0, 0, 0), top);

@@ -14,8 +14,8 @@ function fonte(parent, noEdge) {
   for (let i = 0; i < 26; i++) mesh(SPH(.05 + r() * .09, 8, 6), toon(r() > .5 ? 0x2f8a6a : 0x54a35c), grp, (r() - .5) * 3.2, r() > .7 ? .66 : r() * 2.2, -2.02 + r() * .06);
   // bica e fio de água
   const bica = mesh(CYL(.11, .11, .4, 12), toon(0xffc14d), grp, 0, 1.75, -1.85); bica.rotation.x = Math.PI / 2;
-  const jato = mesh(CYL(.05, .09, 1.3, 10), flat(0xbdf4ff, { transparent: true, opacity: .75 }), grp, 0, 1.1, -1.63, false); noEdge.push(jato);
+  const jato = mesh(CYL(.03, .055, 1.3, 10), flat(0xbdf4ff, { transparent: true, opacity: .45 }), grp, 0, 1.1, -1.63, false); noEdge.push(jato);
   const gotas = []; for (let i = 0; i < 22; i++) gotas.push({ s: glow(grp, 0xcdf6ff, .1, .9, noEdge), p: r(), a: r() * 6.3 });
-  return { grp, upd(t) { w.upd(t); jato.scale.x = jato.scale.z = 1 + Math.sin(t * 22) * .18;
+  return { grp, jato, upd(t) { w.upd(t); jato.scale.x = jato.scale.z = 1 + Math.sin(t * 22) * .18;
     for (const g_ of gotas) { const a = (t * 1.4 + g_.p) % 1; g_.s.position.set(Math.cos(g_.a) * a * .5, .48 + Math.sin(a * Math.PI) * .45, -1.6 + Math.sin(g_.a) * a * .4); g_.s.material.opacity = 1 - a; } } };
 }

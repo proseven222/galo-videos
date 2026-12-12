@@ -39,6 +39,9 @@ Ler o catálogo abaixo. Se o elemento já existe, usar; se quase serve, acrescen
 | Adereços de notícia | `elementos/memorial.js` (usa pelo, recinto) | coração 3D, flor, maçã, banana, manta, mão humana, telemóvel, globo com arcos, lupa com protozoário, calendário, interrogação | v911 |
 | Pessoas com cara, mãos, cabelo e roupa de inverno | `elementos/pessoas.js` (`pessoa`, usa pelo, memorial) | adultos e crianças; poses baixo, segura, rosto (a limpar lágrimas), foto, mão, reza; cachecol, gorro, óculos, máscara, mochila; respiram e choram. Preferir a `figura.js` quando há grandes planos | v911 |
 | Passeio de zoo no outono e memorial | `elementos/zoo.js` (`zoo`, `altar`, `folhagem`, usa pelo, macaco, recinto, memorial, pessoas) | lajes, vedação, árvores, folhas a cair, monte com macacos, placa; mesa com fotografia e fita preta, ramos, fruta, velas | v911 |
+| Avioneta bimotor de asa alta | `elementos/avioneta.js` (`avioneta`) | tipo Tecnam P2006T, sem matrícula; hélices; vidros que não parecem cara | v912 |
+| Mar: fundo, superfície, lancha, navio-grua, mergulhador, rótulos, flores | `elementos/mar.js` (`fundoMar`, `superficie`, `lancha`, `navioGrua`, `mergulhador`, `rotulo`, `flutuante`) | cenas de mar, buscas, mergulho, resgate, homenagem | v912 |
+| Mapa do litoral Porto–Galiza | `elementos/mapa_noroeste.js` (`mapaNoroeste`, usa mar) | relevo com o rio Minho, alfinetes e nomes | v912 |
 
 **Cada elemento novo:** um ficheiro em `elementos/` (1.ª linha a explicar a função) e uma linha nesta tabela, no mesmo commit do vídeo.
 
@@ -57,7 +60,7 @@ node kit3d/render.js $W video SEGUNDOS         # -> $W/v3d.mp4 (sem som)
 ```
 O som (voz, efeitos, música) continua a vir de `tools/edit/` e as regras do `RUNBOOK.md` (abertura, legendas, verificações, etiqueta de IA) mantêm-se.
 
-Estado: o teste validou só os primeiros 5 s. Um vídeo inteiro em 3D ainda não foi feito nem medido.
+Vídeos inteiros em 3D já feitos: v29, 911 e 912 (32 s: cerca de 2,5 min de render com 2 processos `seg` em paralelo).
 
 ## Revisão obrigatória (pedido do João, 12/12/2026)
 

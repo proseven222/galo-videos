@@ -1,0 +1,117 @@
+{
+ "hook": [
+  "AVIONETA NA GALIZA",
+  "O DESFECHO"
+ ],
+ "abertura": 2,
+ "bridge": {
+  "text": "COMO FORAM\nENCONTRADOS?"
+ },
+ "tags": [
+  {
+   "at": {
+    "word": "foram"
+   },
+   "text": "CORPOS\nENCONTRADOS",
+   "dur": 1.3,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "Guarda"
+   },
+   "text": "CONFIRMADO:\nGUARDA CIVIL",
+   "dur": 1.5,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "largo"
+   },
+   "text": "OIA,\nGALIZA",
+   "dur": 1.1,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "dia"
+   },
+   "text": "SAIU DA MAIA\n6 DE DEZEMBRO",
+   "dur": 2.0,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "seis",
+    "nth": 1
+   },
+   "text": "6 DIAS\nDE BUSCAS",
+   "dur": 1.35,
+   "kind": "p"
+  },
+  {
+   "at": {
+    "word": "70"
+   },
+   "text": "CERCA DE\n70 METROS",
+   "dur": 1.15,
+   "kind": "p"
+  },
+  {
+   "at": {
+    "word": "retirada"
+   },
+   "text": "RETIRADA\nDOMINGO",
+   "dur": 2.0,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "causa"
+   },
+   "text": "CAUSA\nPOR APURAR",
+   "dur": 1.8,
+   "kind": "d"
+  }
+ ],
+ "keywords": [
+  "avioneta",
+  "Galiza",
+  "corpos",
+  "Civil",
+  "Oia",
+  "Maia",
+  "buscas",
+  "Mergulhadores",
+  "70",
+  "domingo",
+  "causa",
+  "famílias"
+ ],
+ "alert_words": [
+  "pior"
+ ],
+ "sfx": [
+  {
+   "at": 8.45,
+   "kind": "bubbles",
+   "gain": 0.22
+  },
+  {
+   "at": 20.74,
+   "kind": "splash",
+   "gain": 0.3
+  },
+  {
+   "at": 29.15,
+   "kind": "belllo",
+   "gain": 0.25
+  }
+ ],
+ "loops": [],
+ "music": "mystic",
+ "drums": [],
+ "punch_gap": 2.0,
+ "loop_end": true,
+ "cta_tag": false
+}

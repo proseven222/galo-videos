@@ -9,3 +9,5 @@ function agua(parent, noEdge, size, y = .02, cor = 0x1e86b8) {
   const max = round ? Math.min(.7, size * .25) : .42;
   return { grp, upd(t) { for (const q of rings) { const a = (t * .55 + q.p) % 1; q.m.position.x = q.x; q.m.position.z = q.z; q.m.scale.setScalar(.06 + a * max); q.m.material.opacity = (1 - a) * .65; } } };
 }
+// lago(P, x, z, raio) -> espelho de água redondo na posição dada (P = palco)
+function lago(P, x, z, raio) { const a = agua(P.s, P.noEdge, raio, .05); a.grp.position.x = x; a.grp.position.z = z; return a; }

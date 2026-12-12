@@ -1,12 +1,8 @@
-// usa: lua chamas vila palco figura agua fonte encanto gruta ponte castelo anta tesouro objetos mapa_iberia saojoao
+// usa: lua chamas vila palco figura agua fonte encanto gruta ponte castelo anta tesouro objetos mapa_iberia saojoao arvore poeira fogueira mesa casamento
 // duracao: 56.01
 // Vídeo 29 — As Mouras Encantadas. CORTES e DUR vêm de tempos.js (gerado por cenas/v29_prep.py).
 // Só desenha as cenas; título, legendas, etiquetas, som e marca de água são postos por tools/edit (finish.sh).
 const moura = (s, noEdge, o = {}) => figura(s, Object.assign({ tipo: 'mulher', encanto: 1, noEdge }, o));
-function lago(P, x, z, raio) { const a = agua(P.s, P.noEdge, raio, .05); a.grp.position.x = x; a.grp.position.z = z; return a; }
-function arvore(s, x, z, h, c = 0x1f8a5b) { mesh(CYL(h * .025, h * .04, h * .5, 8), toon(0x5a3a28), s, x, h * .25, z); for (let i = 0; i < 3; i++) mesh(new THREE.ConeGeometry(h * (.3 - i * .06), h * .36, 9), toon(c), s, x, h * (.52 + i * .19), z); }
-function poeira(P, n, cor) { const r = R(91), l = []; for (let i = 0; i < n; i++) l.push({ s: glow(P.s, cor, .2 + r() * .2, 0, P.noEdge), a: r() * 6.3, p: r(), d: r() });
-  return (t, cx, cy, cz, k) => l.forEach(q => { const u = (t * .7 + q.p) % 1; q.s.position.set(cx + Math.cos(q.a) * (.3 + u * 1.6 * q.d), cy + u * 1.4, cz + Math.sin(q.a) * u); q.s.material.opacity = k * (1 - u); }); }
 
 // ── 1. fonte (cenário principal) ──
 const F = (() => {
@@ -102,19 +98,17 @@ const SJ = (() => {
   const P = palco({ top: 0x0b1038, mid: 0x3a2a78, bot: 0xe06a5a, seed: 77 }); const { s, noEdge } = P;
   const cores = [0xf26d5b, 0xffc14d, 0x35b8b0, 0x6f8ef0, 0xf59ac0];
   [-9.6, -5.4, 5.4, 9.8].forEach((x, i) => house(s, x, -10 - (i % 2), 2.2, 2.2 + (i % 3) * .3, cores[i], 0x9c2f2a, noEdge).scale.setScalar(1.9)); const cp = chapel(s, -1.4, -15, noEdge); cp.scale.setScalar(2); cp.traverse(o => { if (o.isMesh) o.receiveShadow = false; });
-  const f = fire(s, noEdge, 1.25); f.grp.position.set(0, .15, .6);
-  f.grp.children.forEach(o => { if (o.isMesh) { const h = o.material.color.getHex(); o.material.depthWrite = false; o.material.opacity = h === 0xd9280f ? .42 : h === 0xff6a00 ? .6 : .92; o.renderOrder = h === 0xd9280f ? 1 : h === 0xff6a00 ? 2 : h === 0xffb300 ? 3 : 4; } }); for (let i = 0; i < 6; i++) { const lg = mesh(CYL(.11, .11, 1.5, 8), toon(0x5a3a28), s, 0, .14, .6); lg.rotation.set(0, i * 1.05, Math.PI / 2); }
+  const f = fogueira(s, noEdge);
   const b1 = bandeirinhas(s, V3(-3.8, 4.8, -1), V3(3.8, 4.2, -1), 20), b2 = bandeirinhas(s, V3(-3.8, 3.9, -2.6), V3(3.8, 5.3, -2.6), 20), ceu = new THREE.Group(), bal = baloes(ceu, noEdge, 12); ceu.position.y = 4; s.add(ceu);
   const gente = [[-1.75, .2, 'mulher', 0xffc14d], [1.75, .2, 'homem', 0x2f6fb0], [-1.3, -1.6, 'homem', 0x9c4a2a], [1.35, -1.6, 'mulher', 0x5ab06a]].map(([x, z, tipo, c]) => { const q = figura(s, { tipo, roupa: c, noEdge }); q.root.position.set(x, 0, z); q.root.rotation.y = -x * .35; q.root.scale.setScalar(.82); return q; });
   const l = new THREE.PointLight(0xff8a2a, 9, 11, 1.3); l.position.set(0, 2, 1.2); s.add(l);
-  return { s, noEdge, upd(t) { P.upd(t); f.upd(t, 1, .1); b1(t); b2(t); bal(t); gente.forEach((q, i) => { q.humor = i % 3 === 1 ? 'feliz' : null; q.pose(t * 1.6 + i, 'cantar'); q.root.position.y = Math.abs(Math.sin(t * 5 + i * 1.7)) * .18; }); l.intensity = 9 + Math.sin(t * 23) * 1.4; } };
+  return { s, noEdge, upd(t) { P.upd(t); f.upd(t); b1(t); b2(t); bal(t); gente.forEach((q, i) => { q.humor = i % 3 === 1 ? 'feliz' : null; q.pose(t * 1.6 + i, 'cantar'); q.root.position.y = Math.abs(Math.sin(t * 5 + i * 1.7)) * .18; }); l.intensity = 9 + Math.sin(t * 23) * 1.4; } };
 })();
 
 // ── 8. mesa do pão sem sal ──
 const MZ = (() => {
   const P = palco({ top: 0x10123e, mid: 0x45307a, bot: 0xd2517e, seed: 88 }); const { s, noEdge } = P;
-  mesh(CYL(1.0, 1.07, .2, 24), toon(0x9a93b8), s, 0, 1.3, 0); mesh(CYL(.34, .5, 1.2, 16), toon(0x77729a), s, 0, .6, 0);
-  mesh(CYL(1.02, 1.02, .02, 32), toon(0xb9b0a6), s, 0, 1.405, 0); mesh(new THREE.TorusGeometry(.9, .025, 6, 48), toon(0xc4432b), s, 0, 1.418, 0, false).rotation.x = Math.PI / 2;
+  mesaPedra(s);
   moon(s, -11, 16, -62, noEdge); for (const [x, z, h] of [[-3.6, -4, 4.2], [3.7, -5, 4.8], [-5, -8, 4], [2.2, -9, 4.4]]) arvore(s, x, z, h);
   const p = pao(s); p.position.set(-.18, 1.4, .1); const sal = saleiro(s); sal.position.set(.45, 1.4, 0); sal.scale.setScalar(.24); const no = proibido(s, noEdge);
   const l = new THREE.PointLight(0xffc070, 2.2, 8, 1.3); l.position.set(-.5, 2.6, 1.6); s.add(l);
@@ -125,12 +119,10 @@ const MZ = (() => {
 const W2 = (() => {
   const P = palco({ top: 0x2a4a9a, mid: 0x8a7ad0, bot: 0xffc08a, ground: 0x3a8a58, hill: [0x4a6aa0, 0x5a7ab0], sun: 0xffe0b0, sunI: 1.9, amb: 0xb8b0e8, stars: false, motes: 0, seed: 99 }); const { s, noEdge } = P;
   chapel(s, -1.4, -17, noEdge).scale.setScalar(1.9); for (const [x, z, h] of [[-6, -9, 9], [6.4, -10, 10], [-6.5, -3, 7], [6.5, -4, 7.5]]) arvore(s, x, z, h);
-  const r = R(4); for (let i = 0; i <= 30; i++) { const a = i / 30 * Math.PI; const x = Math.cos(a) * 1.75, y = 1.9 + Math.sin(a) * 1.75; for (let k = 0; k < 5; k++) mesh(SPH(.06 + r() * .05, 8, 6), toon([0x3f9a58, 0x5ab06a, 0xff7ac0, 0x3f9a58, 0xffffff][k]), s, x + (r() - .5) * .22, y + (r() - .5) * .22, -.4 + (r() - .5) * .16); }
-  for (const x of [-1.75, 1.75]) for (let j = 0; j < 8; j++) for (let k = 0; k < 5; k++) mesh(SPH(.05 + r() * .045, 8, 6), toon(k === 2 && j % 2 ? 0xff7ac0 : k === 4 && j % 3 === 0 ? 0xffffff : 0x4aa562), s, x + (r() - .5) * .18, j * .25 + (r() - .5) * .2, -.4 + (r() - .5) * .14);
+  const r = R(4); arcoFlores(s, r);
   const n = figura(s, { tipo: 'mulher', roupa: 0xfff4ee, roupa2: 0xffc832, noEdge }), h = figura(s, { tipo: 'homem', roupa: 0x24305e, noEdge }); n.root.position.set(-.72, 0, 0); n.root.rotation.y = .75; h.root.position.set(.72, 0, 0); h.root.rotation.y = -.75;
-  const cora = coracao(s, noEdge); const petalas = []; for (let i = 0; i < 90; i++) { const m = mesh(new THREE.CircleGeometry(.07, 7), new THREE.MeshBasicMaterial({ color: [0xff7ac0, 0xffffff, 0xfff1a8][i % 3], side: THREE.DoubleSide }), s, 0, 0, 0, false); noEdge.push(m); petalas.push({ m, x: (r() - .5) * 6, z: (r() - .5) * 3 + .5, p: r(), v: .14 + r() * .12 }); }
-  return { s, noEdge, upd(t) { P.upd(t); n.pose(t, 'oferecer'); h.pose(t, 'oferecer'); cora.position.set(0, 4.35 + Math.sin(t * 3) * .08, 0); cora.scale.setScalar(.6 + .05 * Math.sin(t * 8));
-    for (const q of petalas) { const u = (q.p + t * q.v) % 1; q.m.position.set(q.x + Math.sin(t * 2 + q.p * 9) * .3, 5.5 - u * 5.5, q.z); q.m.rotation.set(t * 3 + q.p * 6, t * 2, q.p * 5); } } };
+  const cora = coracao(s, noEdge); const chuva = petalas(s, noEdge, r);
+  return { s, noEdge, upd(t) { P.upd(t); n.pose(t, 'oferecer'); h.pose(t, 'oferecer'); cora.position.set(0, 4.35 + Math.sin(t * 3) * .08, 0); cora.scale.setScalar(.6 + .05 * Math.sin(t * 8)); chuva(t); } };
 })();
 
 // ── planos ──

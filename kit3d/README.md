@@ -26,6 +26,12 @@ Ler o catálogo abaixo. Se o elemento já existe, usar; se quase serve, acrescen
 | Objetos | `elementos/objetos.js` | pente, pão, saleiro, proibido, coração, cadeado, pá, lanterna, nota musical, ponto de interrogação | v29 |
 | Mapa da Península Ibérica | `elementos/mapa_iberia.js` (`iberia`) | Portugal e Galiza em destaque | v29 |
 | Bandeirinhas e balões | `elementos/saojoao.js` | São João, festas | v29 |
+| Pinheiro | `elementos/arvore.js` (`arvore`) | árvore com tronco proporcional à altura | v29 |
+| Lago | `elementos/agua.js` (`lago`) | espelho de água redondo | v29 |
+| Pó e faíscas | `elementos/poeira.js` (`poeira`) | partículas a subir: desmoronamento, magia | v29 |
+| Fogueira | `elementos/fogueira.js` (`fogueira`, usa chamas) | fogueira com lenha | v29 |
+| Mesa de pedra | `elementos/mesa.js` (`mesaPedra`) | mesa redonda com toalha | v29 |
+| Arco de flores e pétalas | `elementos/casamento.js` (`arcoFlores`, `petalas`) | casamentos, festas | v29 |
 
 **Cada elemento novo:** um ficheiro em `elementos/` (1.ª linha a explicar a função) e uma linha nesta tabela, no mesmo commit do vídeo.
 

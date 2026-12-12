@@ -704,6 +704,65 @@
    "tipo_fecho": "sóbrio",
    "proposta": "news/propostas/910.md",
    "estado": "proposta"
+  },
+  {
+   "id": 911,
+   "data": "2026-12-12",
+   "hora_inicio": "conversa",
+   "chave": "macaco-punch-morte-2026-12-11",
+   "tema": "Morreu o macaco Punch: abandono, peluche, causa por confirmar e fila no zoo",
+   "factos_chave": [
+    "Punch morreu a 11/12 (zoo de Ichikawa)",
+    "abandonado pela mãe; agarrado a um peluche",
+    "suspeita de balantidíase; causa por confirmar",
+    "fila no zoo a 12/12 com flores e maçãs",
+    "peluche colocado ao lado do corpo"
+   ],
+   "categoria": "Cultura pop, música e redes",
+   "gatilho": "Emoção e curiosidade",
+   "pontuacao": {
+    "total": 8,
+    "conversa": 3,
+    "atualidade": 1,
+    "interesse": 2,
+    "pesquisa": 2
+   },
+   "google_trends": "estava: «punch the monkey», mil+ pesquisas (12/12 ~15:45)",
+   "fontes": [
+    {
+     "link": "https://observador.pt/2026/12/11/morreu-o-macaco-punch-filhote-abandonado-pela-mae-agarrou-se-a-um-peluche-e-encantou-os-visitantes-de-um-zoologico-no-japao/",
+     "lido": "2026-12-12, fim da tarde (Lisboa)",
+     "frase": "apontaram uma possível infeção intestinal",
+     "nota": "morte a 11/12 às 12h10 no Japão; abandonado pela mãe; peluche colocado ao lado do corpo"
+    },
+    {
+     "link": "https://abcnews.com/International/punch-monkey-dies-japan-zoo-treated-suspected-parasitic/story?id=138841153",
+     "lido": "2026-12-12, fim da tarde (Lisboa)",
+     "frase": "The facility is currently investigating the exact cause of his death.",
+     "nota": "suspeita de balantidíase; abandonado pela mãe"
+    },
+    {
+     "link": "https://sg.news.yahoo.com/rest-peace-punch-japan-bids-074529832.html",
+     "lido": "2026-12-12, fim da tarde (Lisboa)",
+     "frase": "Long queues formed as sobbing people laid flowers and offerings including apples and bananas",
+     "nota": "AFP, 12/12; peluche colocado ao lado do corpo (presidente da câmara); ficou conhecido em fevereiro"
+    },
+    {
+     "link": "https://www.yahoo.com/news/world/articles/japan-fans-mourn-death-punch-081836839.html",
+     "lido": "2026-12-12, fim da tarde (Lisboa)",
+     "frase": "Most visitors brought flowers, while some brought apples",
+     "nota": "Reuters, 12/12; fila de cerca de 30 metros; maçãs entre as comidas preferidas"
+    }
+   ],
+   "sensivel": false,
+   "motivo_classificacao": "morte de um animal; tratar com sobriedade",
+   "excecao": "pedido do João apesar do filtro de notícia internacional",
+   "estilo": "3D",
+   "titulo_ecra": "O ADEUS AO / MACACO PUNCH",
+   "ponte": "E O PELUCHE, / ONDE FICOU?",
+   "tipo_fecho": "sóbrio",
+   "proposta": "news/propostas/911.md",
+   "estado": "proposta"
   }
  ]
 }

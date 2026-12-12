@@ -1,6 +1,6 @@
 {
- "next_video": 29,
- "next_publish_date": "2026-12-15",
+ "next_video": 30,
+ "next_publish_date": "2026-12-16",
  "timezone": "Europe/Lisbon",
  "publish_time": "18:00",
  "buffer_channel_id": "6b059f178541f09ecb8a802e",
@@ -185,6 +185,15 @@
    "hook_text": "MULA EM CHAMAS / E SEM CABEÇA?",
    "file": "videos/galo_mula_sem_cabeca_v28.mp4",
    "note": "abertura v2 + fórmula v17 + 3.1.6 (sem selo nem contador); ponte COMO SE QUEBRA / A MALDIÇÃO? (resposta aos 31,1 s, tirar o freio, em algumas versões); 23 planos (média 2,12 s, máx. 3,9 s); reviravolta em 'quebra' (29,7 s); mystic + galope/crepitar/sino; 48,8 s, -1,7 dBTP, 57 MB"
+  },
+  {
+   "video": 29,
+   "date": "2026-12-15",
+   "post_id": "6b1d787de4127730e170c971",
+   "hook_style": "A-pergunta chocante",
+   "hook_text": "MULHERES PRESAS / EM FONTES?",
+   "file": "videos/galo_mouras_v29.mp4",
+   "note": "1.º vídeo inteiro em 3D (kit3d, bonecos com cara), aprovado pelo João; abertura v2 + 3.1.6 (sem selo nem contador); ponte QUE PÃO QUEBRA / O ENCANTO?; 30 planos (máx. 3,8 s); mystic + água/crepitar; 56,0 s, -1,4 dBTP, 36 MB"
   }
  ],
  "errors": [

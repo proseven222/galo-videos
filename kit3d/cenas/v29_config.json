@@ -1,0 +1,34 @@
+{"hook": ["MULHERES PRESAS", "EM FONTES?"],
+ "abertura": 2,
+ "bridge": {"text": "QUE PÃO QUEBRA\nO ENCANTO?"},
+ "tags": [
+  {"at": {"word": "figuras"}, "text": "MOURAS\nENCANTADAS", "dur": 2.4},
+  {"at": {"word": "guardam"}, "text": "E GUARDAM\nTESOUROS", "dur": 2.2},
+  {"at": {"word": "ouro."}, "text": "PENTE\nDE OURO", "dur": 1.6},
+  {"at": {"word": "João,"}, "text": "NOITE DE\nSÃO JOÃO", "dur": 2.6},
+  {"at": {"word": "pão"}, "text": "PÃO\nSEM SAL!", "dur": 1.4, "kind": "p"},
+  {"at": {"word": "falhasse,"}, "text": "E SE\nFALHASSE?", "dur": 2.2, "kind": "t"},
+  {"at": {"word": "humana"}, "text": "VIRAVA\nHUMANA", "dur": 0.92, "kind": "p"},
+  {"at": {"word": "escavações"}, "text": "MONUMENTOS\nDESTRUÍDOS", "dur": 2.0},
+  {"at": {"word": "Você"}, "text": "QUE MOURA HÁ\nNA SUA TERRA?", "dur": 3.4}
+ ],
+ "keywords": ["mulheres", "tesouros", "ouro", "beijo", "sal", "dobrava", "destruíram"],
+ "alert_words": ["presas", "falhasse", "dobrava", "destruíram"],
+ "sfx": [
+  {"at": 1.45, "kind": "chime", "gain": 0.5},
+  {"at": 9.10, "kind": "door", "gain": 0.5},
+  {"at": 33.90, "kind": "heartbeat", "gain": 0.7},
+  {"at": 35.20, "kind": "chime", "gain": 0.65},
+  {"at": 35.40, "kind": "riser", "gain": 0.5},
+  {"at": 36.60, "kind": "thunder", "gain": 0.6},
+  {"at": 40.10, "kind": "crack", "gain": 0.6},
+  {"at": 41.25, "kind": "chime", "gain": 0.65},
+  {"at": 47.30, "kind": "rumble", "gain": 0.5}
+ ],
+ "loops": [
+  {"kind": "bubbles", "from": 0.3, "to": 3.0, "every": 1.3, "gain": 0.22},
+  {"kind": "crackle", "from": 21.2, "to": 24.0, "every": 1.6, "gain": 0.35}
+ ],
+ "music": "mystic",
+ "punch_gap": 2.0,
+ "loop_end": true}

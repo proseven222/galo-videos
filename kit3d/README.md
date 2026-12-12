@@ -15,8 +15,24 @@ Ler o catálogo abaixo. Se o elemento já existe, usar; se quase serve, acrescen
 | Mula sem cabeça | `elementos/mula.js` (`mule`, usa chamas) | galope em 4 patas; base para outros quadrúpedes | v28 |
 | Casas, capela, palmeira | `elementos/vila.js` (`house`, `chapel`, `palm`) | vila colorida à noite | v28 |
 | Mapa do Brasil | `elementos/mapa_brasil.js` (`brasil`) | mapa em relevo com mar e anéis | v28 |
+| Cenário base (céu, chão, morros, luzes, pirilampos) | `elementos/palco.js` (`palco`) | arranque rápido de qualquer cena exterior | v29 |
+| Boneco sem rosto, com poses | `elementos/figura.js` (`figura`) | mulher, homem, noivos, cavadores; `tint` transforma em encantada | v29 |
+| Água com ondas | `elementos/agua.js` (`agua`) | rios, lagos, tanques | v29 |
+| Chafariz de granito | `elementos/fonte.js` (`fonte`, usa agua) | fonte com arco e bica | v29 |
+| Anéis mágicos | `elementos/encanto.js` (`encanto`) | feitiço, maldição; estilhaça-se | v29 |
+| Gruta com cristais | `elementos/gruta.js` (`gruta`) | gruta, esconderijo | v29 |
+| Ponte de pedra, castelo, anta | `elementos/ponte.js`, `castelo.js`, `anta.js` | património português; a anta desmorona | v29 |
+| Arca do tesouro | `elementos/tesouro.js` (`tesouro`) | abre e brilha | v29 |
+| Objetos | `elementos/objetos.js` | pente, pão, saleiro, proibido, coração, cadeado, pá, lanterna, nota musical, ponto de interrogação | v29 |
+| Mapa da Península Ibérica | `elementos/mapa_iberia.js` (`iberia`) | Portugal e Galiza em destaque | v29 |
+| Bandeirinhas e balões | `elementos/saojoao.js` | São João, festas | v29 |
 
 **Cada elemento novo:** um ficheiro em `elementos/` (1.ª linha a explicar a função) e uma linha nesta tabela, no mesmo commit do vídeo.
+
+## Vídeo completo (modelo: v29)
+O 3D desenha só as cenas; título, legendas, etiquetas, som, marca de água e verificações vêm de `tools/edit` (como no 2D).
+`cenas/v29_prep.py` grava `timing.json` (cortes) e `tempos.js` (lidos pela cena); `cenas/v29_config.json` é o config de edição.
+`kit3d/previa.py` faz folhas de imagens com os textos por cima, para rever antes de gerar o vídeo.
 
 ## Fazer um vídeo
 ```

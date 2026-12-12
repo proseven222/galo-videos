@@ -323,3 +323,4 @@ Só encontrei 3 vídeos que cumprem o critério 1 e nenhum cumpre o critério 2 
 ## Notícias (radar)
 - 901 (11/12/2026): preço do gasóleo na semana de 14/12 · post 6b1bef38a2410f7c1708b652 · publicado às 12:42 com OK do João · fecho de partilha · 35,6 s (não conta nas comparações da série).
 - 902 (11/12/2026): reforma da educação (proposta para o básico e secundário) · post 6b1c1f21b64bd9c0f1d2f067 · publicado sozinho às 16:07 (não sensível) · fecho de escolha · 30,0 s (não conta nas comparações da série).
+- 911 (12/12/2026): adeus ao macaco Punch (3D, kit3d) · post 6b1dc026466ad54a0790b792 · publicado às 21:45 com OK do João · fecho sóbrio · 33,2 s · motivo sonoro: relógio na quarta-feira e passos na fila; música para no «E o peluche?» · 210 créditos de voz (não conta nas comparações da série).

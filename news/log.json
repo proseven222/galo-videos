@@ -762,8 +762,17 @@
    "ponte": "E O PELUCHE, / ONDE FICOU?",
    "tipo_fecho": "sóbrio",
    "proposta": "news/propostas/911.md",
-   "estado": "em produção",
-   "confirmado": "2026-12-12 ~21:00 (Lisboa): «Sim gera o video»; factos reverificados, causa continua por confirmar (autópsia externa pedida pelo zoo)"
+   "estado": "publicado (com OK do João)",
+   "confirmado": "2026-12-12 ~21:00 (Lisboa): «Sim gera o video»; factos reverificados, causa continua por confirmar (autópsia externa pedida pelo zoo)",
+   "comentario": "(opcional) Lembra-se da primeira vez que o viu? 👇 (o Buffer não publica comentários)",
+   "duracao_s": 33.2,
+   "video": "videos/noticias/galo_news_macaco_punch_v911.mp4",
+   "post_id": "6b1dc026466ad54a0790b792",
+   "publicado_em": "2026-12-12T21:45:49Z",
+   "caracteres_gastos": 414,
+   "creditos_gastos": 210,
+   "link": "https://tiktok.com/@ogalosabetudo/video/7718536639949163815",
+   "titulo_post": "🧸 Macaco Punch: o adeus no Japão"
   }
  ]
 }

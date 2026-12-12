@@ -808,7 +808,7 @@
    "id": 912,
    "data": "2026-12-12",
    "hora_inicio": "22:40",
-   "google_trends": "não foi possível verificar (o pedido de autorização para abrir o Trends ficou sem resposta)",
+   "google_trends": "estava (lido às ~23:00 de 12/12, a pedido do João): «avioneta galiza», 10 mil+, +1000%, ativo, iniciado há 10 h",
    "estado": "proposta",
    "chave": "avioneta-galiza-oia-2026-12-12",
    "tema": "Avioneta na Galiza: encontrados os corpos dos três portugueses",
@@ -837,6 +837,16 @@
      "link": "https://24noticias.sapo.pt/atualidade/artigos/encontrados-os-corpos-dos-tres-portugueses-que-seguiam-na-avioneta-que-caiu-na-galiza",
      "lido": "2026-12-12, entre 22:40 e 22:50 (Lisboa)",
      "frase": "O aparelho foi localizado a cerca de 70 metros de profundidade."
+    },
+    {
+     "link": "https://www.laregion.es/galicia/localizados-cuerpos-tres-ocupantes-avioneta-oia_1_20261212-4529369.html",
+     "lido": "2026-12-12, ~23:00 (Lisboa)",
+     "frase": "Localizados los cuerpos de los tres ocupantes en la avioneta estrellada en Oia"
+    },
+    {
+     "link": "https://www.eldebate.com/espana/galicia/20261212/hallan-cuerpos-tres-portugueses-interior-avioneta-siniestrada-oia_491061.html",
+     "lido": "2026-12-12, ~23:00 (Lisboa)",
+     "frase": "a unos 70 metros de profundidad"
     }
    ],
    "sensivel": true,
@@ -851,7 +861,7 @@
    "id": 913,
    "data": "2026-12-12",
    "hora_inicio": "22:40",
-   "google_trends": "não foi possível verificar (o pedido de autorização para abrir o Trends ficou sem resposta)",
+   "google_trends": "estava (lido às ~23:00 de 12/12): «gil vicente - sporting», 50 mil+, há 3 h",
    "estado": "proposta",
    "chave": "sporting-gilvicente-2026-12-12",
    "tema": "Sporting goleia o Gil Vicente (4-0) com hat-trick de Zalazar",
@@ -899,7 +909,7 @@
    "id": 914,
    "data": "2026-12-12",
    "hora_inicio": "22:40",
-   "google_trends": "não foi possível verificar (o pedido de autorização para abrir o Trends ficou sem resposta)",
+   "google_trends": "não aparecia nas 25 linhas visíveis (lido às ~23:00 de 12/12)",
    "estado": "proposta",
    "chave": "geminidas-2026-12-13",
    "tema": "Chuva de estrelas Gemínidas na noite de 13 para 14/12",

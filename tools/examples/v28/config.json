@@ -1,0 +1,157 @@
+{
+ "abertura": 2,
+ "hook": [
+  "MULA EM CHAMAS",
+  "E SEM CABEÇA?"
+ ],
+ "bridge": {
+  "text": "COMO SE QUEBRA\nA MALDIÇÃO?"
+ },
+ "tags": [
+  {
+   "at": {
+    "word": "Mas"
+   },
+   "text": "NÃO NASCEU\nNO BRASIL?",
+   "dur": 1.4,
+   "kind": "t"
+  },
+  {
+   "at": {
+    "word": "provavelmente"
+   },
+   "text": "PROVAVELMENTE DA\nPENÍNSULA IBÉRICA",
+   "dur": 2.4,
+   "kind": "p"
+  },
+  {
+   "at": {
+    "word": "padre."
+   },
+   "text": "UMA MULHER\nE UM PADRE",
+   "dur": 2.0,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "sexta-feira,"
+   },
+   "text": "NAS NOITES\nDE SEXTA-FEIRA",
+   "dur": 2.2,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "freio"
+   },
+   "text": "HÁ VERSÕES:\nTIRAR O FREIO",
+   "dur": 2.2,
+   "kind": "p"
+  },
+  {
+   "at": {
+    "word": "Padre-sem-Cabeça."
+   },
+   "text": "O PADRE\nSEM CABEÇA",
+   "dur": 1.4,
+   "kind": "p"
+  },
+  {
+   "at": {
+    "word": "Qual"
+   },
+   "text": "QUAL VERSÃO\nVOCÊ CONHECIA?",
+   "dur": 2.8,
+   "kind": "d"
+  }
+ ],
+ "keywords": [
+  "mula,",
+  "Brasil.",
+  "padre.",
+  "mula,",
+  "sexta-feira,",
+  "quebra",
+  "ferro",
+  "religiosos.",
+  "Padre-sem-Cabeça."
+ ],
+ "alert_words": [
+  "chamas,",
+  "amaldiçoada.",
+  "chamas"
+ ],
+ "music": "mystic",
+ "punch_gap": 2.0,
+ "loop_end": true,
+ "sfx": [
+  {
+   "at": 0.06,
+   "kind": "crackle",
+   "gain": 0.45
+  },
+  {
+   "at": 1.45,
+   "kind": "crackle",
+   "gain": 0.4
+  },
+  {
+   "at": 5.2,
+   "kind": "riser",
+   "gain": 0.4
+  },
+  {
+   "at": 7.88,
+   "kind": "chime",
+   "gain": 0.55
+  },
+  {
+   "at": 16.2,
+   "kind": "stab",
+   "gain": 0.5
+  },
+  {
+   "at": 26.6,
+   "kind": "bell",
+   "gain": 0.45
+  },
+  {
+   "at": 31.1,
+   "kind": "chime",
+   "gain": 0.6
+  },
+  {
+   "at": 31.5,
+   "kind": "press",
+   "gain": 0.45
+  },
+  {
+   "at": 41.68,
+   "kind": "stab",
+   "gain": 0.6
+  }
+ ],
+ "loops": [
+  {
+   "kind": "step",
+   "from": 0.1,
+   "to": 2.7,
+   "every": 0.28,
+   "gain": 0.35
+  },
+  {
+   "kind": "crackle",
+   "from": 18.2,
+   "to": 22.0,
+   "every": 1.1,
+   "gain": 0.25
+  },
+  {
+   "kind": "step",
+   "from": 25.5,
+   "to": 27.6,
+   "every": 0.26,
+   "gain": 0.35
+  }
+ ]
+}

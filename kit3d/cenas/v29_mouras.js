@@ -94,7 +94,7 @@ const A = (() => {
   const l = new THREE.PointLight(0xffa030, 6, 9, 1.3); l.position.set(1.7, 1, 4.2); s.add(l);
   const pf = poeira(P, 60, 0xd9c3a0); const frente = new THREE.PointLight(0xbfe8ff, 6, 22, 1.1); frente.position.set(1, 3.5, 8); s.add(frente);
   return { s, noEdge, upd(t, cai, cavar) { P.upd(t); an.cair(cai); m.root.visible = !cavar; m.pose(t, 'cantar', .5); lan.visible = cavar; l.intensity = cavar ? 2.2 : 0; frente.intensity = cavar ? 2 : 6;
-    cavam.forEach(({ h, p }, i) => { h.root.visible = cavar; const rec = eOut(clamp(cai * 2.6)); h.root.position.set((i ? 1 : -1) * (2.9 - 1.0 * rec), 0, lerp(i ? 2.5 : 2.9, 5.4, rec)); h.humor = rec > .05 ? 'susto' : null; h.pose(t + i * .45, rec > .05 ? 'parado' : 'cavar'); h.root.rotation.y = lerp(i ? -1.05 : 1.05, i ? -.2 : .2, rec); h.body.rotation.x = -.12 * rec; p.visible = rec < .05; p.rotation.x = -.45 + Math.sin((t + i * .45) * 7) * .28; }); pf(t, 0, .3, 2.2, cai > 0 ? clamp(cai * 2) * (1 - clamp((cai - .8) * 2)) : cavar ? .25 : 0); } };
+    cavam.forEach(({ h, p }, i) => { h.root.visible = cavar; const rec = eOut(clamp((cai - .2) * 2.6)); h.root.position.set((i ? 1 : -1) * (2.9 - 1.0 * rec), 0, lerp(i ? 2.5 : 2.9, 5.4, rec)); h.humor = rec > .05 ? 'susto' : null; h.pose(t + i * .45, rec > .05 ? 'parado' : 'cavar'); h.root.rotation.y = lerp(i ? -1.05 : 1.05, i ? -.2 : .2, rec); h.body.rotation.x = -.12 * rec; if (rec > .05) { p.position.set(i ? -.55 : .55, .07, .5); p.rotation.x = Math.PI / 2; } else { p.position.set(.06, 1.05, .72); p.rotation.x = -.45 + Math.sin((t + i * .45) * 7) * .28; } }); pf(t, 0, .3, 2.2, cai > 0 ? clamp(cai * 2) * (1 - clamp((cai - .8) * 2)) : cavar ? .25 : 0); } };
 })();
 
 // ── 7. festa de São João ──

@@ -60,3 +60,7 @@ Fazer sempre depois de gerar imagens e outra vez no vídeo pronto, antes de envi
 ## Bonecos com cara (pedido do João, 12/12/2026)
 
 Nos vídeos 3D os bonecos têm cara (`elementos/figura.js`): olhos que piscam, sobrancelhas, nariz, boca e bochechas. A expressão segue a pose (cantar, beijo, cavar, segredo) ou é escolhida com `boneco.humor = 'feliz'|'canta'|'triste'|'susto'|'beijo'|'segredo'|'esforco'`, definido ANTES de `pose(...)`; `null` volta ao automático. Escolher a expressão que a narração pede. Halos, anéis e legendas não podem passar por cima da cara. (A regra "figuras sem rosto" do RUNBOOK é do estilo 2D.)
+
+## Gerar o vídeo completo por partes
+
+`node kit3d/render.js PASTA seg INICIO FIM` (fotogramas, 30/s) grava `PASTA/seg_INICIO.mp4`; cerca de 3 fotogramas por segundo, por isso partir em blocos de 300–750 e juntar com `ffmpeg -f concat -safe 0 -i segs.txt -c copy v.mp4`. Para corrigir uma cena, voltar a gerar só o bloco onde ela está e correr outra vez o `finish.sh`.

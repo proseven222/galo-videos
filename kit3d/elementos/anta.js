@@ -12,5 +12,5 @@ function anta(parent) {
     const e = clamp(k) * clamp(k);
     cap.position.set(-.45 * e, 2.32 - 1.75 * e, -.15 + .5 * e); cap.rotation.z = .42 * e; cap.rotation.x = .12 * e;
     st.forEach((s, i) => { s.piv.rotation.z = s.tilt * .6 + (s.x < 0 ? 1 : -1) * (i === 1 || i === 2 ? .25 : .75) * e; });
-    for (const c of cacos) { const a = clamp(k * 1.5 - .25); c.m.visible = a > 0; c.m.position.set(c.dx * a, Math.max(.12, 2.2 * (1 - a) + Math.sin(a * Math.PI) * c.h), c.dz * a); c.m.rotation.set(a * 5 + c.dx, a * 3, 0); } } };
+    for (const c of cacos) { const a = clamp(k * 1.8 - .7); c.m.visible = a > 0; c.m.position.set(c.dx * (.3 + .7 * a), Math.max(.12, .15 + Math.sin(a * Math.PI) * c.h * .45), c.dz * (.3 + .7 * a)); c.m.rotation.set(a * 5 + c.dx, a * 3, 0); } } };
 }

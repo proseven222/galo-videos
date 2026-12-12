@@ -1,6 +1,6 @@
 {
- "next_video": 28,
- "next_publish_date": "2026-12-14",
+ "next_video": 29,
+ "next_publish_date": "2026-12-15",
  "timezone": "Europe/Lisbon",
  "publish_time": "18:00",
  "buffer_channel_id": "6b059f178541f09ecb8a802e",
@@ -176,6 +176,15 @@
    "hook_text": "COBRA DE FOGO / ATRÁS DE VOCÊ?",
    "file": "videos/galo_boitata_v27.mp4",
    "note": "abertura v2 + fórmula v17 + 3.1.6 (sem selo nem contador); ponte O QUE ELA COMEU / ANTES DE BRILHAR? (resposta aos 17,1 s, olhos); 26 planos (média 2,06 s, máx. 4,4 s); reviravolta em 'comeu'; dark + crepitar/coração; versus LENDA?/CIÊNCIA?; 53,6 s, -1,5 dBTP, -14,4 LUFS, 62 MB"
+  },
+  {
+   "video": 28,
+   "date": "2026-12-14",
+   "post_id": "6b1d25dee4127730e15649a3",
+   "hook_style": "A-pergunta chocante",
+   "hook_text": "MULA EM CHAMAS / E SEM CABEÇA?",
+   "file": "videos/galo_mula_sem_cabeca_v28.mp4",
+   "note": "abertura v2 + fórmula v17 + 3.1.6 (sem selo nem contador); ponte COMO SE QUEBRA / A MALDIÇÃO? (resposta aos 31,1 s, tirar o freio, em algumas versões); 23 planos (média 2,12 s, máx. 3,9 s); reviravolta em 'quebra' (29,7 s); mystic + galope/crepitar/sino; 48,8 s, -1,7 dBTP, 57 MB"
   }
  ],
  "errors": [

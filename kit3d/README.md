@@ -56,3 +56,7 @@ Fazer sempre depois de gerar imagens e outra vez no vídeo pronto, antes de envi
 - **Composição.** Etiquetas, legendas e adereços não tapam caras nem o objeto da história; etiqueta não passa para o plano seguinte; árvores e casas não tapam o que interessa.
 - **Luz.** Sem brancos queimados (caras, toalhas) nem cores chapadas.
 - **No vídeo.** Além do 3.4 do RUNBOOK, ver o movimento: entradas, quedas, transições e o ciclo final.
+
+## Bonecos com cara (pedido do João, 12/12/2026)
+
+Nos vídeos 3D os bonecos têm cara (`elementos/figura.js`): olhos que piscam, sobrancelhas, nariz, boca e bochechas. A expressão segue a pose (cantar, beijo, cavar, segredo) ou é escolhida com `boneco.humor = 'feliz'|'canta'|'triste'|'susto'|'beijo'|'segredo'|'esforco'`, definido ANTES de `pose(...)`; `null` volta ao automático. Escolher a expressão que a narração pede. Halos, anéis e legendas não podem passar por cima da cara. (A regra "figuras sem rosto" do RUNBOOK é do estilo 2D.)

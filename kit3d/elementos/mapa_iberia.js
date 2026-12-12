@@ -9,7 +9,7 @@ function iberia(s, noEdge) {
   const terra = (pts, cor, lado, alt, y) => { const m = mesh(new THREE.ExtrudeGeometry(forma(pts), { depth: alt, bevelEnabled: true, bevelSize: .04, bevelThickness: .05, bevelSegments: 2 }), [toon(cor), toon(lado)], map, 0, y, 0); m.rotation.x = -Math.PI / 2; return m; };
   terra(tudo, 0xb7a58c, 0x7d6c58, .25, 0);
   const a = terra(pt, 0x35b85f, 0xf2c230, .4, .1), b = terra(gz, 0x2fc4c0, 0xf2c230, .4, .1);
-  mesh(new THREE.CircleGeometry(12, 64), toon(0x1477a8), s, 0, -.12, 0, false).rotation.x = -Math.PI / 2;
+  mesh(new THREE.CircleGeometry(60, 64), toon(0x1477a8), s, 0, -.12, 0, false).rotation.x = -Math.PI / 2;
   const rings = [3.4, 4.3, 5.3].map(rad => { const m = mesh(new THREE.TorusGeometry(rad, .025, 6, 90), flat(0x8fe6e0, { transparent: true, opacity: .55 }), s, -.3, -.05, 0, false); m.rotation.x = Math.PI / 2; noEdge.push(m); return m; });
   const pins = [[-8.4,41.3],[-7.9,40.2],[-8.1,38.5],[-8.0,42.9]].map(q => { const [x, y] = P(q); const g_ = glow(map, 0xffe27a, .7, .95, noEdge); g_.position.set(x, 1.1, -y); return g_; });
   return { map, upd(t, k = 1) { a.position.y = .08 + .28 * eOut(k); b.position.y = .08 + .28 * eOut(k * 1.3 - .3);

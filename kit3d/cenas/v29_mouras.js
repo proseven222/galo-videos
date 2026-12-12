@@ -13,8 +13,8 @@ const F = (() => {
   const P = palco({ seed: 5 }); const { s, noEdge } = P; moon(s, -13, 19, -62, noEdge);
   const fo = fonte(s, noEdge); for (const [x, z, h] of [[-7.4, -14, 9], [7.6, -16, 10.5], [-9.5, -8, 7.5], [9.2, -7, 8], [-4.6, -24, 10], [5, -26, 9.5]]) arvore(s, x, z, h);
   const m = moura(s, noEdge); m.root.position.set(0, .05, -.15); m.root.scale.setScalar(1.12);
-  const enc = encanto(s, noEdge, { raio: 1.02, altura: 2.7 }); enc.grp.position.set(0, .35, -.15);
-  const enc2 = encanto(s, noEdge, { raio: 1.38, altura: 3.1, n: 3, cor: 0xff3b4a, seed: 4 }); enc2.grp.position.set(0, .2, -.15);
+  const enc = encanto(s, noEdge, { raio: 1.02, altura: 2.1 }); enc.grp.position.set(0, .35, -.15);
+  const enc2 = encanto(s, noEdge, { raio: 1.38, altura: 2.4, n: 3, cor: 0xff3b4a, seed: 4 }); enc2.grp.position.set(0, .2, -.15);
   const h = figura(s, { tipo: 'homem', noEdge, roupa: 0x2f8a6a }); h.root.scale.setScalar(1.08);
   const pt = pente(m.hand(1), noEdge); pt.scale.setScalar(.22); pt.position.set(.02, .06, .08); pt.rotation.z = -1.1;
   const te = tesouro(s, noEdge); te.grp.position.set(.85, 0, 2.25); te.grp.scale.setScalar(.8); te.grp.rotation.y = -.45;
@@ -26,7 +26,7 @@ const F = (() => {
   const lr = new THREE.PointLight(0x46e6d0, 1.8, 8, 1.3); lr.position.set(0, 2.2, 1.2); fo.jato.visible = true; s.add(lr);
   const skyU = s.children[0].material.uniforms;
   function base(t) { P.upd(t); fo.upd(t); }
-  function reset() { h.root.visible = te.grp.visible = festa.visible = cora.visible = cad.visible = q.visible = pt.visible = false; notas.forEach(n => n.visible = false); enc2.grp.visible = false;
+  function reset() { m.humor = h.humor = null; h.root.visible = te.grp.visible = festa.visible = cora.visible = cad.visible = q.visible = pt.visible = false; notas.forEach(n => n.visible = false); enc2.grp.visible = false;
     m.root.position.set(0, .05, -.15); m.root.rotation.set(0, 0, 0); m.tint(1); h.tint(0); enc.grp.position.set(0, .35, -.15); lr.position.set(0, 2.2, 1.2); lr.color.setHex(0x46e6d0); lr.intensity = 1.8;
     skyU.a.value.setHex(0x10123e); skyU.b.value.setHex(0x45307a); skyU.c.value.setHex(0xd2517e); P.sun.color.setHex(0x9fc4ff); P.amb.color.setHex(0x8f86e0); s.fog.color.setHex(0x45307a); pf(t0, 0, 0, 0, 0); }
   let t0 = 0;
@@ -37,10 +37,10 @@ const F = (() => {
 const G = (() => {
   const P = palco({ top: 0x0b0a2a, mid: 0x2c2066, bot: 0x6a3f9e, ground: 0x2a2450, motes: 24, seed: 12 }); const { s, noEdge } = P;
   const gr = gruta(s, noEdge); const m = moura(s, noEdge, { roupa: 0x7a4fd0 }); m.root.position.set(0, 0, -.55); m.root.scale.setScalar(1.12);
-  const enc = encanto(s, noEdge, { raio: 1.0, altura: 2.7, seed: 3 }); enc.grp.position.set(0, .1, -.55);
+  const enc = encanto(s, noEdge, { raio: 1.0, altura: 2.15, seed: 3 }); enc.grp.position.set(0, .1, -.55);
   const bars = []; for (let x = -1.8; x <= 1.81; x += .6) { const b = mesh(CYL(.035, .035, 4, 8), flat(0xffd23a, { transparent: true, opacity: .9 }), s, x, 1.7, .55, false); noEdge.push(b); glow(b, 0xffc020, .7, .4, noEdge); bars.push(b); }
   const l = new THREE.PointLight(0x9b7bff, 2.2, 9, 1.3); l.position.set(0, 2.5, 1); s.add(l);
-  return { s, noEdge, upd(t, comBarras) { P.upd(t); gr.upd(t); m.pose(t, 'cantar', .45); enc.upd(t, 1); bars.forEach((b, i) => { b.visible = comBarras; b.scale.y = 1 + .02 * Math.sin(t * 8 + i); }); } };
+  return { s, noEdge, upd(t, comBarras) { P.upd(t); gr.upd(t); m.humor = comBarras ? 'triste' : null; m.pose(t, 'cantar', .45); enc.upd(t, 1); bars.forEach((b, i) => { b.visible = comBarras; b.scale.y = 1 + .02 * Math.sin(t * 8 + i); }); } };
 })();
 
 // ── 3. castelo (folclore português e galego) ──
@@ -49,7 +49,7 @@ const C = (() => {
   const ca = castelo(s, noEdge); ca.position.set(0, 0, -26); ca.scale.setScalar(2.3);
   const a = moura(s, noEdge), b = moura(s, noEdge, { roupa: 0xc93a6b, encanto: .85 }); a.root.position.set(-1.05, 0, 1.2); b.root.position.set(1.05, 0, .7); a.root.rotation.y = .3; b.root.rotation.y = -.35;
   for (const [x, z, h] of [[-7.6, -10, 9], [7.8, -11, 10], [-10, -18, 10], [10.4, -17, 9]]) arvore(s, x, z, h);
-  return { s, noEdge, upd(t) { P.upd(t); a.pose(t, 'cantar', .6); b.pose(t, 'pentear'); } };
+  return { s, noEdge, upd(t, recuo = 0) { a.root.position.z = 1.2 - recuo; b.root.position.z = .7 - recuo; P.upd(t); a.pose(t, 'cantar', .6); b.pose(t, 'pentear'); } };
 })();
 
 // ── 4. mapa ──
@@ -94,7 +94,7 @@ const A = (() => {
   const l = new THREE.PointLight(0xffa030, 6, 9, 1.3); l.position.set(1.7, 1, 4.2); s.add(l);
   const pf = poeira(P, 60, 0xd9c3a0); const frente = new THREE.PointLight(0xbfe8ff, 6, 22, 1.1); frente.position.set(1, 3.5, 8); s.add(frente);
   return { s, noEdge, upd(t, cai, cavar) { P.upd(t); an.cair(cai); m.root.visible = !cavar; m.pose(t, 'cantar', .5); lan.visible = cavar; l.intensity = cavar ? 2.2 : 0; frente.intensity = cavar ? 2 : 6;
-    cavam.forEach(({ h, p }, i) => { h.root.visible = cavar; const rec = eOut(clamp(cai * 2.6)); h.root.position.set((i ? 1 : -1) * (2.9 - 1.0 * rec), 0, lerp(i ? 2.5 : 2.9, 5.4, rec)); h.pose(t + i * .45, rec > .05 ? 'parado' : 'cavar'); h.body.rotation.x = -.12 * rec; p.visible = rec < .05; p.rotation.x = -.45 + Math.sin((t + i * .45) * 7) * .28; }); pf(t, 0, .3, 2.2, cai > 0 ? clamp(cai * 2) * (1 - clamp((cai - .8) * 2)) : cavar ? .25 : 0); } };
+    cavam.forEach(({ h, p }, i) => { h.root.visible = cavar; const rec = eOut(clamp(cai * 2.6)); h.root.position.set((i ? 1 : -1) * (2.9 - 1.0 * rec), 0, lerp(i ? 2.5 : 2.9, 5.4, rec)); h.humor = rec > .05 ? 'susto' : null; h.pose(t + i * .45, rec > .05 ? 'parado' : 'cavar'); h.root.rotation.y = lerp(i ? -1.05 : 1.05, i ? -.2 : .2, rec); h.body.rotation.x = -.12 * rec; p.visible = rec < .05; p.rotation.x = -.45 + Math.sin((t + i * .45) * 7) * .28; }); pf(t, 0, .3, 2.2, cai > 0 ? clamp(cai * 2) * (1 - clamp((cai - .8) * 2)) : cavar ? .25 : 0); } };
 })();
 
 // ── 7. festa de São João ──
@@ -107,7 +107,7 @@ const SJ = (() => {
   const b1 = bandeirinhas(s, V3(-3.8, 4.8, -1), V3(3.8, 4.2, -1), 20), b2 = bandeirinhas(s, V3(-3.8, 3.9, -2.6), V3(3.8, 5.3, -2.6), 20), ceu = new THREE.Group(), bal = baloes(ceu, noEdge, 12); ceu.position.y = 4; s.add(ceu);
   const gente = [[-1.75, .2, 'mulher', 0xffc14d], [1.75, .2, 'homem', 0x2f6fb0], [-1.3, -1.6, 'homem', 0x9c4a2a], [1.35, -1.6, 'mulher', 0x5ab06a]].map(([x, z, tipo, c]) => { const q = figura(s, { tipo, roupa: c, noEdge }); q.root.position.set(x, 0, z); q.root.rotation.y = -x * .35; q.root.scale.setScalar(.82); return q; });
   const l = new THREE.PointLight(0xff8a2a, 9, 11, 1.3); l.position.set(0, 2, 1.2); s.add(l);
-  return { s, noEdge, upd(t) { P.upd(t); f.upd(t, 1, .1); b1(t); b2(t); bal(t); gente.forEach((q, i) => { q.pose(t * 1.6 + i, 'cantar'); q.root.position.y = Math.abs(Math.sin(t * 5 + i * 1.7)) * .18; }); l.intensity = 9 + Math.sin(t * 23) * 1.4; } };
+  return { s, noEdge, upd(t) { P.upd(t); f.upd(t, 1, .1); b1(t); b2(t); bal(t); gente.forEach((q, i) => { q.humor = i % 3 === 1 ? 'feliz' : null; q.pose(t * 1.6 + i, 'cantar'); q.root.position.y = Math.abs(Math.sin(t * 5 + i * 1.7)) * .18; }); l.intensity = 9 + Math.sin(t * 23) * 1.4; } };
 })();
 
 // ── 8. mesa do pão sem sal ──
@@ -137,8 +137,8 @@ const W2 = (() => {
 const shake = (t, a) => V3(Math.sin(t * 61) * a, Math.cos(t * 47) * a, 0);
 function cam3(t, p0, p1, t0, t1, u, fov = 44, roll = 0) { const k = clamp(u); look(lv(V3(...p0), V3(...p1), k).add(shake(t, .012)), lv(V3(...t0), V3(...t1), k), fov, roll); }
 // composição do frame 0 (também usada no fecho em loop)
-function frameZero(t, a, u) {
-  F.reset(); F.base(t); F.m.pose(t, 'cantar', .55); F.enc.upd(t, 1);
+function frameZero(t, a, u, humor = 'triste') {
+  F.reset(); F.base(t); F.m.humor = humor; F.m.pose(t, 'cantar', .55); F.enc.upd(t, 1);
   cam3(t, [1.0, 3.1, 9.3], [.3, 2.9, 8.4], [0, 2.4, -.3], [0, 2.4, -.3], eOut(u), 44, lerp(-.05, 0, eOut(u * 1.5))); render3d(F);
 }
 const PLANOS = [
@@ -146,7 +146,7 @@ const PLANOS = [
   (t, a, d) => { G.upd(t, true); cam3(t, [-.9, 2.4, 11.4], [-.2, 2.3, 9.8], [0, 2.25, -.3], [0, 2.3, -.3], eOut(a / d)); render3d(G); },   // 1B presa na gruta
   (t, a, d) => { F.reset(); F.base(t); F.m.pose(t, 'cantar', .9); F.enc.upd(t, 1); cam3(t, [-2.2, 3.1, 6.6], [-.9, 3.2, 6.0], [0, 2.75, -.2], [0, 2.8, -.2], a / d); render3d(F); },   // 2A moura de perto
   (t, a, d) => { C.upd(t); cam3(t, [.9, 2.2, 12.2], [-.4, 2.6, 11.2], [0, 3.9, -3], [0, 3.7, -3], eIO(a / d)); render3d(C); },          // 2B castelo
-  (t, a, d) => { M.upd(t, eOut(a / .8)); const d2 = lerp(14.5, 11.2, eOut(a / d)); look(V3(-2.4, d2 * .78, d2 * .62), V3(-1.55, .2, -.55), 42, lerp(.05, 0, a / d)); render3d(M); },   // 2C mapa
+  (t, a, d) => { M.upd(t, eOut(a / .8)); const d2 = lerp(14.5, 11.2, eOut(a / d)); look(V3(-2.4, d2 * .78, d2 * .62 - 1.4), V3(-1.55, .2, -1.95), 42, lerp(.05, 0, a / d)); render3d(M); },   // 2C mapa
   (t, a, d) => { T.upd(t, (a - .25) / .8); cam3(t, [.8, 4.2, 10.6], [.2, 3.9, 9.6], [0, 2.1, .2], [0, 2.15, .1], eOut(a / d)); render3d(T); },   // 2D tesouro
   (t, a, d) => { F.reset(); F.base(t); const s_ = eOut(a / .9); F.m.root.position.y = lerp(-2.4, .05, s_); F.m.pose(t, 'cantar'); F.enc.grp.position.y = F.m.root.position.y + .3; F.enc.upd(t, s_);   // 3A surge a cantar
     F.notas.forEach((n, i) => { const u = (t * .45 + i / 5) % 1; n.visible = a > .5; n.position.set((i % 2 ? 1 : -1) * (.6 + u * 1.1), 2.6 + u * 2.4, .5); n.scale.setScalar(.95 * Math.sin(u * Math.PI) + .001); n.rotation.z = Math.sin(t * 3 + i) * .3; });
@@ -158,12 +158,12 @@ const PLANOS = [
   (t, a, d) => { RIO.upd(t); cam3(t, [.6, 3.4, 9.6], [.1, 3, 8.4], [0, 1.7, -.5], [0, 1.8, -.5], a / d); render3d(RIO); },                    // rios
   (t, a, d) => { PO.upd(t); cam3(t, [-7, 6, 23], [-4.5, 5.4, 21.5], [0, 3.6, 0], [0, 3.7, 0], a / d, 44); render3d(PO); },                 // pontes
   (t, a, d) => { G.upd(t, false); cam3(t, [1.8, 2, 10.6], [1.1, 2.1, 9.8], [0, 2.2, -.4], [0, 2.25, -.4], a / d); render3d(G); },              // grutas
-  (t, a, d) => { C.upd(t); cam3(t, [-.9, 3.4, 13], [-.3, 3.6, 12.2], [0, 5, -20], [0, 5, -20], a / d); render3d(C); },                   // castelos
+  (t, a, d) => { C.upd(t, 1.8); cam3(t, [-.9, 3.4, 13], [-.3, 3.6, 12.2], [0, 6.85, -20], [0, 6.85, -20], a / d); render3d(C); },                   // castelos
   (t, a, d) => { A.upd(t, 0, false); cam3(t, [3, 4.2, 19], [1.4, 3.8, 17.5], [0, 2.9, 0], [0, 2.9, 0], a / d); render3d(A); },               // antas
   (t, a, d) => { SJ.upd(t); cam3(t, [-1.8, 4, 15.5], [-.2, 3.3, 14], [0, 3.1, -1], [0, 2.8, -.5], eOut(a / d)); render3d(SJ); },            // 5A São João
   (t, a, d) => { F.reset(); F.base(t); F.festa.visible = F.te.grp.visible = true; F.b1(t); F.b2(t); F.bal(t); F.te.upd(t, (a - .45) / .7); F.m.pose(t, 'cantar', .8); F.enc.upd(t, 1);   // 5B aparece com tesouros
     cam3(t, [-.6, 4.1, 11.4], [.3, 3.6, 10.2], [.25, 2.1, 0], [.3, 2.0, .3], eOut(a / d)); render3d(F); },
-  (t, a, d) => { F.reset(); F.base(t); F.festa.visible = true; F.b1(t); F.b2(t); F.bal(t); F.m.pose(t, 'oferecer'); const k = a / d;           // 5C o encanto treme
+  (t, a, d) => { F.reset(); F.base(t); F.festa.visible = true; F.b1(t); F.b2(t); F.bal(t); const k = a / d; F.m.humor = k > .35 ? 'susto' : null; F.m.pose(t, 'oferecer');           // 5C o encanto treme
     F.enc.upd(t, 1 + .12 * Math.sin(t * 38) * clamp((k - .2) * 1.6)); F.pf(t, 0, 1.6, 0, clamp((k - .3) * 2)); cam3(t, [-2.4, 3.3, 7.4], [-1.6, 3.1, 6.4], [0, 2.2, -.2], [0, 2.3, -.2], k); render3d(F); },
   (t, a, d) => { F.reset(); F.base(t); F.h.root.visible = true; const k = eOut(a / 2.2); F.h.root.position.set(lerp(3.3, 1.45, k), 0, lerp(3.6, 2.05, k)); F.h.root.rotation.y = -2.4; F.h.pose(t, k < .93 ? 'andar' : 'oferecer');   // 6A ele aproxima-se
     F.m.pose(t, 'cantar', .3); F.enc.upd(t, 1); cam3(t, [-1.6, 3.8, 11.6], [-2.4, 3.4, 10.4], [.6, 1.9, .6], [.4, 2, .4], a / d); render3d(F); },
@@ -177,19 +177,19 @@ const PLANOS = [
     cam3(t, [.3, 3.4, 10.4], [0, 3.2, 9.6], [0, 2.3, 2.6], [0, 2.35, 2.6], a / d); render3d(F); },
   (t, a, d) => { MZ.upd(t, a); cam3(t, [-.3, 2.75, 3.5], [.1, 2.62, 3.15], [.08, 1.6, 0], [.08, 1.6, 0], a / d); render3d(MZ); },                   // 6D pão sem sal
   (t, a, d) => { F.reset(); F.base(t); const k = eOut(a / .5); F.skyU.a.value.setHex(0x12040c); F.skyU.b.value.setHex(0x5a1030); F.skyU.c.value.setHex(0xd83a2a); F.s.fog.color.setHex(0x5a1030); F.P.sun.color.setHex(0xff9a80); F.P.amb.color.setHex(0xc07090); F.lr.color.setHex(0xff3040); F.lr.intensity = 7;   // 6E se falhasse
-    F.m.pose(t, 'parado'); F.enc.upd(t, 1); F.enc2.grp.visible = true; F.enc2.upd(t * 1.8, lerp(2.2, 1, k)); if ((a > .12 && a < .2) || (a > .75 && a < .8)) { F.P.amb.color.setHex(0xffffff); F.skyU.b.value.setHex(0xd0b0ff); }
+    F.m.humor = a < 1 ? 'susto' : 'triste'; F.m.pose(t, 'parado'); F.enc.upd(t, 1); F.enc2.grp.visible = true; F.enc2.upd(t * 1.8, lerp(2.2, 1, k)); if ((a > .12 && a < .2) || (a > .75 && a < .8)) { F.P.amb.color.setHex(0xffffff); F.skyU.b.value.setHex(0xd0b0ff); }
     cam3(t, [-.4, 3.1, 11], [.2, 3, 9], [0, 2.2, -.2], [0, 2.3, -.2], eOut(a / d), 44, .04 * Math.sin(a * 9) * (1 - a / d)); render3d(F); },
   (t, a, d) => { F.reset(); F.base(t); F.h.root.visible = true; F.h.root.position.set(1.5, 0, 1.9); F.h.root.rotation.y = -2.35; F.h.pose(t, 'oferecer');   // 7A o encanto quebra
-    const parte = clamp((a - 1.15) / .7); F.enc.upd(t, 1 + .14 * Math.sin(t * 40) * clamp(a / 1.15), parte); F.m.pose(t, 'cantar', .5 + .5 * parte); F.pf(t, 0, 1.2, 0, parte * (1 - parte) * 4);
+    const parte = clamp((a - 1.15) / .7); F.enc.upd(t, 1 + .14 * Math.sin(t * 40) * clamp(a / 1.15), parte); F.m.humor = parte <= 0 ? 'susto' : parte > .7 ? 'feliz' : null; F.m.pose(t, 'cantar', .5 + .5 * parte); F.pf(t, 0, 1.2, 0, parte * (1 - parte) * 4);
     cam3(t, [-1.8, 3.6, 11], [-1.2, 3.1, 9], [.35, 2, .4], [.2, 2.2, .1], eOut(a / d)); render3d(F); },
-  (t, a, d) => { F.reset(); F.base(t); const k = eIO((a - .1) / 1.0); F.m.tint(1 - k); F.lr.color.setHex(0x46e6d0).lerp(new THREE.Color(0xffc890), k); F.lr.intensity = 1.8 + 1.4 * k; F.m.pose(t, 'cantar', 1 - k * .7); F.enc.upd(t, 0); F.pf(t, 0, .5, 0, Math.sin(clamp(a / 1.3) * Math.PI));   // 7B vira humana
+  (t, a, d) => { F.reset(); F.base(t); const k = eIO((a - .1) / 1.0); F.m.humor = 'feliz'; F.m.tint(1 - k); F.lr.color.setHex(0x46e6d0).lerp(new THREE.Color(0xffc890), k); F.lr.intensity = 1.8 + 1.4 * k; F.m.pose(t, 'cantar', 1 - k * .7); F.enc.upd(t, 0); F.pf(t, 0, .5, 0, Math.sin(clamp(a / 1.3) * Math.PI));   // 7B vira humana
     cam3(t, [-1.5, 3, 7.4], [-.4, 3, 6.6], [0, 2.5, -.2], [0, 2.6, -.2], a / d); render3d(F); },
   (t, a, d) => { W2.upd(t); cam3(t, [1.4, 2.8, 11.6], [0, 2.9, 10], [0, 2.5, -.5], [0, 2.55, -.3], eOut(a / d)); render3d(W2); },             // 7C casamento
   (t, a, d) => { A.upd(t, 0, true); cam3(t, [-4.5, 5.4, 20], [-1.8, 4.6, 18], [0, 2.3, 1], [0, 2.3, 1], eOut(a / d)); render3d(A); },          // 8A caça ao tesouro
   (t, a, d) => { A.upd(t, (a - .5) / 1.5, true); look(V3(2, 4.6, 18.5).add(shake(t, a > .5 && a < 2 ? .1 : .01)), V3(0, 2.3, 1), 44); render3d(A); },   // 8B monumento destruído
-  (t, a, d) => { F.reset(); F.base(t); F.m.pose(t, 'oferecer'); F.enc.upd(t, 1); F.q.visible = true; F.q.position.set(1.35, 3.25 + Math.sin(t * 3) * .1, .6); F.q.scale.setScalar(.75 * eOut(a / .3) + .001); F.q.rotation.y = Math.sin(t * 2) * .35;   // 8C e a tua moura?
+  (t, a, d) => { F.reset(); F.base(t); F.m.humor = 'feliz'; F.m.pose(t, 'oferecer'); F.enc.upd(t, 1); F.q.visible = true; F.q.position.set(1.35, 3.25 + Math.sin(t * 3) * .1, .6); F.q.scale.setScalar(.75 * eOut(a / .3) + .001); F.q.rotation.y = Math.sin(t * 2) * .35;   // 8C e a tua moura?
     cam3(t, [-.8, 3.2, 10.6], [.6, 3, 9.8], [0, 2.7, -.2], [0, 2.7, -.2], a / d); render3d(F); },
-  (t, a, d) => frameZero(t, a, 1 - eIO(a / d))                                                                                                  // 8D volta ao frame 0 (loop)
+  (t, a, d) => frameZero(t, a, 1 - eIO(a / d), a < d * .75 ? 'feliz' : 'triste')                                                                                                  // 8D volta ao frame 0 (loop)
 ];
 if (PLANOS.length !== CORTES.length) console.error('planos ' + PLANOS.length + ' != cortes ' + CORTES.length);
 function shot(t) { let i = 0; while (i + 1 < CORTES.length && t >= CORTES[i + 1] - 1e-4) i++; const fim = i + 1 < CORTES.length ? CORTES[i + 1] : DUR; PLANOS[i](t, t - CORTES[i], fim - CORTES[i]); }

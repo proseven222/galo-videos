@@ -35,8 +35,10 @@ Ler o catálogo abaixo. Se o elemento já existe, usar; se quase serve, acrescen
 | Pelo fio a fio, malhas lisas (SDF), olhos brilhantes, render com desfoque | `elementos/pelo.js` (`malhaSDF`, `fios`, `olhoMat`, `renderPelo`) | base para animais e peluches; contornos a tinta não passam por cima do pelo | v911 |
 | Macaco-japonês bebé (e adulto) | `elementos/macaco.js` (`macaco`, usa pelo) | poses sentado, abraço, enrolado, alcançar, quadrúpede; pisca, olha, fica triste | v911 |
 | Orangotango de peluche (desenho original) | `elementos/peluche.js` (`peluche`, usa pelo) | focinho e pés de feltro, coração cosido | v911 |
-| Recinto de zoo e luzes de estúdio | `elementos/recinto.js` (`recinto`, `luzes`, `tela`) | muro de betão, terra, pedras e palhas à escala do macaco | v911 |
+| Recinto de zoo e luzes de estúdio | `elementos/recinto.js` (`recinto`, `luzes`, `tela`) | muro de betão, terra, seixos, folhas secas e palhas à escala do macaco | v911 |
 | Adereços de notícia | `elementos/memorial.js` (usa pelo, recinto) | coração 3D, flor, maçã, banana, manta, mão humana, telemóvel, globo com arcos, lupa com protozoário, calendário, interrogação | v911 |
+| Pessoas com cara, mãos, cabelo e roupa de inverno | `elementos/pessoas.js` (`pessoa`, usa pelo, memorial) | adultos e crianças; poses baixo, segura, rosto (a limpar lágrimas), foto, mão, reza; cachecol, gorro, óculos, máscara, mochila; respiram e choram. Preferir a `figura.js` quando há grandes planos | v911 |
+| Passeio de zoo no outono e memorial | `elementos/zoo.js` (`zoo`, `altar`, `folhagem`, usa pelo, macaco, recinto, memorial, pessoas) | lajes, vedação, árvores, folhas a cair, monte com macacos, placa; mesa com fotografia e fita preta, ramos, fruta, velas | v911 |
 
 **Cada elemento novo:** um ficheiro em `elementos/` (1.ª linha a explicar a função) e uma linha nesta tabela, no mesmo commit do vídeo.
 

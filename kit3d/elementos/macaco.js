@@ -30,21 +30,24 @@ function cabecaSDF(x, y, z) {
   d = smax(d, -(Math.hypot(x - .272, y + .02, z - .93) - .19), .07); d = smax(d, -(Math.hypot(x + .272, y + .02, z - .93) - .19), .07);
   d = smin(d, sdCap(x, y, z, [0, .08, .84], [0, -.22, .96], .062, .08), .1);
   d = smin(d, sdEl(x, y, z, 0, -.265, .95, .135, .088, .085), .07);
+  d = smin(d, sdCap(x, y, z, [-.095, -.428, .953], [.095, -.428, .953], .047, .047), .05);   // lábio de cima
+  d = smin(d, sdCap(x, y, z, [-.045, -.515, .925], [.045, -.515, .925], .046, .046), .09);   // lábio de baixo
   return d;
 }
 function peleCara(x, y, z) {
-  let c = [.81, .6, .515];
+  let c = [.785, .598, .52];
   c = mixC(c, [.71, .5, .43], sstep(-.05, .22, y) * .7);
   c = mixC(c, [.87, .71, .62], sstep(.12, -.08, sdEl(x, y, 0, 0, -.4, 0, .3, .24, 1)));
   for (const s of [-1, 1]) {
-    c = mixC(c, [.85, .52, .48], sstep(.22, .04, Math.hypot(x - s * .45, y + .26)) * .4);
+    c = mixC(c, [.84, .53, .49], sstep(.22, .04, Math.hypot(x - s * .45, y + .26)) * .27);
     const d = Math.hypot(x - s * .272, (y + .02) * 1.08);
-    c = mixC(c, [.66, .39, .35], sstep(.3, .19, d) * .85);
+    c = mixC(c, [.61, .4, .36], sstep(.3, .19, d) * .85);
     c = mixC(c, [.27, .14, .12], sstep(.183, .152, d));
     const u = (x - s * .055) * Math.cos(.55 * s) + (y + .272) * Math.sin(.55 * s), v = -(x - s * .055) * Math.sin(.55 * s) + (y + .272) * Math.cos(.55 * s);
     if (z > .85) c = mixC(c, [.2, .08, .07], sstep(1.25, .75, Math.hypot(u / .033, v / .018)));
   }
   if (z > .8) c = mixC(c, [.6, .35, .31], sstep(.014, .004, Math.abs(x)) * sstep(-.33, -.36, y) * sstep(-.47, -.44, y));
+  if (z > .8) c = mixC(c, [.68, .4, .38], sstep(1.3, .6, Math.min(Math.hypot(x / .13, (y + .437) / .03), Math.hypot(x / .11, (y + .505) / .032))) * .5);
   const n = (ruido(x * 16, y * 16, z * 16) - .5) * .13 + (ruido(x * 5, y * 5, z * 5) - .5) * .08;
   return [c[0] + n, c[1] + n * .8, c[2] + n * .7];
 }
@@ -134,21 +137,23 @@ function macaco(parent, o = {}) {
   const G = cabecaGeo(); malhaLisa(G.g, cab); cab.add(G.pelo.clone()); cab.add(G.penugem.clone());
   // olhos e pálpebras
   const mat = olhoMat({ esclera: 0x533226, iris: 0x87491a, borda: 0x2a1406, raio: .71, pupila: .38 }), olhos = [], cima = [], baixo = [], incl = [];
-  const palpebra = (grp, rr, th0, thl, edge) => { const g = new THREE.SphereGeometry(rr, 40, 20, 0, Math.PI * 2, th0, thl); const m = malhaLisa(pintar(g, [.7, .45, .39], .1), grp);
-    if (edge) { const t = new THREE.Mesh(pintar(new THREE.TorusGeometry(rr * Math.sin(edge), .009, 6, 48), [.24, .12, .09]), MATPELE); t.rotation.x = Math.PI / 2; t.position.y = rr * Math.cos(edge); m.add(t); } return m; };
+  const palpebra = (grp, rr, th0, thl, edge) => { const g = new THREE.SphereGeometry(rr, 40, 20, 0, Math.PI * 2, th0, thl); const m = malhaLisa(pintar(g, [.63, .41, .36], .1), grp);
+    if (edge) { const t = new THREE.Mesh(pintar(new THREE.TorusGeometry(rr * Math.sin(edge), .0078, 6, 48), [.2, .09, .07]), MATPELE); t.rotation.x = Math.PI / 2; t.position.y = rr * Math.cos(edge); m.add(t); } return m; };
   olhoC.forEach((c, i) => { const grp = new THREE.Group(); grp.position.set(...c); cab.add(grp);
     const e = new THREE.Mesh(new THREE.SphereGeometry(.205, 48, 36), mat); grp.add(e); olhos.push(e);
     const inc = new THREE.Group(); grp.add(inc); incl.push(inc); cima.push(palpebra(inc, .218, 0, 1.04, 1.04)); baixo.push(palpebra(grp, .214, Math.PI - .76, .76, 0)); });
+  // linha das pestanas quando os olhos estão fechados
+  const fechados = olhos.map(e => fita(e.parent, [-1, -.6, 0, .6, 1].map(u => { const x = u * .165, y = -.012 - .062 * (1 - u * u); return [x, y, Math.sqrt(.224 * .224 - x * x - y * y)]; }), .0085, 0x3a1c14, 20));
   // orelhas
   orelhaC.forEach((c, i) => { const s = i ? 1 : -1, gr = new THREE.Group(); gr.position.set(c[0] + s * .05, c[1], c[2]); gr.rotation.set(0, s * .45, s * -.12); cab.add(gr);
     bolha(gr, 0xa97870, 0, 0, 0, .085, .2, .165, .12); bolha(gr, 0x855650, s * .048, -.005, .015, .055, .125, .1, .12); });
   // boca (neutra e triste)
   const proj = (x, y) => { let z = 1.6; for (let i = 0; i < 80; i++) { const d = cabecaSDF(x, y, z); if (d < .002) break; z -= Math.max(d * .7, .002); } return [x, y, z + .006]; };
-  const boca = curva => fita(cab, Array.from({ length: 11 }, (_, i) => { const u = i / 5 - 1; return proj(u * .165, curva(u)); }), .0095, 0x4a2a24);
+  const boca = curva => fita(cab, Array.from({ length: 11 }, (_, i) => { const u = i / 5 - 1; return proj(u * .16, curva(u)); }), .007, 0x45241f);
   const bn = boca(u => -.468 - .016 * u * u), bt = boca(u => -.462 - .055 * u * u); bt.visible = false;
   peludo(root);
   let tr = false, pv = 0;
-  const lids = () => { const t = tr ? 1 : 0; cima.forEach((m, i) => { m.rotation.x = lerp(-.09 + t * .3, 1.34, pv); incl[i].rotation.z = (i ? -1 : 1) * t * .26 * (1 - pv); }); baixo.forEach(m => m.rotation.x = lerp(0, -.3, pv)); };
+  const lids = () => { const t = tr ? 1 : 0; cima.forEach((m, i) => { m.rotation.x = lerp(-.09 + t * .3, 1.34, pv); incl[i].rotation.z = (i ? -1 : 1) * t * .26 * (1 - pv); }); baixo.forEach(m => m.rotation.x = lerp(0, -.3, pv)); fechados.forEach(f => f.visible = pv > .8); };
   lids();
   return { root, cabeca: cab, P,
     piscar(v) { pv = clamp(v); lids(); },

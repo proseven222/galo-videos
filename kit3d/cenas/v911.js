@@ -1,4 +1,4 @@
-// usa: pelo macaco peluche recinto memorial figura
+// usa: pelo macaco peluche recinto memorial pessoas zoo
 // duracao: 30
 // Notícia 911 — o adeus ao macaco Punch. CORTES e DUR vêm de tempos.js. Só desenha as cenas;
 // título, legendas, etiquetas, som e marca de água são postos por tools/edit.
@@ -48,6 +48,11 @@ function montar() {
   const gb = globo(E.s, 3); const PT = [-9, 39], JP = [139, 36];
   const arcos = [PT, [-100, 40], [-47, -15], [2, 48], [78, 21], [151, -33], [37, 55], [31, 30]].map((p, i) => gb.arco(JP, p, [0xffd23a, 0xff6f91, 0x7af0ff][i % 3]));
   const principal = telemovel(E.s, FOTO);
+  // alfinete em Portugal: aparece quando o primeiro arco chega
+  const pino = new THREE.Group(); gb.grp.add(pino); pino.position.copy(gb.dir(PT[0], PT[1], 3.02)); pino.quaternion.setFromUnitVectors(V3(0, 1, 0), gb.dir(PT[0], PT[1], 1).normalize());
+  const corpoPino = new THREE.Group(); E.s.add(corpoPino); corpoPino.visible = false; /* de pé no ecrã, com a ponta em Portugal */ const matPino = new THREE.MeshPhongMaterial({ color: 0xff3b4e, emissive: 0x551018, shininess: 60 });
+  mesh(new THREE.ConeGeometry(.17, .5, 24), matPino, corpoPino, 0, .25, 0).rotation.x = Math.PI; mesh(SPH(.25, 32, 20), matPino, corpoPino, 0, .62, 0); mesh(SPH(.1, 20, 14), flat(0xffffff), corpoPino, 0, .62, .19, false);
+  const ondas = [0, 1].map(() => { const m = mesh(new THREE.TorusGeometry(.3, .03, 8, 48), flat(0xffe27a, { transparent: true, depthWrite: false }), pino, 0, .04, 0, false); m.rotation.x = Math.PI / 2; E.noEdge.push(m); return m; });
   const tels = Array.from({ length: 30 }, (_, i) => ({ g: telemovel(E.s, FOTO), i }));
   const cors = Array.from({ length: 22 }, (_, i) => coracao3d(E.s, [0xff3b5c, 0xff6f91, 0xffc21a][i % 3], .5));
   const poE = po(E, 80, 0x9fd6ff, [14, 16, 8], .14, 21);
@@ -61,13 +66,19 @@ function montar() {
 
   // ── G. calendário e causa por confirmar ──
   const G = nova(0x0c1022, 0x252c4a, 0x4a4560); recinto(G.s, { seed: 44 }); const lg = luzes(G.s, { hi: 1.0, ceu: 0x8fa0cc, si: 1.1, ri: 1.4 });
-  const sp = new THREE.SpotLight(0xfff0d0, 110, 30, .5, .55, 1.4); sp.position.set(-1.5, 9, 9); sp.target.position.set(0, 3, 1); G.s.add(sp, sp.target);
+  const sp = new THREE.SpotLight(0xfff0d0, 78, 30, .5, .55, 1.4); sp.position.set(-1.5, 9, 9); sp.target.position.set(0, 3, 1); G.s.add(sp, sp.target);
   const f11 = folha(G.s, texFolha('11')), f10 = folha(G.s, texFolha('10', 'DEZEMBRO', 'QUINTA-FEIRA'));
+  // prancheta do relatório: a causa ainda está a ser apurada
+  const rel = new THREE.Group(); G.s.add(rel); mesh(BOX(1.36, 1.78, .07), new THREE.MeshLambertMaterial({ color: 0x8a5a34 }), rel, 0, 0, -.045);
+  mesh(new THREE.PlaneGeometry(1.2, 1.56), new THREE.MeshLambertMaterial({ map: tela(600, 780, (q, w, h) => { const r = R(29); q.fillStyle = '#ece4d4'; q.fillRect(0, 0, w, h); q.textAlign = 'center'; q.textBaseline = 'middle'; q.fillStyle = '#1c1420'; q.font = '118px Anton'; q.fillText('RELATÓRIO', w / 2, 112);
+    q.fillStyle = '#c4262e'; q.fillRect(60, 186, w - 120, 8); q.fillStyle = '#7d726a'; for (let i = 0; i < 4; i++) q.fillRect(60, 232 + i * 46, (w - 120) * (.65 + r() * .35), 18);
+    q.fillStyle = '#3c3238'; q.font = '70px Anton'; q.fillText('CAUSA DA MORTE', w / 2, 462); q.save(); q.translate(w / 2, 610); q.rotate(-.07); q.strokeStyle = '#c4262e'; q.lineWidth = 11; q.strokeRect(-235, -76, 470, 152); q.fillStyle = '#c4262e'; q.font = '100px Anton'; q.fillText('EM ANÁLISE', 0, 6); q.restore(); }), emissive: 0x080807 }), rel, 0, -.04, 0);
+  mesh(BOX(.54, .15, .1), new THREE.MeshPhongMaterial({ color: 0xc9ced6, shininess: 70 }), rel, 0, .85, .03); mesh(new THREE.TorusGeometry(.11, .025, 8, 24, Math.PI), new THREE.MeshPhongMaterial({ color: 0xc9ced6, shininess: 70 }), rel, 0, .92, .02);
   const qm = interrogacao(G.s, 0xe58e0c); const qh = glow(G.s, 0xffb020, 7, .45, G.noEdge); const poG = po(G, 36, 0xffd66a, [9, 9, 3], .12, 41);
 
   // ── H. reviravolta: o peluche sozinho / as mãos do tratador ──
   const Hh = nova(0x010103, 0x05050b, 0x0b0910); recinto(Hh.s, { seed: 55, parede: false }); Hh.s.fog = new THREE.Fog(0x05050b, 14, 30);
-  Hh.s.add(new THREE.HemisphereLight(0x5568aa, 0x0c0806, .55)); const foco = new THREE.SpotLight(0xffe6c0, 230, 34, .36, .6, 1.5); foco.position.set(-2, 12, 5); foco.target.position.set(0, 1.5, 0); foco.castShadow = true; foco.shadow.mapSize.set(2048, 2048); foco.shadow.bias = -.0005; Hh.s.add(foco, foco.target);
+  Hh.s.add(new THREE.HemisphereLight(0x5568aa, 0x0c0806, .55)); const foco = new THREE.SpotLight(0xffe6c0, 230, 34, .36, .6, 1.5); foco.position.set(-2, 12, 5); foco.target.position.set(0, 1.5, 0); foco.castShadow = true; foco.shadow.mapSize.set(2048, 2048); foco.shadow.camera.near = 6; foco.shadow.camera.far = 24; foco.shadow.bias = -.0004; foco.shadow.normalBias = .015; Hh.s.add(foco, foco.target);
   const fr = new THREE.DirectionalLight(0xffd9b8, .75); fr.position.set(1, 2.5, 8); Hh.s.add(fr);
   const rh = new THREE.DirectionalLight(0x6f8cff, 1.8); rh.position.set(5, 5, -6); Hh.s.add(rh);
   const hp = peluche(Hh.s); const mt = manta(Hh.s); mt.position.set(-2.6, 0, .35); mt.rotation.y = .34; mt.scale.setScalar(.78);
@@ -75,32 +86,43 @@ function montar() {
   const poH = po(Hh, 50, 0xffe6c0, [3.4, 8, 3], .07, 51);
 
   // ── I. fila no zoo e memorial (escala das pessoas) ──
-  const I = nova(0x33346e, 0xd9738a, 0xffc27a, 0xd9928a);
-  I.s.add(new THREE.HemisphereLight(0xffe2d2, 0x4a3a44, 2.0)); const si = new THREE.DirectionalLight(0xffc890, 2.4); si.position.set(9, 9, 6); si.castShadow = true; si.shadow.mapSize.set(2048, 2048); Object.assign(si.shadow.camera, { left: -16, right: 16, top: 22, bottom: -22, near: .5, far: 60 }); si.shadow.bias = -.0008; si.shadow.normalBias = .04; I.s.add(si);
-  const lam = c => new THREE.MeshLambertMaterial({ color: c });
-  const tp = texTerra().clone(); tp.wrapS = tp.wrapT = THREE.RepeatWrapping; tp.repeat.set(16, 16); tp.needsUpdate = true;
-  mesh(new THREE.PlaneGeometry(160, 160), new THREE.MeshLambertMaterial({ map: tp, color: 0xcfc0b4 }), I.s, 0, -.02, 0, false).rotation.x = -Math.PI / 2;
-  const rz = R(61);
-  for (let z = -26; z <= 12; z += 1.6) { mesh(BOX(.16, 2.1, .16), toon(0x4a6b52), I.s, -2.2, 1.05, z); for (const y of [.75, 1.85]) mesh(BOX(.08, .1, 1.6), toon(0x5d8265), I.s, -2.2, y, z + .8); for (let k = 1; k < 5; k++) mesh(CYL(.022, .022, 1.15, 6), toon(0x5d8265), I.s, -2.2, 1.3, z + k * .32); }
-  for (let i = 0; i < 46; i++) { const z = -28 + rz() * 40, x = -5 - rz() * 9; const m = mesh(new THREE.IcosahedronGeometry(.9 + rz() * 1.5, 1), toon([0x3f7a4f, 0x5a8c48, 0x2f6448][i % 3]), I.s, x, 1 + rz() * 1.6, z); m.scale.y = .85; }
-  const placa = mesh(BOX(.1, 1.25, 2.9), lam(0x6a4428), I.s, -2.06, 2.55, -1.2);
-  const txPlaca = tela(580, 250, (q, w, h) => { q.fillStyle = '#f2e3c4'; q.fillRect(0, 0, w, h); q.strokeStyle = '#3f6b4a'; q.lineWidth = 18; q.strokeRect(9, 9, w - 18, h - 18); q.fillStyle = '#2f5138'; q.textAlign = 'center'; q.textBaseline = 'middle'; q.font = '96px Anton'; q.fillText('ZOO DE', w / 2, 82); q.fillText('ICHIKAWA', w / 2, 180); });
-  mesh(new THREE.PlaneGeometry(2.7, 1.16), new THREE.MeshLambertMaterial({ map: txPlaca }), I.s, -2.0, 2.55, -1.2, false).rotation.y = Math.PI / 2;
-  const roupas = [0x2f6fb0, 0xc93a6b, 0x6a4fb0, 0x2f8a6a, 0xd98a2b, 0x3a4a68, 0xa8414b, 0x4f7f8a];
-  const gente = Array.from({ length: 16 }, (_, i) => { const tipo = i % 2 ? 'homem' : 'mulher'; const f = figura(I.s, { tipo, noEdge: I.noEdge, roupa: roupas[i % 8], cabelo: [0x1c1418, 0x3a1a16, 0x241a14, 0x8a8a90][i % 4] }); f.humor = 'triste';
-    const x = -.35 + .5 * Math.sin(i * 1.9), z = 3.4 - i * 1.75; f.root.position.set(x, 0, z); f.root.rotation.y = -.12 + (rz() - .5) * .35; f.root.scale.setScalar(.95 + rz() * .12);
-    let traz = null; if (i % 3 !== 2) { traz = new THREE.Group(); f.body.add(traz); traz.position.set(0, 1.62, .86); if (i % 3 === 0) { for (let k = 0; k < 3; k++) flor(traz, (k - 1) * .09, -.35, 0, [0xffffff, 0xff8fb0, 0xffd23a][k], .72, i * 3 + k).rotation.z = (1 - k) * .28; } else maca(traz, 0, -.12, 0, .55, i % 2 ? 0xc8202c : 0x9fbf3a); }
-    const lagrimas = []; if (i % 2 === 0 || i % 5 === 0) for (const sx of [-1, 1]) { const l = mesh(SPH(.03, 10, 8), flat(0x9fe2ff), f.head, sx * .115, -.04, .275, false); l.scale.set(.85, 1.6, .7); I.noEdge.push(l); lagrimas.push(l); }
-    return { f, i, lagrimas, pose: i % 3 !== 2 ? 'oferecer' : 'parado' }; });
-  // memorial
-  const Mm = new THREE.Group(); Mm.position.set(.4, 0, 9.4); I.s.add(Mm);
-  const mesa_ = mesh(BOX(2.9, .55, 1.3), lam(0xf1ebe0), Mm, 0, .275, 0);
-  const qd = new THREE.Group(); qd.position.set(0, .58, -.3); qd.rotation.x = -.12; Mm.add(qd); mesh(BOX(1.3, 2.2, .1), lam(0x7a5230), qd, 0, 1.1, -.06); mesh(new THREE.PlaneGeometry(1.14, 2.03), new THREE.MeshBasicMaterial({ map: FOTO, fog: false }), qd, 0, 1.1, .002, false);
-  const rm = R(73); const cores = [0xffffff, 0xff8fb0, 0xffd23a, 0xf4f0ff, 0xff7a4a, 0xc9a0ff];
-  for (let i = 0; i < 110; i++) { const x = (rm() - .5) * 4.8, z = -.1 + rm() * 2.2, em = Math.abs(x) < 1.35 && z < .25; const fl = flor(Mm, x, em ? .66 : .09 + rm() * .16, z, cores[i % 6], .55 + rm() * .35, i + 9); fl.rotation.order = 'YXZ'; fl.rotation.set(1.2 + rm() * .3, (rm() - .5) * 1.3, 0); }
-  for (let i = 0; i < 11; i++) maca(Mm, (rm() - .5) * 3.6, i < 4 ? .55 : 0, i < 4 ? .35 + rm() * .2 : 1.5 + rm() * 1.1, .55 + rm() * .15, i % 4 ? 0xc8202c : 0x9fbf3a);
-  for (let i = 0; i < 6; i++) banana(Mm, (rm() - .5) * 3.8, i < 2 ? .55 : .02, i < 2 ? .42 : 1.7 + rm() * 1.1, rm() * 6, .9);
+  const I = nova(0x3a4272, 0xd9808c, 0xffcf92, 0xd29c90);
+  I.s.add(new THREE.HemisphereLight(0xffe6d6, 0x4a3a44, 1.55)); const si = new THREE.DirectionalLight(0xffc890, 2.0); si.position.set(10, 9, 5); si.castShadow = true; si.shadow.mapSize.set(2048, 2048); Object.assign(si.shadow.camera, { left: -16, right: 16, top: 22, bottom: -22, near: .5, far: 60 }); si.shadow.bias = -.0006; si.shadow.normalBias = .03; si.shadow.radius = 3; I.s.add(si);
+  const frente = new THREE.DirectionalLight(0xfff0e4, .75); frente.position.set(2, 4, 10); I.s.add(frente); const tras = new THREE.DirectionalLight(0x9fb8ff, 1.0); tras.position.set(-8, 7, -9); I.s.add(tras);
+  const zz = zoo(I.s);
+  // visitantes: [x, z, rotação, opções]
+  const V_ = [
+    [-.45, 3.4, .18, { casaco: 0x24385a, penteado: 'comprido', cachecol: 0xc8423a, pose: 'rosto', objeto: 'lenco', chora: true }],
+    [.55, 3.6, -.22, { casaco: 0xd9b23a, penteado: 'bob', crianca: true, gorro: 0xc0303a, pose: 'segura', objeto: 'flor', corFlor: 0xffffff, olhaBaixo: -.02 }],
+    [.15, 1.55, -.05, { casaco: 0xa87a48, penteado: 'curto', gorro: 0x3a5a4a, pose: 'segura', objeto: 'flores', seed: 2 }],
+    [-.65, -.2, .1, { casaco: 0x6e2432, penteado: 'bob', cachecol: 0xe6dccb, pose: 'segura', objeto: 'maca', comprido: true, chora: true }],
+    [.35, -1.5, -.12, { casaco: 0x34343e, penteado: 'curto', mascara: true, pose: 'baixo' }],
+    [-.5, -3.0, .05, { casaco: 0x2a6a70, penteado: 'rabo', pose: 'foto', objeto: 'telemovel', foto: FOTO, mochila: 0x2a2a30, oculos: true, olhaBaixo: .04 }],
+    [.6, -4.5, -.2, { casaco: 0xcdbfa4, penteado: 'bob', cabelo: [.5, .5, .52], pose: 'segura', objeto: 'banana', comprido: true }],
+    [1.25, -4.25, -.25, { casaco: 0x2a7a78, penteado: 'curto', crianca: true, pose: 'mao', gorro: 0xe8b83a }],
+    [-.45, -6.1, .12, { casaco: 0x52602f, penteado: 'curto', gorro: 0xd19a2a, pose: 'segura', objeto: 'flor', corFlor: 0xff8fb0, cachecol: 0x2f3a4a }],
+    [.45, -7.7, -.1, { casaco: 0xb8862a, penteado: 'comprido', pose: 'segura', objeto: 'flores', seed: 1, chora: true }],
+    [-.55, -9.3, .15, { casaco: 0x22314e, penteado: 'curto', oculos: true, pose: 'baixo', mochila: 0x6a3a2a, cachecol: 0x8a8f96 }],
+    [.35, -11.0, -.14, { casaco: 0x3a3a42, penteado: 'bob', mascara: true, pose: 'segura', objeto: 'flores', seed: 3, comprido: true }],
+    [-.45, -12.9, .05, { casaco: 0x8a3a52, penteado: 'rabo', pose: 'segura', objeto: 'maca', seed: 3 }],
+    [.55, -14.8, -.1, { casaco: 0x2f4a6a, penteado: 'curto', gorro: 0x8a2a30, pose: 'baixo' }],
+    [-.55, -16.8, .1, { casaco: 0xa87a48, penteado: 'bob', cachecol: 0x2a6a70, pose: 'reza', comprido: true }],
+    [.3, -18.9, -.1, { casaco: 0x4a3a5a, penteado: 'curto', pose: 'segura', objeto: 'flores', seed: 4 }],
+    [-.4, -21.1, .08, { casaco: 0x3a5a3a, penteado: 'comprido', pose: 'baixo', gorro: 0xd8d0c0 }],
+  ];
+  const tons = [0xe9b596, 0xdfa583, 0xf0c2a4, 0xd9a07c], cabs = [[.075, .055, .05], [.14, .08, .05], [.05, .04, .045], [.2, .12, .07]];
+  const gente = V_.map(([x, z, ry, o], i) => { const q = pessoa(I.s, Object.assign({ pele: tons[i % 4], cabelo: cabs[(i * 3 + 1) % 4], noEdge: I.noEdge, calcas: [0x2a2a32, 0x30384a, 0x4a3e36][i % 3] }, o));
+    q.root.position.set(x, 0, z); q.root.rotation.y = ry; if (!o.crianca) q.root.scale.setScalar([1, .95, 1.03, .97][i % 4]); return q; });
+  // memorial, com duas pessoas de cada lado da fotografia, de mãos juntas
+  const Mm = new THREE.Group(); Mm.position.set(.4, 0, 9.4); I.s.add(Mm); const alt = altar(Mm, FOTO);
+  const luto = [
+    pessoa(Mm, { casaco: 0x2a2e48, penteado: 'comprido', pose: 'reza', fechados: true, chora: true, cachecol: 0xd8c8a8, comprido: true, olhaBaixo: .2, noEdge: I.noEdge }),
+    pessoa(Mm, { casaco: 0x7a3440, penteado: 'curto', crianca: true, pose: 'segura', objeto: 'flor', corFlor: 0xffd23a, gorro: 0x3a5a7a, chora: true, olhaBaixo: .15, noEdge: I.noEdge, pele: 0xf0c2a4 })];
+  luto[0].root.position.set(-1.3, 0, -.72); luto[0].root.rotation.y = .42; luto[1].root.position.set(1.28, .42, -.55); luto[1].root.rotation.y = -.45;
+  const caixa = mesh(BOX(.9, .42, .9), new THREE.MeshLambertMaterial({ color: 0x8a6a48 }), Mm, 1.28, .21, -.55);
+  const velas = [-.62, .62].map((x, i) => { const sp_ = glow(I.s, 0xffb040, .55, .7, I.noEdge); sp_.position.set(.4 + x, .93, 9.4 + (i ? .52 : .5)); return sp_; });
   const poI = po(I, 50, 0xfff0c0, [8, 6, 24], .12, 81);
+  const vida = (t, fila) => { zz.anima(t); gente.forEach((q, i) => q.anima(t + i * .7, { anda: fila && i > 1 && i % 3 === 0 })); luto.forEach((q, i) => q.anima(t + i, { curva: i ? .06 : .17 + .03 * Math.sin(t * 1.6) })); velas.forEach((v, i) => { v.material.opacity = .55 + .2 * Math.sin(t * 11 + i * 2) * Math.sin(t * 7); }); };
 
   // ── planos ──
   const PLANOS = [
@@ -122,12 +144,14 @@ function montar() {
     (t, u) => { poD(t, 1); const an = lerp(-.42, .2, eIO(u)), r_ = lerp(18.5, 15.8, u); d.m.root.position.y = .025 * Math.sin(t * 2.2); d.p.root.scale.setScalar(.72 * (1 + .008 * Math.sin(t * 2.2)));
       cam3([.4 + Math.sin(an) * r_, lerp(4.6, 3.7, u), .8 + Math.cos(an) * r_], [.35, 2.4, .7], 27, .03); renderPelo(D, { foco: r_ - .5, dof: 8, vig: .5 }); },
     // 3A: a imagem vira telemóvel e dezenas saem em espiral
-    (t, u) => { const k = eOut(u * 1.3); gb.grp.visible = false; haloE.material.opacity = .55; arcos.forEach(q => q.m.visible = false); cors.forEach(c => c.visible = false);
+    (t, u) => { const k = eOut(u * 1.3); gb.grp.visible = false; pino.visible = corpoPino.visible = false; haloE.material.opacity = .55; arcos.forEach(q => q.m.visible = false); cors.forEach(c => c.visible = false);
       principal.visible = true; principal.scale.setScalar(lerp(3.4, 2.15, k)); principal.position.set(0, .1, 1.5); principal.rotation.set(lerp(0, -.06, k), lerp(0, -.3, k) + .08 * Math.sin(t * 2), lerp(0, -.06, k));
       tels.forEach(({ g, i }) => { const e = clamp(u * 1.9 - i * .022), an = i * 2.4 + t * 1.4, r_ = eOut(e) * (2.5 + (i % 5) * .75), zz = -1.5 - (i % 7) * 1.1; g.visible = e > 0; g.position.set(Math.cos(an) * r_ * .92, Math.sin(an) * r_ * 1.45, zz); g.scale.setScalar(.72 * eOut(e)); g.rotation.set(Math.sin(an) * .25, -Math.cos(an) * .5, an * .12); });
       poE(t, 1); cam3([0, 0, lerp(15, 17.5, u)], [0, 0, 0], 40, lerp(.02, -.05, u)); renderPelo(E, { foco: 15, dof: 3, vig: .4 }); },
     // 3B: a imagem dá a volta ao mundo
-    (t, u) => { const k = eIO(u); gb.grp.visible = true; principal.visible = false; gb.grp.rotation.set(.45, lerp(2.3, 3.55, k), 0); haloE.material.opacity = .7;
+    (t, u) => { const k = eIO(u); gb.grp.visible = true; principal.visible = false; gb.grp.rotation.set(.5, lerp(2.3, 4.6, eIO(u * 1.12)), 0); haloE.material.opacity = .7;
+      const c = clamp((u - .52) / .18); pino.visible = corpoPino.visible = c > 0; corpoPino.scale.setScalar(1.3 * (eOut(c) + .3 * Math.sin(c * Math.PI))); gb.grp.updateMatrixWorld(true); pino.getWorldPosition(corpoPino.position); corpoPino.position.y += (1 - eOut(c)) * 1.6; corpoPino.position.z += .1;
+      ondas.forEach((m, i) => { const q = (t * 1.3 + i * .5) % 1; m.visible = c >= 1; m.scale.setScalar(.6 + q * 2.2); m.material.opacity = 1 - q; });
       arcos.forEach((q, i) => { q.m.visible = true; q.cresce(u * 2.4 - i * .14); });
       tels.forEach(({ g, i }) => { const alto = i % 2 === 0, an = i / 14 * Math.PI * 2 + t * (alto ? .9 : -.7); g.visible = i < 14; g.position.set(Math.cos(an) * 4.1, (alto ? 4.3 : -4.3) + Math.sin(an) * .7, Math.sin(an) * 3.6); g.scale.setScalar(.78); g.lookAt(cam.position); g.rotateZ(Math.sin(an + i) * .18); });
       cors.forEach((c, i) => { const q = (u * 1.3 + i * .09) % 1, an = i * 1.7; c.visible = i / 22 < u * 2; c.position.set(Math.cos(an) * (1.5 + q * 3.4), -2.5 + q * 8, 2.5 + Math.sin(an) * 1.5); c.scale.setScalar(.45 + .55 * Math.sin(q * Math.PI)); c.rotation.y = Math.sin(t * 3 + i) * .6; });
@@ -140,14 +164,14 @@ function montar() {
       lp.position.set(lerp(6, 1.25, k), lerp(.2, 2.05, k) + .06 * Math.sin(t * 3), 5.5); lp.rotation.set(0, lerp(-.7, -.1, k), lerp(.5, .02, k)); lp.scale.setScalar(.98);
       cam3(mix3([.3, 3.6, 16], [.25, 3.4, 15.2], u), [.3, 2.35, .8], 30); renderPelo(F, { foco: 10.5, dof: 5, vig: .55 }); },
     // 5A: folha do calendário cai: 11 de dezembro
-    (t, u) => { const k = eOut(u * 1.5); qm.visible = false; qh.material.opacity = .2; qh.position.set(0, 3, -1); poG(t, .7);
+    (t, u) => { const k = eOut(u * 1.5); rel.visible = false; qm.visible = false; qh.material.opacity = .2; qh.position.set(0, 3, -1); poG(t, .7);
       f11.visible = f10.visible = true; f11.position.set(0, 3.55, 1.6); f11.rotation.set(-.08, -.18, .06 * Math.sin(t * 2)); f11.scale.setScalar(.95); f11.enrola(.25);
-      f10.position.set(lerp(0, 1.8, k), lerp(3.55, -3.2, k), lerp(1.75, 4.2, k)); f10.visible = k < .995; f10.rotation.set(lerp(-.08, -.75, k), lerp(-.18, .12, k), lerp(0, -.55, k)); f10.scale.setScalar(.95); f10.enrola(.25 + k);
+      f10.position.set(lerp(0, 1.8, k), lerp(3.55, -3.2, k), lerp(2.05, 4.4, k)); f10.visible = k < .995; f10.rotation.set(lerp(-.08, -.75, k), lerp(-.18, .12, k), lerp(0, -.55, k)); f10.scale.setScalar(.95); f10.enrola(.25 + k);
       cam3(mix3([-.4, 3.4, 15], [0, 3.2, 13.2], u), [0, 2.75, 1.4], 28, -.03); renderPelo(G, { foco: 11.8, dof: 10, vig: .5 }); },
     // 5B: causa por confirmar
-    (t, u) => { const k = eOut(u * 2); f10.visible = false; f11.visible = true; f11.position.set(-1.3, 3.05, 1.0); f11.rotation.set(-.12, .3, .16); f11.scale.setScalar(.44);
-      qm.visible = true; qm.position.set(.4, 2.75 + .05 * Math.sin(t * 3), 1.8); qm.rotation.set(0, lerp(-3.4, 0, k) + .28 * Math.sin(t * 1.7), .06 * Math.sin(t * 2)); qm.scale.setScalar(.4 * k + .03);
-      qh.position.set(.35, 2.9, .4); qh.material.opacity = .28; poG(t, 1);
+    (t, u) => { const k = eOut(u * 2); f10.visible = f11.visible = false; rel.visible = true; rel.position.set(lerp(-2.2, -.92, eOut(u * 3)), 2.98, 1.3); rel.rotation.set(-.06, .26 - .1 * u, .09 + .02 * Math.sin(t * 2.4)); rel.scale.setScalar(.9);
+      qm.visible = true; qm.position.set(.86, 2.75 + .05 * Math.sin(t * 3), 1.8); qm.rotation.set(0, lerp(-3.4, 0, k) + .28 * Math.sin(t * 1.7), .06 * Math.sin(t * 2)); qm.scale.setScalar(.3 * k + .13);
+      qh.position.set(.8, 2.9, .4); qh.material.opacity = .28; poG(t, 1);
       cam3(mix3([0, 3.0, 14.5], [0, 3.0, 13], u), [0, 2.75, 1.2], 30, .02); renderPelo(G, { foco: 11.5, dof: 10, vig: .55 }); },
     // 6A: música pára — o peluche, sozinho
     (t, u) => { md.visible = me.visible = mt.visible = false; hp.root.position.set(0, 0, 0); hp.root.rotation.set(.06, .1, 0); hp.root.scale.setScalar(.8); hp.cabeca.rotation.set(.08, -.1, .17); poH(t, .8);
@@ -156,12 +180,12 @@ function montar() {
     (t, u) => { const k = eOut(u * 1.25), y = lerp(.8, 0, k); md.visible = me.visible = mt.visible = true; hp.root.position.set(.55, y, .15); hp.root.rotation.set(0, -.08, 0); hp.root.scale.setScalar(.8); hp.cabeca.rotation.set(.06, -.2, .1); poH(t, .8);
       me.position.set(-.9, .75 + y, -.05); me.rotation.set(0, -1.38, .12); md.position.set(2.0, .75 + y, -.05); md.rotation.set(0, -1.76, .12);
       cam3(mix3([-1.2, 6.4, 19], [-.6, 5.2, 17.5], u), [-.55, 2.4, .2], 31, -.02); renderPelo(Hh, { foco: 17, dof: 3, vig: .55 }); },
-    // 7A: a fila no zoo
-    (t, u) => { const k = u; gente.forEach(q => { q.f.pose(t + q.i, q.pose, q.pose === 'oferecer' ? 1 : .2); q.f.body.position.y = q.i % 4 === 1 ? Math.abs(Math.sin(t * 2.4 + q.i)) * .035 : 0; q.lagrimas.forEach((l, j) => { const c = (t * .8 + q.i * .37 + j * .43) % 1; l.position.y = -.03 - c * .14; l.scale.set(.85, 1.6, .7).multiplyScalar(c < .85 ? 1 : (1 - c) / .15); }); }); Mm.visible = false; poI(t, .6);
-      cam3(mix3([4.6, 4.3, 12.6], [3.4, 3.9, 8.4], k), mix3([-.9, 2.0, -3], [-.9, 1.95, -6.5], k), 40, .02); render3d(I); },
-    // 7B: flores, maçãs e bananas diante da vedação
-    (t, u) => { const k = eIO(u * 1.1); gente.forEach(q => { q.f.pose(t + q.i, q.pose, q.pose === 'oferecer' ? 1 : .2); }); Mm.visible = true; poI(t, .9);
-      cam3(mix3([.5, 2.3, 16.4], [.4, 5.2, 19], k), mix3([.4, 1.55, 9.4], [.4, 1.35, 9.6], k), 32); render3d(I); },
+    // 7A: a fila no zoo — começa na cara de quem chora e sobe até se ver a fila inteira
+    (t, u) => { const k = eIO(u * 1.08 - .04); vida(t, true); Mm.visible = false; velas.forEach(v => v.visible = false); poI(t, .5);
+      cam3(mix3([1.5, 2.7, 11.2], [4.2, 5.8, 13.5], k), mix3([.0, 2.05, 3.4], [-1.0, 1.5, -5], k), lerp(30, 40, k), lerp(-.02, .025, k)); renderPelo(I, { foco: lerp(8.1, 17, k), dof: lerp(7, 3, k) }); },
+    // 7B: o memorial: flores, maçãs, bananas e velas diante da fotografia
+    (t, u) => { const k = eIO(u * 1.1); vida(t, false); Mm.visible = true; velas.forEach(v => v.visible = true); poI(t, .8);
+      cam3(mix3([.4, 2.4, 20.3], [.4, 5.0, 22.6], k), mix3([.4, 1.2, 9.3], [.4, 1.05, 9.3], k), 32); renderPelo(I, { foco: lerp(10.8, 13.4, k), dof: 6, vig: .34 }); },
     // 8: de volta ao abraço do início, agora como memória
     (t, u) => { const k = eIO(u); a.m.root.scale.setScalar(1); a.m.piscar(u < .5 ? Math.sin(clamp((u - .25) / .2) * Math.PI) : 0); a.m.olhar(.02, 0); poA(t, 1);
       halo[0].material.opacity = .75 * (1 - eIO((u - .7) / .3)); halo[1].material.opacity = .5 * (1 - eIO((u - .7) / .3)); la.key.color.setRGB(1, lerp(.82, .933, u > .8 ? (u - .8) * 5 : 0), lerp(.55, .84, u > .8 ? (u - .8) * 5 : 0));

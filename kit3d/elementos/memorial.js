@@ -28,6 +28,10 @@ function mao(parent, espelho = 1) {
   const g = malhaSDF(sdf, [-2.3, -1, -1.15], [2.1, 1.55, .65], .05, (x, y, z) => { const k = 1 + (ruido(x * 6, y * 6, z * 6) - .5) * .12; return [.82 * k, .57 * k, .44 * k]; });
   const g_ = new THREE.Group(); parent.add(g_); const miolo = new THREE.Group(); g_.add(miolo); miolo.scale.z = espelho;
   const m = malhaLisa(g, miolo, macio({ side: THREE.DoubleSide }));
+  // unhas, no dorso de cada dedo
+  const unha = (x, y, z, a, sx, sy) => { const u = mesh(SPH(1, 18, 12), _lam(0xe3a695), miolo, x + Math.sin(a) * .15, y, z + Math.cos(a) * .15); u.scale.set(sx, sy, .045); u.rotation.y = a; };
+  for (let i = 0; i < 4; i++) { const y = .62 - i * .4, L = [1, 1.13, 1.06, .84][i], a = Math.atan2(.4, .5 * L); unha(.55 + 1.08 * L, y * 1.058, -.41, a, .15, .105); }
+  unha(.73, 1.139, -.71, Math.atan2(.38, .5), .15, .12);
   const manga = mesh(CYL(.66, .8, 3.2, 24), _lam(0x2f6b57), miolo, -3.0, .02, .02); manga.rotation.z = Math.PI / 2 * -1;
   mesh(new THREE.TorusGeometry(.66, .12, 10, 28), _lam(0x24523f), miolo, -1.42, .02, .02).rotation.y = Math.PI / 2;
   return g_; }
@@ -70,8 +74,8 @@ function lupa(parent, raio = 1.2) { const g_ = new THREE.Group(); parent.add(g_)
   mesh(new THREE.TorusGeometry(raio, raio * .11, 18, 80), new THREE.MeshPhongMaterial({ color: 0xc9a14a, shininess: 90, specular: 0xfff1c0 }), g_, 0, 0, .02);
   const cabo = new THREE.Group(); cabo.rotation.z = -.7; g_.add(cabo); mesh(CYL(raio * .13, raio * .16, raio * 1.25, 18), _lam(0x5a3420), cabo, 0, -raio * 1.72, 0); mesh(CYL(raio * .15, raio * .15, raio * .2, 18), _lam(0xc9a14a), cabo, 0, -raio * 1.15, 0);
   const br = new THREE.Mesh(new THREE.RingGeometry(raio * .72, raio * .82, 40, 1, 1.9, .9), flat(0xffffff, { transparent: true, opacity: .65 })); br.position.z = .03; g_.add(br); return g_; }
-const texFolha = (dia, mes = 'DEZEMBRO', sem = 'SEXTA-FEIRA') => tela(512, 640, (q, w, h) => { q.fillStyle = '#fbf6ea'; q.fillRect(0, 0, w, h); q.fillStyle = '#c4262e'; q.fillRect(0, 0, w, 150); q.textAlign = 'center'; q.textBaseline = 'middle'; q.fillStyle = '#fff'; q.font = '84px Anton'; q.fillText(mes, w / 2, 82); q.fillStyle = '#1c1420'; q.font = '330px Anton'; q.fillText(dia, w / 2, 372); q.fillStyle = '#6b5f66'; q.font = '54px Anton'; q.fillText(sem, w / 2, 578); });
-function folha(parent, tex, w = 2.4) { const geo = new THREE.PlaneGeometry(w, w * 1.25, 16, 24), m = new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ map: tex, side: THREE.DoubleSide, emissive: 0x222222 })); parent.add(m); m.castShadow = true;
+const texFolha = (dia, mes = 'DEZEMBRO', sem = 'SEXTA-FEIRA') => tela(512, 640, (q, w, h) => { q.fillStyle = '#e6ddca'; q.fillRect(0, 0, w, h); q.fillStyle = '#b4222a'; q.fillRect(0, 0, w, 150); q.textAlign = 'center'; q.textBaseline = 'middle'; q.fillStyle = '#fff'; q.font = '84px Anton'; q.fillText(mes, w / 2, 82); q.fillStyle = '#1c1420'; q.font = '330px Anton'; q.fillText(dia, w / 2, 372); q.fillStyle = '#3f343c'; q.font = '60px Anton'; q.fillText(sem, w / 2, 572); });
+function folha(parent, tex, w = 2.4) { const geo = new THREE.PlaneGeometry(w, w * 1.25, 16, 24), m = new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ map: tex, color: 0xc4c2be, side: THREE.DoubleSide })); parent.add(m); m.castShadow = true;
   const base = geo.attributes.position.array.slice(); m.enrola = k => { const p = geo.attributes.position; for (let i = 0; i < p.count; i++) { const y = base[i * 3 + 1]; p.setZ(i, k * Math.pow((y - w * .625) / (w * 1.25), 2) * w); } p.needsUpdate = true; geo.computeVertexNormals(); }; return m; }
 function interrogacao(parent, cor = 0xffc21a) { const g_ = new THREE.Group(); parent.add(g_); const mt = new THREE.MeshPhongMaterial({ color: cor, emissive: 0x1c0e00, shininess: 45, specular: 0x886622 });
   const pts = [[-.95, .65], [-.72, 1.38], [0, 1.66], [.76, 1.4], [.98, .7], [.66, .1], [.16, -.28], [0, -.66], [0, -1.0]].map(p => V3(p[0], p[1], 0));

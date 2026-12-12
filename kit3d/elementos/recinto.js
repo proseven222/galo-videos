@@ -31,8 +31,17 @@ function recinto(s, o = {}) {
     bloco(60, .55, 1.3, 0, 9.2, -3, 0xb7b9bc, 16, .2);
     for (let i = -5; i <= 5; i++) for (const y of [3.4, 6.4]) mesh(new THREE.CircleGeometry(.065, 14), lam(0x6c6f71), grupo, i * 3 + 1.5, y, -2.595, false);
   }
-  for (let i = 0; i < 170; i++) { const x = (r() - .5) * 26, z = -1.6 + r() * 14; if (Math.abs(x) < 2.6 && z < 3.2 && z > -1) continue;
-    const m = mesh(new THREE.DodecahedronGeometry(.05 + r() * r() * .3, 0), lam([0x8b7b6a, 0x6e6257, 0x9a9187][i % 3]), s, x, .04, z); m.rotation.set(r() * 3, r() * 3, r() * 3); m.scale.y = .6; }
-  for (let i = 0; i < 170; i++) { const x = (r() - .5) * 18, z = -1.7 + r() * 9; const m = mesh(CYL(.005, .009, .18 + r() * .45, 4), lam([0xa89058, 0x8a7040, 0xb9a36e][i % 3]), s, x, .02 + r() * .03, z, false); m.rotation.set(Math.PI / 2, 0, r() * 6.3); }
+  // seixos arredondados (irregulares, sem faces), folhas secas e palhas curvas
+  const seixos = _rt.seixos || (_rt.seixos = Array.from({ length: 6 }, (_, k) => { const geo = new THREE.SphereGeometry(1, 24, 16), p = geo.attributes.position, rr = R(900 + k * 17), a = rr() * 9, b = rr() * 9;
+    for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i), z = p.getZ(i), d = 1 + .2 * Math.sin(x * 2.3 + a) * Math.sin(z * 2.7 + b) + .12 * Math.sin(y * 4.1 + a + x * 3) + .05 * Math.sin(x * 9 + z * 7 + b); p.setXYZ(i, x * d, y * d * .62, z * d); } geo.computeVertexNormals(); return geo; }));
+  const pedra = [0x8b7b6a, 0x6e6257, 0x9a9187].map(c => lam(c));
+  for (let i = 0; i < 170; i++) { const x = (r() - .5) * 26, z = -1.6 + r() * 14, t = .04 + r() * r() * .24; if (Math.abs(x) < 2.6 && z < 3.2 && z > -1) continue;
+    const m = mesh(seixos[i % 6], pedra[i % 3], s, x, t * .2, z); m.scale.setScalar(t); m.rotation.y = r() * 6.3; }
+  const forma = _rt.folha || (_rt.folha = (() => { const f = new THREE.Shape(); f.moveTo(0, -.5); f.quadraticCurveTo(.34, -.2, .24, .18); f.quadraticCurveTo(.16, .38, 0, .52); f.quadraticCurveTo(-.16, .38, -.24, .18); f.quadraticCurveTo(-.34, -.2, 0, -.5); const g_ = new THREE.ShapeGeometry(f, 8), p = g_.attributes.position; for (let i = 0; i < p.count; i++) p.setZ(i, Math.abs(p.getX(i)) * .45 - p.getY(i) * p.getY(i) * .2); g_.computeVertexNormals(); return g_; })());
+  const secas = [0x8a5a2c, 0xa8762f, 0x6e4a2a, 0x9a8a3a, 0x7a3f24].map(c => new THREE.MeshLambertMaterial({ color: c, side: THREE.DoubleSide }));
+  for (let i = 0; i < 150; i++) { const x = (r() - .5) * 20, z = -1.7 + r() * 11, t = .14 + r() * .2; if (Math.abs(x) < 1.6 && z < 2 && z > -1) continue; const m = mesh(forma, secas[i % 5], s, x, .012 + r() * .02, z, false); m.scale.setScalar(t); m.rotation.set(-Math.PI / 2 + (r() - .5) * .4, (r() - .5) * .4, r() * 6.3); m.layers.set(1); }
+  const palhas = _rt.palhas || (_rt.palhas = Array.from({ length: 5 }, (_, k) => new THREE.TubeGeometry(new THREE.QuadraticBezierCurve3(V3(-.5, 0, 0), V3((k - 2) * .09, k % 2 ? .1 : .02, (k - 2) * .14), V3(.5, 0, .03 * k)), 10, .011, 4, false)));
+  const palha = [0xa89058, 0x8a7040, 0xb9a36e].map(c => lam(c));
+  for (let i = 0; i < 80; i++) { const x = (r() - .5) * 18, z = -1.7 + r() * 9; const m = mesh(palhas[i % 5], palha[i % 3], s, x, .022 + r() * .02, z, false); m.scale.setScalar(.2 + r() * .34); m.rotation.y = r() * 6.3; m.layers.set(1); }
   return { grupo, chao };
 }

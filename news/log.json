@@ -271,7 +271,8 @@
    "ponte": "QUANTO ENCOLHE, POR LITRO?",
    "tipo_fecho": "partilha",
    "proposta": "news/propostas/903.md",
-   "estado": "proposta"
+   "estado": "proposta",
+   "nota_09h20_12_12": "RTP (11/12 13:25) dá gasóleo -5 e gasolina -0,5 cênt.; antes de produzir, rever o guião («hoje» passa a «ontem») e a divergência de valores."
   },
   {
    "id": 904,
@@ -337,7 +338,7 @@
     "interesse": 3,
     "pesquisa": 2
    },
-   "google_trends": "não foi possível verificar (o pedido para abrir a página ficou sem resposta)",
+   "google_trends": "não estava nos 25 primeiros de 89 termos (lido a 12/12 cerca das 09:10, a pedido do João)",
    "fontes": [
     {
      "link": "https://www.noticiasaominuto.com/pais/3098460/habitacao-dia-de-luta-contra-vidas-esmagadas-pelos-precos-das-casas",
@@ -412,7 +413,7 @@
     "interesse": 2,
     "pesquisa": 2
    },
-   "google_trends": "não foi possível verificar (o pedido para abrir a página ficou sem resposta)",
+   "google_trends": "estava: «jogos santa casas euromilhões», 2 mil+ pesquisas (lido a 12/12 cerca das 09:10)",
    "fontes": [
     {
      "link": "https://executivedigest.sapo.pt/ciberataque-aos-jogos-santa-casa-expos-dados-de-pequena-fracao-de-apostadores/",
@@ -463,7 +464,7 @@
     "interesse": 2,
     "pesquisa": 2
    },
-   "google_trends": "não foi possível verificar (o pedido para abrir a página ficou sem resposta)",
+   "google_trends": "estava: «celtics - spurs», mil+ pesquisas (lido a 12/12 cerca das 09:10)",
    "fontes": [
     {
      "link": "https://executivedigest.sapo.pt/neemias-queta-ajuda-boston-celtics-a-conquistar-nba-cup/",

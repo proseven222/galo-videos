@@ -1,5 +1,5 @@
 // usa: pelo macaco peluche recinto memorial pessoas zoo
-// duracao: 30
+// duracao: 33.23
 // Notícia 911 — o adeus ao macaco Punch. CORTES e DUR vêm de tempos.js. Só desenha as cenas;
 // título, legendas, etiquetas, som e marca de água são postos por tools/edit.
 let shot = () => {};
@@ -139,7 +139,7 @@ function montar() {
     (t, u) => { const q = clamp(u / .9), k = q * q; cm.piscar(0); cm.olhar(.08, .28); cm.cabeca.rotation.set(-.3, .14, 0);
       cp.root.position.set(lerp(2.0, 1.55, k), lerp(7.0, 0, k), lerp(.2, 1.1, k)); cp.root.rotation.set(lerp(.5, 0, k), lerp(-1.4, -.3, k), lerp(5.6, .28, k)); const amassa = u > .9 ? Math.sin((u - .9) / .1 * Math.PI) * .14 : 0; cp.root.scale.set(.66 * (1 + amassa), .66 * (1 - amassa), .66 * (1 + amassa));
       riscos.forEach((m, i) => { const d_ = m.userData; m.position.set(cp.root.position.x + d_.x * .75, cp.root.position.y + .9 + d_.y * .8, cp.root.position.z + d_.z - 1); m.scale.y = d_.l; m.material.opacity = 0; });
-      rasto.forEach((sp_, i) => { const k2 = Math.max(0, k - .022 * (i + 1)); sp_.position.set(lerp(2.0, 1.55, k2) + .5 * Math.sin(i * 2.4), lerp(7.0, 0, k2) + 1.9 + .3 * Math.cos(i * 1.7), lerp(.2, 1.1, k2) - .4); sp_.material.opacity = (1 - i / 26) * (1 - q * q) * .9; }); poC(t, 1); cam3(mix3([-.9, 1.9, 19], [-.4, 2.6, 17], u), mix3([.45, 5.4, .5], [.3, 4.0, .6], u), 34, lerp(-.11, -.05, u)); renderPelo(C, { foco: 16.5, dof: 5 }); },
+      rasto.forEach((sp_, i) => { const k2 = Math.max(0, k - .022 * (i + 1)); sp_.position.set(lerp(2.0, 1.55, k2) + .5 * Math.sin(i * 2.4), lerp(7.0, 0, k2) + 1.9 + .3 * Math.cos(i * 1.7), lerp(.2, 1.1, k2) - .4); sp_.material.opacity = (1 - i / 26) * (1 - q * q) * .9; }); poC(t, 1); cam3(mix3([-.9, 1.9, 19], [-.4, 2.6, 17], u), mix3([.45, 5.4, .5], [.3, 2.3, .6], u), 34, lerp(-.11, -.05, u)); renderPelo(C, { foco: 16.5, dof: 5 }); },
     // 2B: a dormir enroscados (órbita)
     (t, u) => { poD(t, 1); const an = lerp(-.42, .2, eIO(u)), r_ = lerp(18.5, 15.8, u); d.m.root.position.y = .025 * Math.sin(t * 2.2); d.p.root.scale.setScalar(.72 * (1 + .008 * Math.sin(t * 2.2)));
       cam3([.4 + Math.sin(an) * r_, lerp(4.6, 3.7, u), .8 + Math.cos(an) * r_], [.35, 2.4, .7], 27, .03); renderPelo(D, { foco: r_ - .5, dof: 8, vig: .5 }); },
@@ -161,7 +161,7 @@ function montar() {
       cam3(mix3([1.3, 4.6, 21.5], [1.1, 3.6, 19], eIO(u)), [1.05, 2.0, .6], 30, .04); renderPelo(F, { foco: 15.5, dof: 6, vig: .55 }); },
     // 4B: a lupa mostra o suspeito (desenho)
     (t, u) => { const k = eOut(u * 1.6); lp.visible = true; poF(t, .5); fm.olhar(.12, -.05);
-      lp.position.set(lerp(6, 1.25, k), lerp(.2, 2.05, k) + .06 * Math.sin(t * 3), 5.5); lp.rotation.set(0, lerp(-.7, -.1, k), lerp(.5, .02, k)); lp.scale.setScalar(.98);
+      lp.position.set(lerp(6, 1.3, k), lerp(.2, 2.05, k) + .06 * Math.sin(t * 3), 5.5); lp.rotation.set(0, lerp(-.7, -.1, k), lerp(.5, .02, k)); lp.scale.setScalar(.86);
       cam3(mix3([.3, 3.6, 16], [.25, 3.4, 15.2], u), [.3, 2.35, .8], 30); renderPelo(F, { foco: 10.5, dof: 5, vig: .55 }); },
     // 5A: folha do calendário cai: 11 de dezembro
     (t, u) => { const k = eOut(u * 1.5); rel.visible = false; qm.visible = false; qh.material.opacity = .2; qh.position.set(0, 3, -1); poG(t, .7);
@@ -169,7 +169,7 @@ function montar() {
       f10.position.set(lerp(0, 1.8, k), lerp(3.55, -3.2, k), lerp(2.05, 4.4, k)); f10.visible = k < .995; f10.rotation.set(lerp(-.08, -.75, k), lerp(-.18, .12, k), lerp(0, -.55, k)); f10.scale.setScalar(.95); f10.enrola(.25 + k);
       cam3(mix3([-.4, 3.4, 15], [0, 3.2, 13.2], u), [0, 2.75, 1.4], 28, -.03); renderPelo(G, { foco: 11.8, dof: 10, vig: .5 }); },
     // 5B: causa por confirmar
-    (t, u) => { const k = eOut(u * 2); f10.visible = f11.visible = false; rel.visible = true; rel.position.set(lerp(-2.2, -.92, eOut(u * 3)), 2.98, 1.3); rel.rotation.set(-.06, .26 - .1 * u, .09 + .02 * Math.sin(t * 2.4)); rel.scale.setScalar(.9);
+    (t, u) => { const k = eOut(u * 2); f10.visible = f11.visible = false; rel.visible = true; rel.position.set(lerp(-1.5, -.92, eOut(u * 3)), 2.98, 1.3); rel.rotation.set(-.06, .26 - .1 * u, .09 + .02 * Math.sin(t * 2.4)); rel.scale.setScalar(.9);
       qm.visible = true; qm.position.set(.86, 2.75 + .05 * Math.sin(t * 3), 1.8); qm.rotation.set(0, lerp(-3.4, 0, k) + .28 * Math.sin(t * 1.7), .06 * Math.sin(t * 2)); qm.scale.setScalar(.3 * k + .13);
       qh.position.set(.8, 2.9, .4); qh.material.opacity = .28; poG(t, 1);
       cam3(mix3([0, 3.0, 14.5], [0, 3.0, 13], u), [0, 2.75, 1.2], 30, .02); renderPelo(G, { foco: 11.5, dof: 10, vig: .55 }); },
@@ -186,10 +186,14 @@ function montar() {
     // 7B: o memorial: flores, maçãs, bananas e velas diante da fotografia
     (t, u) => { const k = eIO(u * 1.1); vida(t, false); Mm.visible = true; velas.forEach(v => v.visible = true); poI(t, .8);
       cam3(mix3([.4, 2.4, 20.3], [.4, 5.0, 22.6], k), mix3([.4, 1.2, 9.3], [.4, 1.05, 9.3], k), 32); renderPelo(I, { foco: lerp(10.8, 13.4, k), dof: 6, vig: .34 }); },
-    // 8: de volta ao abraço do início, agora como memória
-    (t, u) => { const k = eIO(u); a.m.root.scale.setScalar(1); a.m.piscar(u < .5 ? Math.sin(clamp((u - .25) / .2) * Math.PI) : 0); a.m.olhar(.02, 0); poA(t, 1);
-      halo[0].material.opacity = .75 * (1 - eIO((u - .7) / .3)); halo[1].material.opacity = .5 * (1 - eIO((u - .7) / .3)); la.key.color.setRGB(1, lerp(.82, .933, u > .8 ? (u - .8) * 5 : 0), lerp(.55, .84, u > .8 ? (u - .8) * 5 : 0));
-      cam3(mix3([-.9, 3.9, 16.5], [1.7, 3.35, 18], k), [.4, 2.45, .8], 26, lerp(-.04, .09, k)); renderPelo(A, { foco: 15, dof: 8 }); la.key.color.setHex(0xffeed6); }
+    // 8A: de volta ao abraço, agora como memória
+    (t, u) => { const k = eOut(u); a.m.root.scale.setScalar(1); a.m.piscar(u > .35 && u < .62 ? Math.sin((u - .35) / .27 * Math.PI) : 0); a.m.olhar(.02, 0); poA(t, 1);
+      halo[0].material.opacity = .75; halo[1].material.opacity = .5; la.key.color.setRGB(1, .82, .55);
+      cam3(mix3([-1.5, 4.5, 14.2], [-.9, 4.2, 13.4], k), [.4, 2.95, .8], 26, lerp(-.06, -.04, k)); renderPelo(A, { foco: 13.2, dof: 8 }); la.key.color.setHex(0xffeed6); },
+    // 8B: a memória desvanece e a câmara acaba no enquadramento do segundo zero (loop)
+    (t, u) => { const k = eIO(u * 1.04); a.m.root.scale.setScalar(1); a.m.piscar(0); a.m.olhar(.02, 0); poA(t, lerp(1, .45, k));
+      halo[0].material.opacity = .75 * (1 - k); halo[1].material.opacity = .5 * (1 - k); la.key.color.setRGB(1, lerp(.82, .933, k), lerp(.55, .84, k));
+      cam3(mix3([-.9, 3.9, 16.5], [1.7, 3.35, 18], k), mix3([.4, 2.5, .8], [.42, 2.45, .8], k), 26, lerp(-.04, .09, k)); renderPelo(A, { foco: lerp(15, 14.5, k), dof: lerp(8, 9, k) }); la.key.color.setHex(0xffeed6); }
   ];
   shot = t => { let i = CORTES.length - 1; while (i > 0 && t < CORTES[i] - 1e-6) i--; const t0 = CORTES[i], t1 = i + 1 < CORTES.length ? CORTES[i + 1] : DUR; PLANOS[i](t, clamp((t - t0) / (t1 - t0))); };
 }

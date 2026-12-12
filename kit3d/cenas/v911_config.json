@@ -9,34 +9,52 @@
  },
  "tags": [
   {
-   "at": 5.75,
+   "at": {
+    "word": "orangotango"
+   },
    "text": "O COLO\nDELE",
-   "dur": 1.2
+   "dur": 1.5,
+   "kind": "d"
   },
   {
-   "at": 7.2,
+   "at": {
+    "word": "fevereiro"
+   },
    "text": "FEVEREIRO\n2026",
-   "dur": 2.4
+   "dur": 2.4,
+   "kind": "p"
   },
   {
-   "at": 11.2,
+   "at": {
+    "word": "suspeita-se"
+   },
    "text": "SUSPEITA:\nPARASITA INTESTINAL",
-   "dur": 3.0
+   "dur": 2.4,
+   "kind": "d"
   },
   {
-   "at": 16.9,
+   "at": {
+    "word": "causa"
+   },
    "text": "CAUSA POR\nCONFIRMAR",
-   "dur": 1.8
+   "dur": 2.2,
+   "kind": "d"
   },
   {
-   "at": 20.7,
+   "at": {
+    "word": "lado"
+   },
    "text": "AO LADO\nDELE",
-   "dur": 2.0
+   "dur": 1.3,
+   "kind": "d"
   },
   {
-   "at": 23.0,
+   "at": {
+    "word": "fila"
+   },
    "text": "FILA\nNO ZOO",
-   "dur": 1.9
+   "dur": 1.13,
+   "kind": "d"
   }
  ],
  "keywords": [
@@ -53,5 +71,40 @@
   "parasita"
  ],
  "punch_gap": 2.0,
- "loop_end": true
+ "loop_end": true,
+ "music": "mystic",
+ "drums": [],
+ "sfx": [
+  {
+   "at": 5.97,
+   "kind": "pop",
+   "gain": 0.5
+  },
+  {
+   "at": 8.18,
+   "kind": "chime",
+   "gain": 0.55
+  },
+  {
+   "at": 20.88,
+   "kind": "belllo",
+   "gain": 0.35
+  }
+ ],
+ "loops": [
+  {
+   "kind": "clocktick",
+   "from": 11.3,
+   "to": 13.2,
+   "every": 0.5,
+   "gain": 0.22
+  },
+  {
+   "kind": "step",
+   "from": 24.95,
+   "to": 27.5,
+   "every": 0.55,
+   "gain": 0.22
+  }
+ ]
 }

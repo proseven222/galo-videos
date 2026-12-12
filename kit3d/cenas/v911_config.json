@@ -1,0 +1,57 @@
+{
+ "hook": [
+  "O ADEUS AO",
+  "MACACO PUNCH"
+ ],
+ "abertura": 2,
+ "bridge": {
+  "text": "E O PELUCHE,\nONDE FICOU?"
+ },
+ "tags": [
+  {
+   "at": 5.75,
+   "text": "O COLO\nDELE",
+   "dur": 1.2
+  },
+  {
+   "at": 7.2,
+   "text": "FEVEREIRO\n2026",
+   "dur": 2.4
+  },
+  {
+   "at": 11.2,
+   "text": "SUSPEITA:\nPARASITA INTESTINAL",
+   "dur": 3.0
+  },
+  {
+   "at": 16.9,
+   "text": "CAUSA POR\nCONFIRMAR",
+   "dur": 1.8
+  },
+  {
+   "at": 20.7,
+   "text": "AO LADO\nDELE",
+   "dur": 2.0
+  },
+  {
+   "at": 23.0,
+   "text": "FILA\nNO ZOO",
+   "dur": 1.9
+  }
+ ],
+ "keywords": [
+  "abandonou",
+  "peluche",
+  "fevereiro",
+  "parasita",
+  "causa",
+  "fila"
+ ],
+ "alert_words": [
+  "morreu",
+  "abandonou",
+  "parasita"
+ ],
+ "punch_gap": 2.0,
+ "loop_end": true
+}

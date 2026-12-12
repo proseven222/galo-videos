@@ -32,6 +32,11 @@ Ler o catálogo abaixo. Se o elemento já existe, usar; se quase serve, acrescen
 | Fogueira | `elementos/fogueira.js` (`fogueira`, usa chamas) | fogueira com lenha | v29 |
 | Mesa de pedra | `elementos/mesa.js` (`mesaPedra`) | mesa redonda com toalha | v29 |
 | Arco de flores e pétalas | `elementos/casamento.js` (`arcoFlores`, `petalas`) | casamentos, festas | v29 |
+| Pelo fio a fio, malhas lisas (SDF), olhos brilhantes, render com desfoque | `elementos/pelo.js` (`malhaSDF`, `fios`, `olhoMat`, `renderPelo`) | base para animais e peluches; contornos a tinta não passam por cima do pelo | v911 |
+| Macaco-japonês bebé (e adulto) | `elementos/macaco.js` (`macaco`, usa pelo) | poses sentado, abraço, enrolado, alcançar, quadrúpede; pisca, olha, fica triste | v911 |
+| Orangotango de peluche (desenho original) | `elementos/peluche.js` (`peluche`, usa pelo) | focinho e pés de feltro, coração cosido | v911 |
+| Recinto de zoo e luzes de estúdio | `elementos/recinto.js` (`recinto`, `luzes`, `tela`) | muro de betão, terra, pedras e palhas à escala do macaco | v911 |
+| Adereços de notícia | `elementos/memorial.js` (usa pelo, recinto) | coração 3D, flor, maçã, banana, manta, mão humana, telemóvel, globo com arcos, lupa com protozoário, calendário, interrogação | v911 |
 
 **Cada elemento novo:** um ficheiro em `elementos/` (1.ª linha a explicar a função) e uma linha nesta tabela, no mesmo commit do vídeo.
 

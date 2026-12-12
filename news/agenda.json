@@ -2,15 +2,6 @@
  "items": [
   {
    "data": "2026-12-12",
-   "hora_provavel": "15h",
-   "tema": "Manifestações pela habitação em 18 cidades: adesão, incidentes, resposta do Governo",
-   "termo": "manifestação habitação",
-   "verificar": "15:40 de 12/12",
-   "fonte": "https://www.noticiasaominuto.com/pais/3098460/habitacao-dia-de-luta-contra-vidas-esmagadas-pelos-precos-das-casas",
-   "nota": "Ver proposta 905. Se houver feridos ou detenções, o tema passa a sensível."
-  },
-  {
-   "data": "2026-12-12",
    "hora_provavel": "noite (jogo às 20:30)",
    "tema": "Liga, 14.ª jornada: Sporting-Gil Vicente",
    "termo": "Sporting Gil Vicente",
@@ -20,12 +11,30 @@
   },
   {
    "data": "2026-12-12",
-   "hora_provavel": "dia",
-   "tema": "Jogos Santa Casa: novidades sobre o ciberataque (número de afetados, dados, autoridades)",
+   "hora_provavel": "fim do dia",
+   "tema": "Balanço das manifestações pela habitação (adesão, incidentes, resposta do Governo)",
+   "termo": "manifestação habitação",
+   "verificar": "22:40 de 12/12",
+   "fonte": "https://eco.sapo.pt/2026/12/12/dia-de-luta-pelos-precos-das-casas-regressa-as-ruas/",
+   "nota": "A proposta 905 ficou ultrapassada. Feridos ou detenções tornam o tema sensível."
+  },
+  {
+   "data": "2026-12-12",
+   "hora_provavel": "noite",
+   "tema": "Jogos Santa Casa: confirmar o aviso para mudar a palavra-passe",
    "termo": "Jogos Santa Casa",
-   "verificar": "15:40 de 12/12",
-   "fonte": "https://executivedigest.sapo.pt/ciberataque-aos-jogos-santa-casa-expos-dados-de-pequena-fracao-de-apostadores/",
-   "nota": "Ver proposta 906."
+   "verificar": "22:40 de 12/12",
+   "fonte": "https://observador.pt/2026/12/12/ciberataque-aos-jogos-santa-casa-expos-dados-de-pequena-fracao-de-apostadores/",
+   "nota": "Ver proposta 906; falta uma página legível com o aviso."
+  },
+  {
+   "data": "2026-12-12",
+   "hora_provavel": "noite e dia 13",
+   "tema": "Avioneta na Galiza: ocupantes e recuperação do aparelho (pelo menos 24 h)",
+   "termo": "avioneta Galiza",
+   "verificar": "22:40 de 12/12 e 07:40 de 13/12",
+   "fonte": "https://www.diariocoimbra.pt/2026/12/12/nortavia-aeronave-encontra-se-aparentemente-quase-intacta/",
+   "nota": "Ver proposta 908. Sensível."
   },
   {
    "data": "2026-12-13",
@@ -35,6 +44,24 @@
    "verificar": "15:40 de 13/12",
    "fonte": "https://starwalk.space/pt/news/geminid-meteor-shower",
    "nota": "Confirmar com segunda fonte e com a previsão de nuvens do IPMA."
+  },
+  {
+   "data": "2026-12-13",
+   "hora_provavel": "10h",
+   "tema": "Venda de bilhetes para Jennifer Lopez em Lisboa (30/6/2027): esgotou? preços oficiais",
+   "termo": "Jennifer Lopez bilhetes",
+   "verificar": "15:40 de 13/12",
+   "fonte": "https://infocul.pt/jennifer-lopez-em-portugal-em-2027-concerto-anunciado-para-o-estadio-jose-alvalade/",
+   "nota": "Ver proposta 909."
+  },
+  {
+   "data": "2026-12-13",
+   "hora_provavel": "dia",
+   "tema": "Europeu de corta-mato em Belgrado (seleção portuguesa)",
+   "termo": "europeu corta-mato",
+   "verificar": "15:40 de 13/12",
+   "fonte": "https://fpatletismo.pt/atletismo/geral/2026/12/portugal-parte-para-belgrado-com-36-atletas-e-ambicao-no-europeu-de-corta-mato/",
+   "nota": "Visto só em resultado de pesquisa; confirmar a data. Só vídeo com medalha."
   },
   {
    "data": "2026-12-14",

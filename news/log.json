@@ -1,5 +1,5 @@
 {
- "ultima_execucao": "2026-12-12T07:40:00Z",
+ "ultima_execucao": "2026-12-12T15:40:00Z",
  "items": [
   {
    "id": 901,
@@ -53,6 +53,12 @@
      "partilhas": 0,
      "tempo_medio_s": 7.27,
      "tempo_medio_sobre_duracao": 0.204
+    },
+    {
+     "tipo": "tentativa de leitura com 24 h (não conta)",
+     "lida_em": "2026-12-12T15:45:00Z",
+     "metricsUpdatedAt": "2026-12-11T20:47:51Z",
+     "nota": "o Buffer não atualiza desde 8 h depois da publicação (243 visualizações, 1 gosto, 0 comentários, 0 partilhas, 7,27 s); ler de novo na próxima execução"
     }
    ],
    "teste": true,
@@ -271,8 +277,9 @@
    "ponte": "QUANTO ENCOLHE, POR LITRO?",
    "tipo_fecho": "partilha",
    "proposta": "news/propostas/903.md",
-   "estado": "proposta",
-   "nota_09h20_12_12": "RTP (11/12 13:25) dá gasóleo -5 e gasolina -0,5 cênt.; antes de produzir, rever o guião («hoje» passa a «ontem») e a divergência de valores."
+   "estado": "expirada",
+   "nota_09h20_12_12": "RTP (11/12 13:25) dá gasóleo -5 e gasolina -0,5 cênt.; antes de produzir, rever o guião («hoje» passa a «ontem») e a divergência de valores.",
+   "expirada_em": "2026-12-12T15:40:00Z"
   },
   {
    "id": 904,
@@ -315,7 +322,8 @@
    "ponte": "E A GREVE DE ANTES DO NATAL?",
    "tipo_fecho": "partilha",
    "proposta": "news/propostas/904.md",
-   "estado": "proposta"
+   "estado": "expirada",
+   "expirada_em": "2026-12-12T15:40:00Z"
   },
   {
    "id": 905,
@@ -390,7 +398,8 @@
    "ponte": "A LEI DAS RENDAS / JÁ ESTÁ EM VIGOR?",
    "tipo_fecho": "partilha",
    "proposta": "news/propostas/905.md",
-   "estado": "proposta"
+   "estado": "proposta",
+   "nota_15h40": "Ultrapassada: a manifestação começou às 15:00; não produzir com o guião atual («hoje às 15h»). Fazer balanço às 22:40 se houver facto novo."
   },
   {
    "id": 906,
@@ -441,7 +450,8 @@
    "ponte": "E AS APOSTAS / ESTÃO SEGURAS?",
    "tipo_fecho": "sóbrio",
    "proposta": "news/propostas/906.md",
-   "estado": "proposta"
+   "estado": "proposta",
+   "nota_15h40": "Vários títulos (RR, JN, Diário do Distrito) dizem que a Santa Casa aconselha mudar a palavra-passe e desconfiar de pedidos de IBAN; as páginas não puderam ser abertas, por isso não está verificado. Rever antes de produzir."
   },
   {
    "id": 907,
@@ -510,6 +520,189 @@
    "ponte": "QUANTO VALE / ESTE TÍTULO?",
    "tipo_fecho": "escolha",
    "proposta": "news/propostas/907.md",
+   "estado": "proposta"
+  },
+  {
+   "id": 908,
+   "data": "2026-12-12",
+   "hora_inicio": "15:40",
+   "chave": "avioneta-galiza-oia-2026-12-12",
+   "tema": "Localizada no mar da Galiza a avioneta que levava três portugueses",
+   "factos_chave": [
+    "avioneta localizada a 12/12 cerca das 11:00 (Guarda Civil)",
+    "ocupantes sem localização confirmada (Nortávia)",
+    "cerca de 70 m de profundidade",
+    "aparelho aparentemente quase intacto (preliminar)"
+   ],
+   "categoria": "Sociedade, consumo e alertas",
+   "gatilho": "Reviravolta: aparelho localizado ao fim de seis dias (passa por margem)",
+   "pontuacao": {
+    "total": 10,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "estava: «avioneta galiza», 2 mil+ pesquisas, há 2 horas (lido às ~15:45; a página não mostra data, mas os temas são os de hoje)",
+   "fontes": [
+    {
+     "link": "https://www.dn.pt/sociedade/aeronave-com-trs-portugueses-a-bordo-localizada-no-fundo-do-mar-na-galiza",
+     "lido": "2026-12-12, entre 15:42 e 15:53 (Lisboa)",
+     "frase": "foi localizada este sábado, 12 de dezembro, cerca das 12:00 locais (11:00 em Lisboa), anunciou a Guarda Civil espanhola.",
+     "nota": "DN/Lusa 13:05; também «encontrava-se a cerca de 70 metros de profundidade», «descolou do aeródromo da Maia às 10:33 de 6 de dezembro» e «caiu no domingo ao largo da costa do município de Oia»"
+    },
+    {
+     "link": "https://executivedigest.sapo.pt/localizada-aeronave-que-caiu-ao-largo-da-galiza-com-tres-portugueses-a-bordo/",
+     "lido": "2026-12-12, entre 15:42 e 15:53 (Lisboa)",
+     "frase": "A operação concentra-se agora na retirada da aeronave do fundo do mar.",
+     "nota": "Lusa 12:22; conta como a mesma origem que o DN"
+    },
+    {
+     "link": "https://www.diariocoimbra.pt/2026/12/12/nortavia-aeronave-encontra-se-aparentemente-quase-intacta/",
+     "lido": "2026-12-12, entre 15:42 e 15:53 (Lisboa)",
+     "frase": "a aeronave encontra-se aparentemente quase intacta, ainda que não haja confirmação da localização dos seus ocupantes",
+     "nota": "comunicado da Nortávia (operadora), 14:16; estima pelo menos 24 horas para recuperar o aparelho e profundidade não superior a 80 m"
+    },
+    {
+     "link": "https://observador.pt/2026/12/12/avioneta-que-caiu-ao-largo-da-galiza-e-onde-seguiam-tres-jovens-portugueses-tera-sido-encontrada/",
+     "lido": "2026-12-12, entre 15:42 e 15:53 (Lisboa)",
+     "frase": "terá sido encontrada a 3,6 quilómetros da costa da Galiza e a uma profundidade de 60 a 70 metros.",
+     "nota": "texto próprio 11:56, a citar o CM"
+    }
+   ],
+   "sensivel": true,
+   "motivo_classificacao": "acidente com possíveis vítimas mortais",
+   "anti_repeticao": "nada no registo nem no Buffer (últimos 7 dias)",
+   "titulo_ecra": "AVIONETA NA GALIZA / LOCALIZADA",
+   "ponte": "EM QUE ESTADO / ESTÁ O APARELHO?",
+   "tipo_fecho": "sóbrio",
+   "proposta": "news/propostas/908.md",
+   "estado": "proposta"
+  },
+  {
+   "id": 909,
+   "data": "2026-12-12",
+   "hora_inicio": "15:40",
+   "chave": "jennifer-lopez-lisboa-2027",
+   "tema": "Jennifer Lopez em Lisboa a 30 de junho de 2027; bilhetes à venda dia 13",
+   "factos_chave": [
+    "concerto 30/6/2027, Estádio José Alvalade",
+    "bilhetes à venda 13/12 às 10h",
+    "preço a partir de cerca de 95-100 €",
+    "Lisboa não estava no plano inicial"
+   ],
+   "categoria": "Cultura pop, música e redes",
+   "gatilho": "Utilidade nas próximas 48 horas (bilhetes dia 13 às 10h) e efeito café (vale o preço?)",
+   "pontuacao": {
+    "total": 9,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 2,
+    "pesquisa": 2
+   },
+   "google_trends": "estava: «jennifer lopez», 2 mil+ pesquisas, há 5 horas, com «jennifer lopez portugal»",
+   "fontes": [
+    {
+     "link": "https://www.abola.pt/noticias/jennifer-lopez-anuncia-concerto-em-alvalade-2026121211313764353",
+     "lido": "2026-12-12, entre 15:42 e 15:53 (Lisboa)",
+     "frase": "com valores a oscilar entre os 95 e os 140 euros",
+     "nota": "redação própria, 11:31; data 30/6/2027, venda «já a partir das 10h00 deste domingo», «não constava inicialmente nos planos», atuou «em outubro de 2012, no Pavilhão Atlântico»"
+    },
+    {
+     "link": "https://www.cmjornal.pt/cultura/detalhe/e-fa-de-jennifer-lopez-artista-vai-atuar-em-portugal-no-proximo-ano",
+     "lido": "2026-12-12, entre 15:42 e 15:53 (Lisboa)",
+     "frase": "custam entre 95 e 140 euros, segundo o site da Ticketline.",
+     "nota": "Sábado/CM, 11:23; também «Inicialmente não estava previsto que passasse pelo nosso país»"
+    },
+    {
+     "link": "https://www.nit.pt/cultura/musica/jennifer-lopez-vai-dar-concerto-historico-em-alvalade-no-proximo-verao",
+     "lido": "2026-12-12, entre 15:42 e 15:53 (Lisboa)",
+     "frase": "marcado para 30 de junho, no Estádio José Alvalade, em Lisboa.",
+     "nota": "texto próprio, 10:29; venda «este domingo, pelas 10 horas»; «Lisboa parecia ter ficado de fora»"
+    },
+    {
+     "link": "https://infocul.pt/jennifer-lopez-em-portugal-em-2027-concerto-anunciado-para-o-estadio-jose-alvalade/",
+     "lido": "2026-12-12, entre 15:42 e 15:53 (Lisboa)",
+     "frase": "estarão disponíveis a partir das 10h00 deste domingo, 13 de dezembro",
+     "nota": "cita a promotora Everything Is New; avisa contra revenda"
+    },
+    {
+     "link": "https://selfie.iol.pt/famosos/j-lo/o-que-todos-querem-saber-nem-imagina-quanto-vai-ter-de-pagar-para-ver-jennifer-lopez-em-lisboa/20261212/6b1d3b6d0cf2c0fc744b987c",
+     "lido": "2026-12-12, entre 15:42 e 15:53 (Lisboa)",
+     "frase": "os ingressos vão estar entre os 100 euros e os 150 euros (já com taxas).",
+     "nota": "12:17, pela Ticketline; «15 anos depois do concerto no MEO Arena»"
+    }
+   ],
+   "sensivel": false,
+   "motivo_classificacao": "concerto",
+   "anti_repeticao": "nada no registo nem no Buffer (últimos 7 dias)",
+   "titulo_ecra": "JENNIFER LOPEZ / EM LISBOA",
+   "ponte": "QUANTO CUSTA / IR VER?",
+   "tipo_fecho": "escolha",
+   "proposta": "news/propostas/909.md",
+   "estado": "proposta"
+  },
+  {
+   "id": 910,
+   "data": "2026-12-12",
+   "hora_inicio": "15:40",
+   "chave": "girao-sporting-processo-2026-12-12",
+   "tema": "Ângelo Girão processa o Sporting e pede cerca de 935 mil euros",
+   "factos_chave": [
+    "ação no Juízo do Trabalho de Lisboa (junho)",
+    "pede cerca de 935 mil euros",
+    "alega falsos recibos verdes",
+    "Sporting: procura obter mais do que livremente acordou"
+   ],
+   "categoria": "Futebol e desporto",
+   "gatilho": "Efeito café (recibos verdes no desporto; versão do atleta e do clube)",
+   "pontuacao": {
+    "total": 8,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 2,
+    "pesquisa": 1
+   },
+   "google_trends": "estava: «ângelo girão», 2 mil+ pesquisas, há 6 horas",
+   "fontes": [
+    {
+     "link": "https://www.abola.pt/noticias/angelo-girao-reclama-quase-um-milhao-de-euros-ao-sporting-2026121211151215091",
+     "lido": "2026-12-12, entre 15:42 e 15:53 (Lisboa)",
+     "frase": "entregue ao Juízo do Trabalho de Lisboa",
+     "nota": "redação própria, 11:15; «reclama 935 mil euros», «deu entrada já no passado mês de junho», «Estivemos anos com falsos recibos verdes» (a O Jogo)"
+    },
+    {
+     "link": "https://www.abola.pt/noticias/girao-procura-agora-obter-mais-do-que-livremente-acordou-com-o-sporting-2026121213403623743",
+     "lido": "2026-12-12, entre 15:42 e 15:53 (Lisboa)",
+     "frase": "O Sporting lamenta que o atleta procure agora obter mais do que livremente acordou.",
+     "nota": "resposta de fonte oficial do clube, 13:40; diz que cumpriu todas as obrigações contratuais"
+    },
+    {
+     "link": "https://diadejogo.pt/noticias/hoquei-girao-pede-935-mil-euros-ao-sporting-em-tribunal-2026-12-12",
+     "lido": "2026-12-12, entre 15:42 e 15:53 (Lisboa)",
+     "frase": "Entrada do processo: 22 de junho de 2026",
+     "nota": "redação própria, 11:51; 935.467,48 euros; pede o reconhecimento como contrato de trabalho"
+    },
+    {
+     "link": "https://observador.pt/2026/12/12/a-ligacao-de-11-anos-vai-acabar-em-tribunal-girao-processa-sporting-por-falsos-recibos-verdes-clube-diz-que-capitao-jogou-porque-quis/",
+     "lido": "2026-12-12, entre 15:42 e 15:53 (Lisboa)",
+     "frase": "interpôs uma ação no Juízo do Trabalho de Lisboa",
+     "nota": "texto próprio, 12:47; posição do clube também via O Jogo"
+    },
+    {
+     "link": "https://www.sporttv.pt/noticias/909188/angelo-girao-reclama-quase-1-milhao-de-euros-ao-sporting",
+     "lido": "2026-12-12, entre 15:42 e 15:53 (Lisboa)",
+     "frase": "reclama quase 1 milhão de euros de indemnização",
+     "nota": "13:10"
+    }
+   ],
+   "sensivel": true,
+   "motivo_classificacao": "ação em tribunal com alegações contra uma entidade identificável",
+   "anti_repeticao": "nada no registo nem no Buffer (últimos 7 dias)",
+   "titulo_ecra": "GIRÃO PROCESSA / O SPORTING",
+   "ponte": "O QUE DIZ / O SPORTING?",
+   "tipo_fecho": "sóbrio",
+   "proposta": "news/propostas/910.md",
    "estado": "proposta"
   }
  ]

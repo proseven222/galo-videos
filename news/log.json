@@ -1064,7 +1064,7 @@
    "titulo_ecra": "ARRANCAR TENDAS: / CERTO OU ERRADO?",
    "ponte": "DE QUE LADO ESTÁ O PAÍS?",
    "tipo_fecho": "sóbrio",
-   "estado": "produzido",
+   "estado": "agendado",
    "proposta": "news/propostas/915.md",
    "reavaliacao": {
     "lida_em": "2026-12-13T09:00:00Z",
@@ -1074,12 +1074,14 @@
    },
    "versao": "915C",
    "producao_iniciada": "2026-12-13T17:45:00+00:00",
-   "nota_estado": "vídeo 915 C pronto; à espera do OK do João para publicar (sugestão: 13/12 às 20:30)",
+   "nota_estado": "agendado pelo João para 13/12 às 20:30; antes de agendar não havia desmentido (fonte mais recente: 24 Notícias, 16:25)",
    "fecho": "escolha (FICAM ou SAEM) e partilha, por decisão do João",
    "comentario_fixar": "FICAM ou SAEM? E porquê? Responda com respeito, de um lado ou do outro. 👇",
    "duracao": 31.35,
    "caracteres": 430,
-   "ficheiro": "videos/noticias/galo_news_acampada_lisboa_v915.mp4"
+   "ficheiro": "videos/noticias/galo_news_acampada_lisboa_v915.mp4",
+   "post_id": "6b1ed93d5764005428903c28",
+   "agendado_para": "2026-12-13T20:30:00+00:00"
   },
   {
    "id": 916,

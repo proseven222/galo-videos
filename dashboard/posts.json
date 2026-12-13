@@ -260,7 +260,7 @@
    "video": 26,
    "date": "2026-12-12",
    "time": "18:00",
-   "status": "scheduled",
+   "status": "published",
    "title": "Curupira, o guardião da floresta (lenda do Brasil)",
    "tiktokTitle": "🌳 O ser que faz você andar em círculos",
    "hookStyle": "D · Ameaça (teste de estilo; abertura v2, sem contador)",
@@ -314,6 +314,21 @@
    "bufferPostId": "6b1d787de4127730e170c971",
    "duration": 56,
    "description": "🌙 Em Portugal, há mulheres presas em fontes e grutas.\n\nAs mouras encantadas: tesouros, pente de ouro e a noite de São João.\n\nVocê conhece alguma moura encantada da sua região? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#mouraencantada #lendasportuguesas #historia\n\n⚠️ Vídeo feito com IA."
+  },
+  {
+   "id": "v30",
+   "video": 30,
+   "date": "2026-12-16",
+   "time": "18:00",
+   "status": "scheduled",
+   "title": "Olivença, a cidade que Portugal reclama (1297)",
+   "tiktokTitle": "🇵🇹 A cidade que Portugal reclama",
+   "hookStyle": "C · Contradição (teste de estilo; abertura v2, sem contador)",
+   "hookText": "CIDADE NA ESPANHA, / PORTUGAL RECLAMA · QUEM MANDA LÁ, NA PRÁTICA?",
+   "videoUrl": "https://raw.githubusercontent.com/proseven222/galo-videos/main/videos/galo_olivenca_v30.mp4",
+   "bufferPostId": "6b1e76e974fb1334094749c7",
+   "duration": 51.9,
+   "description": "🇵🇹 Portugal ainda reclama uma cidade que está na Espanha.\n\nÉ Olivença. O Tratado de Alcanizes, de 1297, a deu a Portugal. Mais tarde passou a ser administrada pela Espanha, e Portugal mantém a reivindicação. Tema sensível: aqui, só os fatos.\n\nVocê conhecia essa história? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#olivenca #fronteira #historia\n\n⚠️ Vídeo feito com IA."
   }
  ]
 }

@@ -116,6 +116,35 @@ Só encontrei 3 vídeos que cumprem o critério 1 e nenhum cumpre o critério 2 
 - Erros técnicos: nenhum encontrado nesta execução.
 - Pendente, a medir (não é proposta): % aos 0:03 e tempo médio do v18 e v19 no TikTok Studio (capturas do João), país (% do Brasil) e se o v18 teve 2.ª vaga.
 
+### 2026-12-13 (domingo, auditoria semanal — só propostas; nada foi aplicado)
+**Fontes abertas a 13/12/2026 (~09:15–09:20 UTC), via Apify web-fetch** (o WebFetch simples pedia uma autorização que ninguém respondeu): YouTube (página embed e /about ou /shorts do canal para subscritores e views; feed RSS do canal para data, views e gostos); TikTok https://www.tiktok.com/embed/@ogalosabetudo (dados públicos do nosso canal); FYPNow https://fypnow.com/blog/history-tiktok-trends (ainda o relatório de outubro) e https://fypnow.com/trends/history (só tendências terminadas); Virlo (dezembro) e Ignix (novembro) sem tendências de história. Páginas de vídeos externos no TikTok sem números; Instagram Reels não consultado; nenhum qualificado em espanhol.
+
+**Vídeos externos (YouTube Shorts; views e subscritores na mesma plataforma; subscritores de hoje).** Guardados, partilhas e comentários: NÃO VERIFICADOS em todos. Nenhum cumpre gostos > 7 %. Todos cumprem o critério das 5× views/subscritores.
+| # | Vídeo | Canal (subscritores) | Data (UTC) | Views | Rácio | Gostos / views |
+|---|---|---|---|---|---|---|
+| 1 | https://www.youtube.com/shorts/h6_Bj9FHgkQ «The Most Hated Statues in Art History» | Ancient Treasures (9 370) | 02/12 | 1 051 049 | 112× | 8 055 (0,8 %) |
+| 2 | https://www.youtube.com/shorts/H-IkSSwMZ-w «Germany's WWII Air-Dropped Fuel Supply System!» | The Last Dispatch (5,83 K) | 06/12 | 563 996 | ~97× | não verificado |
+| 3 | https://www.youtube.com/shorts/0id07It3JrA «The Statue of Liberty Isn't Hollow…» | Beneath the Lens (10,7 K) | 05/12 | 132 808 | 12,4× | 7 208 (5,4 %) |
+| 4 | https://www.youtube.com/shorts/NzHNXZO3UjI «PUXARAM Uma CORDA... E Revelaram Uma OBRA ESCONDIDA» (PT-BR) | Fatos que Ninguém Conta (58,8 K) | ~03/12 (só terceiros) | 439 K | 7,5× | 4 768 (~1,1 %, só terceiros) |
+| 5 | https://www.youtube.com/shorts/LSJ7w4S1sLo «O LENDÁRIO teste de FORÇA de Benkei» (PT) | o mesmo | ~01/12 (só terceiros) | 690 K | 11,7× | 7 934 (~1,15 %, só terceiros) |
+
+Sinal de formato (ficção feita com IA, fora da lista por não serem histórias reais): «CCTV antiga» https://www.youtube.com/shorts/gt9aw9o0XXE e https://www.youtube.com/shorts/6O6TXFcCB3c, com milhões de views e gostos muito baixos.
+
+**Engenharia reversa (limite: não vi nenhum vídeo; INFERIDO de título e descrição).** 1: estátuas que o público esbofeteia há séculos apesar do aviso (ato físico estranho, depois o porquê). 2: parece uma bomba, é combustível (objeto enganador). 3: «o que há lá dentro» de um ícone conhecido. 4: puxa-se uma corda e o quadro abre (ação que revela). 5: prova de força lendária. Padrão: um objeto concreto que esconde ou desmente alguma coisa. Planos, cortes, legendas, SFX e fim/loop NÃO observados.
+
+**Canal — TikTok público, 13/12 09:17 UTC:** 157 seguidores, 502 gostos. Views: 912 (avioneta, ~10 h) 280; 911 (Punch) 242; v26 (~15 h) 254; **v25 (publicado 11/12 18:05 UTC, post 6b192fdbeb5b90a482046606) só 14 ao fim de ~39 h**; 902 500; 901 271; Tordesilhas refeito 403; bola de fogo curta 710; bola de fogo 6 385 (~41× seguidores); v24 522.
+**Buffer (métricas de 12/12 19:48 UTC):** v24 468 views, 36 gostos (7,7 %), 2 partilhas, 10,85 s de 49,9 s (22 %); v23 220, 25,5 % (melhor tempo médio ÷ duração); v22 502, 3 gostos, 12 %; v21 322, 15,6 %; v20 363, 21 % (e 57 % aos 0:03 no TikTok Studio, o melhor medido); v19 285, 10 %; v25 14 views, 2,4 s. Bola de fogo (notícia): 6 357 views, 2,7 % gostos, 28 comentários, 65 partilhas (1,0 %), 30,7 %.
+Leitura: v19–v24 tiveram 220–520 views contra 476–1 201 no v09–v18, apesar de retenção igual ou melhor; causa não separável. A queda começou antes das notícias (11/12).
+
+**Regras ativas — recomendação: MANTER as cinco.** Aplicadas todas em conjunto: o efeito individual não é separável. Há mais de 5 vídeos com 48 h, mas tema, abertura, título e hashtags mudaram ao mesmo tempo. R3: E nunca usado, F usado 1 vez (v22: 502 views, 3 gostos, 6,14 s, 12 %); se o João quiser vaga para uma regra nova, é a candidata a sair.
+
+**Propostas — aguardam análise com o João**
+1. **URGENTE (operacional, sem mexer em código): verificar o v25 no TikTok.** Mudaria: nada em ficheiros; o João abre o v25 na app/TikTok Studio e vê se há aviso (não elegível para o «Para ti», em análise, restrição ou direitos de autor) e, havendo, recorre; não apagar nem republicar antes. Porquê: 14 views em ~39 h (TikTok público e Buffer) contra ≥ 220 nos restantes da série. Prova: a anomalia é certa; a causa é desconhecida (hipótese não provada: foi o 4.º post do dia, 2 h depois do 902). Risco: nenhum em verificar. Teste: n.a. Recomendação: vale a pena, já.
+2. **Guiões 41+: escolher e abrir com um objeto que esconde ou desmente algo, revelado no ecrã até aos 3 s (clipes).** Mudaria: só ao escrever o rascunho 41+ (campo do clímax/1.º plano: objeto a 0,0 s, ação que revela até ~1,5–3 s); nenhuma regra nem código. Porquê: externos 1–4. Prova: fraca (4 vídeos não vistos, outra plataforma, gostos baixos). Risco: baixo; a revelação não pode dar o desfecho (3.1.3). Teste: primeiros 3 vídeos do lote 41+, a comparar % aos 0:03. Recomendação: vale a pena considerar; não é regra.
+- Edição e som: sem proposta (nenhuma prova nova; v31+ já tem clímax no 1.º plano, frase de partilha, escolha e loop — 3.1.5).
+- Erros técnicos: nenhum confirmado. O MP4 do v25 já saiu do repositório (limpeza), por isso não o revi.
+- Decisões pendentes (não são propostas desta auditoria): 3D vs tarefa diária ainda em 2D (v30, 13/12); `assets/v31_ia.png` não existe e o v31 produz-se a 14/12 (só desenhos); os guiões acabam no v40 (26/12).
+
 ## Experiências (uma linha por vídeo: o que se testa)
 - v11 (A Padeira de Aljubarrota, sai 27/11) — BRIEF fixo, decidido a 24/11 com base na auditoria (aplicar R1–R5 e ainda):
   - Gancho estilo A: título = a pergunta da narração ("UMA PADEIRA MATOU / 7 SOLDADOS COM UMA PÁ?"), selo "ALJUBARROTA · 1385", `alert_words`: matou, soldados, pá. Contador opcional 0→7 "SOLDADOS NO FORNO" só se ficar limpo.

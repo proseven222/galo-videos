@@ -1,5 +1,5 @@
 {
- "ultima_execucao": "2026-12-13T07:40:00Z",
+ "ultima_execucao": "2026-12-13T15:40:31Z",
  "items": [
   {
    "id": 901,
@@ -907,7 +907,7 @@
    "data": "2026-12-12",
    "hora_inicio": "22:40",
    "google_trends": "estava (lido às ~23:00 de 12/12): «gil vicente - sporting», 50 mil+, há 3 h",
-   "estado": "proposta",
+   "estado": "expirada",
    "chave": "sporting-gilvicente-2026-12-12",
    "tema": "Sporting goleia o Gil Vicente (4-0) com hat-trick de Zalazar",
    "factos_chave": [
@@ -961,7 +961,7 @@
    "data": "2026-12-12",
    "hora_inicio": "22:40",
    "google_trends": "não aparecia nas 25 linhas visíveis (lido às ~23:00 de 12/12)",
-   "estado": "proposta",
+   "estado": "expirada",
    "chave": "geminidas-2026-12-13",
    "tema": "Chuva de estrelas Gemínidas na noite de 13 para 14/12",
    "factos_chave": [
@@ -1113,6 +1113,192 @@
    "tipo_fecho": "escolha",
    "estado": "proposta",
    "proposta": "news/propostas/916.md"
+  },
+  {
+   "id": 917,
+   "data": "2026-12-13",
+   "hora_inicio": "15:40",
+   "chave": "combustiveis-anarec-2026-12-14",
+   "tema": "Preço do gasóleo amanhã: deverá descer cerca de 5 cêntimos, não 8; gasolina meio cêntimo",
+   "factos_chave": [
+    "Anarec prevê gasóleo -5 cênt./l e gasolina -0,5 a partir de 14/12",
+    "ACP previa -8 no gasóleo antes do ajuste do ISP",
+    "o Governo cortou o desconto no ISP a 11/12",
+    "50 l x 5 cênt. = 2,50 € (conta nossa)"
+   ],
+   "categoria": "Política, economia e bolso",
+   "gatilho": "Dor no bolso",
+   "pontuacao": {
+    "total": 9,
+    "conversa": 3,
+    "atualidade": 1,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar (só veio uma cópia antiga, de 26-27/10)",
+   "fontes": [
+    {
+     "link": "https://www.cmjornal.pt/economia/detalhe/precos-dos-combustiveis-descem-a-partir-de-segunda",
+     "lido": "2026-12-13, entre 15:42 e 15:54 (Lisboa)",
+     "frase": "O preço por litro de gasóleo deverá baixar cinco cêntimos e o da gasolina meio cêntimo",
+     "nota": "CM, 12/12 01:30, texto próprio (Anarec)"
+    },
+    {
+     "link": "https://eco.sapo.pt/2026/12/11/governo-corta-desconto-sobre-isp-do-gasoleo-e-gasolina-com-perspetiva-de-descida-dos-precos/",
+     "lido": "2026-12-13, entre 15:42 e 15:54 (Lisboa)",
+     "frase": "O Governo desceu o desconto sobre o ISP do gasóleo em 1,3 cêntimos e da gasolina em 0,33 cêntimos",
+     "nota": "ECO, 11/12, texto próprio (Anarec -5 e -0,5)"
+    },
+    {
+     "link": "https://novumcanal.pt/2026/12/governo-reduz-desconto-fiscal-e-limita-descida-dos-combustiveis-gasoleo-baixa-cinco-centimos-e-gasolina-meio-centimo/",
+     "lido": "2026-12-13, entre 15:42 e 15:54 (Lisboa)",
+     "frase": "vai limitar a descida a cinco cêntimos por litro no gasóleo",
+     "nota": "Novum Canal, 13/12 13:28"
+    },
+    {
+     "link": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2544/",
+     "lido": "2026-12-13, entre 15:42 e 15:54 (Lisboa)",
+     "frase": "Já o gasóleo deve descer cinco cêntimos, é o que dizem as previsões da ANAREC",
+     "nota": "Rádio Observador, 13/12 15:14, transcrição automática"
+    },
+    {
+     "link": "https://odigital.sapo.pt/combustiveis-gasoleo-gasolina-descida-precos-14-dezembro-2026/",
+     "lido": "2026-12-13, entre 15:42 e 15:54 (Lisboa)",
+     "frase": "De acordo com as estimativas do Automóvel Club de Portugal (ACP)",
+     "nota": "11/12 13:06: ACP, gasóleo -8 e gasolina -1,5"
+    }
+   ],
+   "sensivel": false,
+   "anti_repeticao": "Mesmo acontecimento do 901 (publicado) e do 903 (proposto, expirado). Facto novo: o número que publicámos (8 cêntimos) já não vale; a previsão do setor é de 5, e a gasolina de meio cêntimo (era 1,5).",
+   "titulo_ecra": "GASÓLEO AMANHÃ: / DESCE MENOS",
+   "ponte": "PORQUE DESCE / MENOS?",
+   "tipo_fecho": "partilha",
+   "estado": "proposta",
+   "proposta": "news/propostas/917.md"
+  },
+  {
+   "id": 918,
+   "data": "2026-12-13",
+   "hora_inicio": "15:40",
+   "chave": "benfica-duran-castigo-braga-2026-12-13",
+   "tema": "Benfica-Braga sem Durán: Marco Silva contesta o castigo",
+   "factos_chave": [
+    "Durán cumpre um jogo de suspensão e falha o Benfica-SC Braga de 14/12, 20:15, na Luz",
+    "expulso a 26/10 após o apito final, no jogo com o Santa Clara",
+    "não cumpriu logo por haver processo disciplinar",
+    "Marco Silva (13/12): vermelho injusto e completamente errado"
+   ],
+   "categoria": "Futebol e desporto",
+   "gatilho": "Efeito café (debate)",
+   "pontuacao": {
+    "total": 9,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 2,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar (só veio uma cópia antiga, de 26-27/10)",
+   "fontes": [
+    {
+     "link": "https://maisfutebol.iol.pt/benfica/liga/marco-silva-e-o-castigo-de-duran-estranho-dificil-e-complicado-de-entender",
+     "lido": "2026-12-13, entre 15:42 e 15:54 (Lisboa)",
+     "frase": "Em relação ao cartão vermelho, acho que a decisão é injusta e completamente errada.",
+     "nota": "13/12 13:00, texto próprio"
+    },
+    {
+     "link": "https://www.noticiasaominuto.com/desporto/3098788/do-estranho-castigo-a-duran-aos-maus-relvados-o-que-disse-marco-silva",
+     "lido": "2026-12-13, entre 15:42 e 15:54 (Lisboa)",
+     "frase": "Depois de ver tudo, é uma decisão completamente errada do árbitro.",
+     "nota": "13/12 14:01; jogo a 14/12, 20:15, na Luz"
+    },
+    {
+     "link": "https://www.abola.pt/noticias/benfica-e-oficial-duran-tem-de-cumprir-castigo-2026121120002959489",
+     "lido": "2026-12-13, entre 15:42 e 15:54 (Lisboa)",
+     "frase": "Durán foi expulso depois do fim do jogo do Benfica com o Santa Clara",
+     "nota": "11/12"
+    },
+    {
+     "link": "https://www.abola.pt/noticias/benfica-jhon-duran-faz-anos-um-dia-antes-de-cumprir-castigo-2026121310183614754",
+     "lido": "2026-12-13, entre 15:42 e 15:54 (Lisboa)",
+     "frase": "Durán não cumpriu o castigo no jogo seguinte",
+     "nota": "13/12: processo disciplinar"
+    },
+    {
+     "link": "https://observador.pt/2026/12/11/recurso-do-benfica-chumbado-duran-cumpre-jogo-de-suspensao-e-falha-rececao-ao-sporting-de-braga/",
+     "lido": "2026-12-13, entre 15:42 e 15:54 (Lisboa)",
+     "frase": "O Conselho de Disciplina da FPF manteve a suspensão de um jogo ao avançado colombiano",
+     "nota": "Lusa, 11/12"
+    }
+   ],
+   "sensivel": true,
+   "anti_repeticao": "Nada no registo nem no Buffer. Estava na agenda (só com facto novo): o facto novo são as declarações de hoje do treinador.",
+   "titulo_ecra": "BENFICA-BRAGA: / SEM DURÁN",
+   "ponte": "PORQUÊ / SÓ AGORA?",
+   "tipo_fecho": "sóbrio",
+   "estado": "proposta",
+   "proposta": "news/propostas/918.md"
+  },
+  {
+   "id": 919,
+   "data": "2026-12-13",
+   "hora_inicio": "15:40",
+   "chave": "santa-casa-palavra-passe-2026-12-13",
+   "tema": "Jogos Santa Casa: recomendação para mudar a palavra-passe depois do ciberataque",
+   "factos_chave": [
+    "ciberataque a 10/12 (Santa Casa)",
+    "dados de uma pequena fração dos apostadores expostos; apostas salvaguardadas",
+    "recomendação: mudar a palavra-passe e confirmar IBAN e contactos",
+    "não usar ligações recebidas"
+   ],
+   "categoria": "Sociedade, consumo e alertas",
+   "gatilho": "Utilidade nas próximas 48 horas",
+   "pontuacao": {
+    "total": 8,
+    "conversa": 3,
+    "atualidade": 1,
+    "interesse": 2,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar (só veio uma cópia antiga, de 26-27/10)",
+   "fontes": [
+    {
+     "link": "https://canoticias.pt/mudar-palavra-passe-santa-casa-alerta-phishing/",
+     "lido": "2026-12-13, entre 15:42 e 15:54 (Lisboa)",
+     "frase": "Mude a senha: altere a palavra-passe da conta no portal oficial, como medida preventiva.",
+     "nota": "13/12 11:00; diz que a recomendação chegou por e-mail"
+    },
+    {
+     "link": "https://magg.sapo.pt/atualidade/atualidade-nacional/artigos/tem-conta-nos-jogos-santa-casa-houve-um-ciberataque-que-comprometeu-dados-e-ha-procedimentos-a-adotar",
+     "lido": "2026-12-13, entre 15:42 e 15:54 (Lisboa)",
+     "frase": "todos os apostadores registados no portal dos Jogos Santa Casa foram notificados.",
+     "nota": "13/12 11:00; a lista de medidas vem do TechBit"
+    },
+    {
+     "link": "https://postal.pt/tech/jogos-santa-casa-cpc-questiona-seguranca-do-portal-apos-ciberataque/",
+     "lido": "2026-12-13, entre 15:42 e 15:54 (Lisboa)",
+     "frase": "recomenda a alteração da palavra-passe do portal assim que seja possível aceder à conta",
+     "nota": "12/12; é recomendação da associação Cidadãos pela Cibersegurança"
+    },
+    {
+     "link": "https://scml.pt/comunicacao/noticias/aviso-incidente-de-ciberseguranca/",
+     "lido": "2026-12-13, entre 15:42 e 15:54 (Lisboa)",
+     "frase": "No dia 10 de dezembro, o Portal dos Jogos Santa Casa foi alvo de um ciberataque",
+     "nota": "aviso oficial de 11/12; não fala de palavra-passe"
+    },
+    {
+     "link": "https://executivedigest.sapo.pt/ciberataque-aos-jogos-santa-casa-expos-dados-de-pequena-fracao-de-apostadores/",
+     "lido": "2026-12-13, entre 15:42 e 15:54 (Lisboa)",
+     "frase": "expôs dados pessoais de uma pequena fração do número de apostadores",
+     "nota": "Lusa, 12/12 (lida no radar das 07:40 de 12/12)"
+    }
+   ],
+   "sensivel": true,
+   "anti_repeticao": "Mesmo acontecimento da 906 (proposta a 12/12, expirada). Facto novo: há agora uma ação concreta para os apostadores (mudar a palavra-passe e confirmar o IBAN); a 906 dizia que nenhuma fonte o pedia. Estava na agenda para hoje.",
+   "titulo_ecra": "SANTA CASA: / MUDE A PALAVRA-PASSE",
+   "ponte": "E AS APOSTAS, / ESTÃO SEGURAS?",
+   "tipo_fecho": "sóbrio",
+   "estado": "proposta",
+   "proposta": "news/propostas/919.md"
   }
  ]
 }

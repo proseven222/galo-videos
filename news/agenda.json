@@ -3,20 +3,11 @@
   {
    "data": "2026-12-13",
    "hora_provavel": "dia",
-   "tema": "Jogos Santa Casa: confirmar o aviso para mudar a palavra-passe",
-   "termo": "Jogos Santa Casa",
-   "verificar": "15:40 de 13/12",
-   "fonte": "https://observador.pt/2026/12/12/ciberataque-aos-jogos-santa-casa-expos-dados-de-pequena-fracao-de-apostadores/",
-   "nota": "07:40: a mudança obrigatória da palavra-passe só foi lida num agregador em inglês (memesita.com); RR, JN, Diário Distrito e SAPO não abriram. Só vídeo com o aviso confirmado em 2 fontes ou na fonte oficial."
-  },
-  {
-   "data": "2026-12-13",
-   "hora_provavel": "dia",
    "tema": "Avioneta na Galiza: recuperação do aparelho e dos corpos",
    "termo": "avioneta Galiza",
-   "verificar": "15:40 de 13/12",
+   "verificar": "22:40 de 13/12",
    "fonte": "https://observador.pt/2026/12/12/recuperacao-dos-corpos-e-do-aviao-que-caiu-na-galiza-devera-comecar-domingo-revela-escola-de-aviacao/",
-   "nota": "Corpos encontrados a 12/12 (proposta 912). Sensível."
+   "nota": "Corpos encontrados a 12/12 (proposta 912). Sensível. 15:40: resgate em curso desde as ~11h (Lusa/Observador, 11:42); ainda sem retirada confirmada."
   },
   {
    "data": "2026-12-13",
@@ -29,30 +20,12 @@
   },
   {
    "data": "2026-12-13",
-   "hora_provavel": "10h",
-   "tema": "Venda de bilhetes para Jennifer Lopez em Lisboa (30/6/2027): esgotou? preços oficiais",
-   "termo": "Jennifer Lopez bilhetes",
-   "verificar": "15:40 de 13/12",
-   "fonte": "https://infocul.pt/jennifer-lopez-em-portugal-em-2027-concerto-anunciado-para-o-estadio-jose-alvalade/",
-   "nota": "Ver proposta 909."
-  },
-  {
-   "data": "2026-12-13",
-   "hora_provavel": "dia",
-   "tema": "Europeu de corta-mato em Belgrado (seleção portuguesa)",
-   "termo": "europeu corta-mato",
-   "verificar": "15:40 de 13/12",
-   "fonte": "https://fpatletismo.pt/atletismo/geral/2026/12/portugal-parte-para-belgrado-com-36-atletas-e-ambicao-no-europeu-de-corta-mato/",
-   "nota": "Visto só em resultado de pesquisa; confirmar a data. Só vídeo com medalha."
-  },
-  {
-   "data": "2026-12-13",
    "hora_provavel": "dia",
    "tema": "Acampada de Lisboa: reações da Câmara, PSP e Governo à retirada das tendas; feridos, detidos ou novo protesto",
    "termo": "acampada Lisboa",
-   "verificar": "15:40 de 13/12",
+   "verificar": "22:40 de 13/12",
    "fonte": "https://observador.pt/especiais/tres-horas-de-assembleia-que-terminaram-em-cinco-minutos-de-intervencao-policial-a-noite-em-que-a-acampada-tentou-voltar-a-lisboa/",
-   "nota": "Proposta 915."
+   "nota": "Proposta 915. 15:40: nada de novo lido à tarde."
   },
   {
    "data": "2026-12-13",
@@ -79,7 +52,7 @@
    "termo": "preço do gasóleo",
    "verificar": "07:40 de 14/12",
    "fonte": "https://cmjornal.pt/economia/detalhe/precisa-de-abastecer-combustiveis-voltam-a-descer-na-proxima-semana",
-   "nota": "A portaria de 11/12 (corte do desconto no ISP) entra em vigor hoje. Ver proposta 903; só vídeo novo se 903 não tiver sido feito e houver preços reais nos postos."
+   "nota": "A portaria de 11/12 (corte do desconto no ISP) entra em vigor hoje. Ver proposta 903; só vídeo novo se 903 não tiver sido feito e houver preços reais nos postos. 15:40 de 13/12: proposta 917 (-5 e -0,5, Anarec); confirmar preços reais nos postos."
   },
   {
    "data": "2026-12-14",
@@ -152,6 +125,15 @@
    "verificar": "15:40 de 14/12",
    "fonte": "https://eco.sapo.pt/2026/12/11/falha-de-seguranca-expoe-dados-pessoais-de-500-mil-passageiros-da-ryanair/",
    "nota": "Não confirmado."
+  },
+  {
+   "data": "2027-01-04",
+   "hora_provavel": "próximas semanas, dia por anunciar",
+   "tema": "Plano Nacional de Imigração (anunciado por Montenegro a 13/12)",
+   "termo": "plano de imigração",
+   "verificar": "15:40 de 4/1/2027, ou quando for apresentado",
+   "fonte": "https://executivedigest.sapo.pt/montenegro-avisa-que-estrangeiros-que-nao-cumpram-as-regras-serao-expulsos/",
+   "nota": "A data desta linha é só de controlo. Política: só factos e posições."
   },
   {
    "data": "2027-01-05",

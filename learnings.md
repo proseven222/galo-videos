@@ -119,7 +119,7 @@ Só encontrei 3 vídeos que cumprem o critério 1 e nenhum cumpre o critério 2 
 ### 2026-12-13 (domingo, auditoria semanal — só propostas; nada foi aplicado)
 **Fontes abertas a 13/12/2026 (~09:15–09:20 UTC), via Apify web-fetch** (o WebFetch simples pedia uma autorização que ninguém respondeu): YouTube (página embed e /about ou /shorts do canal para subscritores e views; feed RSS do canal para data, views e gostos); TikTok https://www.tiktok.com/embed/@ogalosabetudo (dados públicos do nosso canal); FYPNow https://fypnow.com/blog/history-tiktok-trends (ainda o relatório de outubro) e https://fypnow.com/trends/history (só tendências terminadas); Virlo (dezembro) e Ignix (novembro) sem tendências de história. Páginas de vídeos externos no TikTok sem números; Instagram Reels não consultado; nenhum qualificado em espanhol.
 
-**Vídeos externos (YouTube Shorts; views e subscritores na mesma plataforma; subscritores de hoje).** Guardados, partilhas e comentários: NÃO VERIFICADOS em todos. Nenhum cumpre gostos > 7 %. Todos cumprem o critério das 5× views/subscritores.
+**Vídeos externos (YouTube Shorts; views e subscritores na mesma plataforma; subscritores de hoje).** Guardados, partilhas e comentários: NÃO VERIFICADOS em todos. Nenhum cumpre comprovadamente gostos > 7 % (no 2 os gostos não são visíveis). Todos cumprem o critério das 5× views/subscritores.
 | # | Vídeo | Canal (subscritores) | Data (UTC) | Views | Rácio | Gostos / views |
 |---|---|---|---|---|---|---|
 | 1 | https://www.youtube.com/shorts/h6_Bj9FHgkQ «The Most Hated Statues in Art History» | Ancient Treasures (9 370) | 02/12 | 1 051 049 | 112× | 8 055 (0,8 %) |

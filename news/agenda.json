@@ -1,49 +1,13 @@
 {
  "items": [
   {
-   "data": "2026-12-13",
-   "hora_provavel": "dia",
+   "data": "2026-12-14",
+   "hora_provavel": "madrugada/manhã",
    "tema": "Avioneta na Galiza: recuperação do aparelho e dos corpos",
    "termo": "avioneta Galiza",
-   "verificar": "22:40 de 13/12",
-   "fonte": "https://observador.pt/2026/12/12/recuperacao-dos-corpos-e-do-aviao-que-caiu-na-galiza-devera-comecar-domingo-revela-escola-de-aviacao/",
-   "nota": "Corpos encontrados a 12/12 (proposta 912). Sensível. 15:40: resgate em curso desde as ~11h (Lusa/Observador, 11:42); ainda sem retirada confirmada."
-  },
-  {
-   "data": "2026-12-13",
-   "hora_provavel": "noite de 13 para 14 (depois da meia-noite)",
-   "tema": "Chuva de estrelas Gemínidas (pico)",
-   "termo": "chuva de estrelas",
-   "verificar": "15:40 de 13/12",
-   "fonte": "https://lusometeo.com/atualidade/luzes-no-ceu-tempo-no-fim-de-semana-geminideas-33517/",
-   "nota": "Proposta 914, ainda por decidir. Não repropor sem facto novo. 07:40: previsão do IPMA para 13/12 (via Algarve Marafado) mantém céu pouco nublado ou limpo, nevoeiro possível ao fim do dia no interior."
-  },
-  {
-   "data": "2026-12-13",
-   "hora_provavel": "dia",
-   "tema": "Acampada de Lisboa: reações da Câmara, PSP e Governo à retirada das tendas; feridos, detidos ou novo protesto",
-   "termo": "acampada Lisboa",
-   "verificar": "22:40 de 13/12",
-   "fonte": "https://observador.pt/especiais/tres-horas-de-assembleia-que-terminaram-em-cinco-minutos-de-intervencao-policial-a-noite-em-que-a-acampada-tentou-voltar-a-lisboa/",
-   "nota": "Proposta 915. 15:40: nada de novo lido à tarde."
-  },
-  {
-   "data": "2026-12-13",
-   "hora_provavel": "noite (hora por confirmar)",
-   "tema": "Liga: FC Porto-Estrela da Amadora",
-   "termo": "Porto Estrela da Amadora",
-   "verificar": "22:40 de 13/12",
-   "fonte": "https://observador.pt/prognosticos/onde-assistir-fc-porto-estrela-amadora-13-12/",
-   "nota": "Visto só em resultado de pesquisa. Só vídeo com facto de debate (arbitragem, recorde, surpresa)."
-  },
-  {
-   "data": "2026-12-13",
-   "hora_provavel": "noite",
-   "tema": "Gala do Big Brother All Stars (TVI)",
-   "termo": "Big Brother All Stars",
-   "verificar": "22:40 de 13/12",
-   "fonte": "https://tvi.iol.pt/bigbrother/big-brother-all-stars/gala/gala-de-emocoes-fortes-no-big-brother-all-stars-saiba-o-que-esta-reservado-para-esta-noite",
-   "nota": "Fonte é a página da gala anterior. Só vídeo com momento marcante confirmado."
+   "verificar": "07:40 de 14/12",
+   "fonte": "https://ovilaverdense.pt/resgate-da-avioneta-e-dos-corpos-dos-tres-portugueses-vai-prolongar-se-durante-a-noite-na-galiza/",
+   "nota": "Às 19:13 de 13/12 nada retirado; operação prevista durante a noite. Sensível."
   },
   {
    "data": "2026-12-14",
@@ -82,6 +46,24 @@
    "nota": "O castigo saiu a 11/12 antes da janela de hoje; só vídeo com o jogo ou facto novo."
   },
   {
+   "data": "2026-12-14",
+   "hora_provavel": "madrugada",
+   "tema": "Big Brother All Stars: quem saiu na gala de 13/12",
+   "termo": "Big Brother All Stars",
+   "verificar": "07:40 de 14/12",
+   "fonte": "https://dioguinho.com/primeira-salvacao-da-noite-no-big-brother-all-stars-helena-isabel-conquista-35-dos-votos/",
+   "nota": "Às 22:28 ainda sem expulsão. Só vídeo com momento marcante."
+  },
+  {
+   "data": "2026-12-14",
+   "hora_provavel": "dia por anunciar",
+   "tema": "Regulamento da Lei da Nacionalidade publicado no Diário da República",
+   "termo": "lei da nacionalidade",
+   "verificar": "15:40 de 14/12 e seguintes",
+   "fonte": "https://postal.pt/nacional/oficial-antonio-jose-seguro-promulgou-o-diploma-que-regulamenta-lei-da-nacionalidade/",
+   "nota": "Promulgado a 13/12. A publicação é o facto novo; só factos e posições."
+  },
+  {
    "data": "2026-12-15",
    "hora_provavel": "terça-feira",
    "tema": "Orçamento do Estado 2027 segue para promulgação do Presidente (20 dias para decidir)",
@@ -100,6 +82,33 @@
    "nota": "Ainda sem avisos; só vídeo com aviso laranja ou vermelho."
   },
   {
+   "data": "2026-12-16",
+   "hora_provavel": "20:45",
+   "tema": "Taça de Portugal: Sporting-Atlético",
+   "termo": "Sporting Atlético",
+   "verificar": "22:40 de 16/12",
+   "fonte": "https://www.rtp.pt/noticias/taca-de-portugal/sporting-joga-oitavos-da-taca-em-16-de-dezembro-fc-porto-e-benfica-no-dia-seguinte_d1781669",
+   "nota": "Fonte de 25/11; confirmar hora. Só vídeo com surpresa ou debate."
+  },
+  {
+   "data": "2026-12-16",
+   "hora_provavel": "dia",
+   "tema": "Estreia de Vingadores: Doomsday nos cinemas",
+   "termo": "Vingadores Doomsday",
+   "verificar": "15:40 de 16/12",
+   "fonte": "https://canoticias.pt/vingadores-doomsday-estreia-portugal-16-dezembro-bilhetes/",
+   "nota": "Visto só no título de pesquisa; confirmar."
+  },
+  {
+   "data": "2026-12-17",
+   "hora_provavel": "19:00 e 20:45",
+   "tema": "Taça de Portugal: U. Leiria-FC Porto e Benfica-Tondela",
+   "termo": "Taça de Portugal",
+   "verificar": "22:40 de 17/12",
+   "fonte": "https://www.rtp.pt/noticias/taca-de-portugal/sporting-joga-oitavos-da-taca-em-16-de-dezembro-fc-porto-e-benfica-no-dia-seguinte_d1781669",
+   "nota": "Fonte de 25/11; confirmar horas."
+  },
+  {
    "data": "2026-12-18",
    "hora_provavel": "manhã",
    "tema": "Previsão dos combustíveis para a semana de 21/12 (Natal)",
@@ -107,6 +116,15 @@
    "verificar": "15:40 de 18/12",
    "fonte": "https://www.acp.pt/o-clube/revista-acp/atualidade",
    "nota": "Rotina de sexta-feira."
+  },
+  {
+   "data": "2026-12-19",
+   "hora_provavel": "dia",
+   "tema": "Acampada de Lisboa: novo protesto",
+   "termo": "acampada Lisboa",
+   "verificar": "15:40 de 19/12",
+   "fonte": "https://ovilaverdense.pt/acampada-de-lisboa-anuncia-protestos-a-19-de-dezembro-e-5-de-janeiro/",
+   "nota": "Hora e local por anunciar."
   },
   {
    "data": "2026-12-24",
@@ -118,13 +136,13 @@
    "nota": "Confirmar com despacho oficial antes de fazer vídeo."
   },
   {
-   "data": "2026-12-27",
-   "hora_provavel": "27 e 28/12",
-   "tema": "Greve dos trabalhadores de handling da Ryanair (por confirmar; só vi o título de uma ligação no ECO)",
+   "data": "2026-12-25",
+   "hora_provavel": "27 e 28/12 (total); trabalho suplementar 25/12 a 31/1",
+   "tema": "Greve do handling da Ryanair (SITAVA)",
    "termo": "greve Ryanair",
-   "verificar": "15:40 de 14/12",
-   "fonte": "https://eco.sapo.pt/2026/12/11/falha-de-seguranca-expoe-dados-pessoais-de-500-mil-passageiros-da-ryanair/",
-   "nota": "Não confirmado."
+   "verificar": "15:40 de 21/12",
+   "fonte": "https://pt.euronews.com/2026/12/13/portugal-tripulantes-de-cabine-da-easyjet-e-ryanair-anunciam-greves-para-a-quadra-natalici",
+   "nota": "Confirmada por Euronews (13/12). É pessoal de terra, não de cabine."
   },
   {
    "data": "2027-01-04",
@@ -143,6 +161,15 @@
    "verificar": "15:40 de 5/1/2027",
    "fonte": "https://oregioes.pt/lei-arrendamento-urbano-regressa-parlamento-janeiro/",
    "nota": "Confirmar no Parlamento antes de usar a data."
+  },
+  {
+   "data": "2027-01-05",
+   "hora_provavel": "dia",
+   "tema": "Manifestação contra a nova lei do arrendamento (Acampada de Lisboa)",
+   "termo": "manifestação rendas",
+   "verificar": "15:40 de 5/1/2027",
+   "fonte": "https://ovilaverdense.pt/acampada-de-lisboa-anuncia-protestos-a-19-de-dezembro-e-5-de-janeiro/",
+   "nota": "Local por confirmar (pondera-se a Assembleia da República)."
   },
   {
    "data": "2027-01-06",

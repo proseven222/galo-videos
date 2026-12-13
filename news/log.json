@@ -1,5 +1,5 @@
 {
- "ultima_execucao": "2026-12-13T15:40:31Z",
+ "ultima_execucao": "2026-12-13T22:40:29Z",
  "items": [
   {
    "id": 901,
@@ -811,6 +811,17 @@
      "partilhas": "não disponível",
      "tempo_medio_s": "não disponível",
      "nota": "o Buffer ainda não atualizou desde antes da publicação (metricsUpdatedAt 12/12 21:44:06Z); os zeros não são valores reais"
+    },
+    {
+     "tipo": "primeira leitura com valores (dados com menos de 24 h)",
+     "lida_em": "2026-12-13T22:42:00Z",
+     "metricsUpdatedAt": "2026-12-13T18:49:28Z",
+     "visualizacoes": 380,
+     "gostos": 19,
+     "comentarios": 1,
+     "partilhas": 0,
+     "tempo_medio_s": 9.23,
+     "tempo_medio_sobre_duracao": 0.278
     }
    ]
   },
@@ -899,6 +910,17 @@
      "partilhas": "não disponível",
      "tempo_medio_s": "não disponível",
      "nota": "o Buffer ainda não atualizou desde antes da publicação (metricsUpdatedAt 12/12 23:23:09Z); os zeros não são valores reais"
+    },
+    {
+     "tipo": "primeira leitura com valores (dados com menos de 24 h)",
+     "lida_em": "2026-12-13T22:42:00Z",
+     "metricsUpdatedAt": "2026-12-13T18:49:28Z",
+     "visualizacoes": 499,
+     "gostos": 9,
+     "comentarios": 0,
+     "partilhas": 1,
+     "tempo_medio_s": 10.5,
+     "tempo_medio_sobre_duracao": 0.327
     }
    ]
   },
@@ -1083,7 +1105,19 @@
    "post_id": "6b1ed93d5764005428903c28",
    "agendado_para": "2026-12-13T20:30:00+00:00",
    "publicado_em": "2026-12-13T20:32:15+00:00",
-   "link": "https://tiktok.com/@ogalosabetudo/video/7718888755142102311"
+   "link": "https://tiktok.com/@ogalosabetudo/video/7718888755142102311",
+   "metricas": [
+    {
+     "tipo": "primeira leitura",
+     "lida_em": "2026-12-13T22:42:00Z",
+     "visualizacoes": "não disponível",
+     "gostos": "não disponível",
+     "comentarios": "não disponível",
+     "partilhas": "não disponível",
+     "tempo_medio_s": "não disponível",
+     "nota": "o Buffer não atualizou desde antes da publicação (metricsUpdatedAt 13/12 17:43:25Z); os zeros não são valores reais"
+    }
+   ]
   },
   {
    "id": 916,
@@ -1123,8 +1157,9 @@
    "titulo_ecra": "CÓDIGO DA ESTRADA / VAI MUDAR",
    "ponte": "A QUE / VELOCIDADE?",
    "tipo_fecho": "escolha",
-   "estado": "proposta",
-   "proposta": "news/propostas/916.md"
+   "estado": "expirada",
+   "proposta": "news/propostas/916.md",
+   "expirada_em": "2026-12-13T22:40:29Z"
   },
   {
    "id": 917,
@@ -1311,6 +1346,68 @@
    "tipo_fecho": "sóbrio",
    "estado": "proposta",
    "proposta": "news/propostas/919.md"
+  },
+  {
+   "id": 920,
+   "data": "2026-12-13",
+   "hora_inicio": "22:40",
+   "chave": "porto-estrela-amadora-2026-12-13",
+   "tema": "Liga: FC Porto 3-2 Estrela da Amadora, decidido aos 85 minutos",
+   "factos_chave": [
+    "FC Porto 3-2 Estrela da Amadora (golos: Jansson 30', Froholdt 39' e 48', Stoica 67', Samu 85')",
+    "Porto com 40 pontos, mais seis do que o Benfica, que recebe o Braga a 14/12",
+    "Samu entrou do banco",
+    "um vice-presidente de cada clube expulso ao intervalo"
+   ],
+   "categoria": "Futebol e desporto",
+   "gatilho": "Efeito café",
+   "pontuacao": {
+    "total": 9,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 2,
+    "pesquisa": 2
+   },
+   "google_trends": "estava (porto - estrela amadora, 100K+, 1.º da lista)",
+   "fontes": [
+    {
+     "link": "https://executivedigest.sapo.pt/i-liga-golo-tardio-de-samu-garante-triunfo-do-fc-porto-por-3-2-na-rececao-ao-estrela/",
+     "lido": "2026-12-13, entre 22:41 e 22:49 (Lisboa)",
+     "frase": "Um 'bis' de Froholdt e um golo de Samu garantiram hoje o triunfo do FC Porto por 3-2"
+    },
+    {
+     "link": "https://sol.iol.pt/desporto/noticias/fc-porto-vence-estrela-da-amadora-com-golo-de-samu-nos-minutos-finais-e-mantem-lideranca/20261213/6b1f1e320cf2c0fc744b9a22",
+     "lido": "2026-12-13, entre 22:41 e 22:49 (Lisboa)",
+     "frase": "uma vantagem de seis pontos sobre o Benfica, segundo classificado, que recebe o Sporting de Braga na segunda-feira."
+    },
+    {
+     "link": "https://www.abola.pt/noticias/dragao-em-erupcao-samu-recoloca-o-fc-porto-na-frente-video-2026121322323474233",
+     "lido": "2026-12-13, entre 22:41 e 22:49 (Lisboa)",
+     "frase": "Avançado espanhol fez o 3-2 aos 85 minutos"
+    },
+    {
+     "link": "https://www.abola.pt/noticias/fc-porto-estrela-da-amadora-expulsoes-ja-depois-do-apito-para-o-intervalo-2026121321400674184",
+     "lido": "2026-12-13, entre 22:41 e 22:49 (Lisboa)",
+     "frase": "Já depois de apitar para o intervalo, João Gonçalves expulsou elementos dos dois bancos de suplentes"
+    },
+    {
+     "link": "https://diadejogo.pt/noticias/dois-vice-presidentes-expulsos-ao-intervalo-no-dragao-2026-12-13",
+     "lido": "2026-12-13, entre 22:41 e 22:49 (Lisboa)",
+     "frase": "mostrou vermelho a Tiago Madureira, do FC Porto"
+    },
+    {
+     "link": "https://observador.pt/liveblogs/fc-porto-estrela-da-amadora-dragoes-procuram-voltar-as-vitorias-no-campeonato-e-pressionar-benfica/",
+     "lido": "2026-12-13, entre 22:41 e 22:49 (Lisboa)",
+     "frase": "página anterior ao jogo, com Samu entre os suplentes"
+    }
+   ],
+   "sensivel": false,
+   "anti_repeticao": "Nada no registo nem no Buffer (7 dias) sobre este jogo.",
+   "titulo_ecra": "PORTO-ESTRELA / SÓ AOS 85",
+   "ponte": "E AO / INTERVALO?",
+   "tipo_fecho": "escolha",
+   "estado": "proposta",
+   "proposta": "news/propostas/920.md"
   }
  ]
 }

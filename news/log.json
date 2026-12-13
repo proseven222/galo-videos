@@ -948,7 +948,13 @@
    "titulo_ecra": "SPORTING GIL VICENTE / O SEGREDO",
    "ponte": "HOUVE HIPÓTESE / DE EMPATE?",
    "tipo_fecho": "escolha",
-   "proposta": "news/propostas/913.md"
+   "proposta": "news/propostas/913.md",
+   "reavaliacao": {
+    "lida_em": "2026-12-13T09:00:00Z",
+    "google_trends": "«gil vicente - sporting», 50 mil+, há 13 h",
+    "total": 9,
+    "motivo": "tema mais pesquisado entre os do radar; o jogo foi ontem"
+   }
   },
   {
    "id": 914,
@@ -997,7 +1003,13 @@
    "titulo_ecra": "CHUVA DE ESTRELAS / DOMINGO",
    "ponte": "DE ONDE / ELAS VÊM?",
    "tipo_fecho": "partilha",
-   "proposta": "news/propostas/914.md"
+   "proposta": "news/propostas/914.md",
+   "reavaliacao": {
+    "lida_em": "2026-12-13T09:00:00Z",
+    "google_trends": "não estava nos 25 visíveis de 92",
+    "total": 9,
+    "motivo": "Euronews noticiou a 13/12; Conversa sobe para 3"
+   }
   },
   {
    "id": 915,
@@ -1053,7 +1065,54 @@
    "ponte": "E AS TENDAS / VOLTARAM?",
    "tipo_fecho": "sóbrio",
    "estado": "proposta",
-   "proposta": "news/propostas/915.md"
+   "proposta": "news/propostas/915.md",
+   "reavaliacao": {
+    "lida_em": "2026-12-13T09:00:00Z",
+    "google_trends": "não estava nos 25 visíveis de 92",
+    "total": 9,
+    "motivo": "sem sinal de pesquisa no Google; Pesquisa desce para 1"
+   }
+  },
+  {
+   "id": 916,
+   "data": "2026-12-13",
+   "hora_inicio": "09:20",
+   "chave": "codigo-estrada-velocidade-crime-2026-12",
+   "tema": "Código da Estrada: excesso de velocidade muito alto pode passar a crime",
+   "factos_chave": [
+    "em estudo: 180 ou 200 km/h pode passar a crime (sem valor definitivo)",
+    "ministro da Administração Interna admitiu",
+    "regresso da Brigada de Trânsito da GNR previsto",
+    "falta votação no Parlamento"
+   ],
+   "categoria": "Política, economia e bolso",
+   "gatilho": "Efeito café (debate)",
+   "pontuacao": {
+    "total": 8,
+    "conversa": 3,
+    "atualidade": 0,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "«código da estrada», 200+, +500%, há 3 h (lido ~09:00 de 13/12)",
+   "fontes": [
+    {
+     "link": "https://executivedigest.sapo.pt/novo-codigo-da-estrada-governo-prepara-multas-mais-pesadas-novas-regras-de-circulacao-e-regresso-da-brigada-de-transito-em-2027/",
+     "lido": "2026-12-13 ~09:15",
+     "frase": "pode passar a ser considerado crime"
+    },
+    {
+     "link": "https://www.dn.pt/sociedade/excessos-de-velocidade-superiores-a-180kmh-podero-passar-a-ser-crime-no-novo-cdigo-da-estrada",
+     "lido": "2026-12-13 ~09:15",
+     "frase": "poderá vir a ser enquadrado como crime"
+    }
+   ],
+   "sensivel": false,
+   "titulo_ecra": "CÓDIGO DA ESTRADA / VAI MUDAR",
+   "ponte": "A QUE / VELOCIDADE?",
+   "tipo_fecho": "escolha",
+   "estado": "proposta",
+   "proposta": "news/propostas/916.md"
   }
  ]
 }

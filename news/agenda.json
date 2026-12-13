@@ -7,7 +7,7 @@
    "termo": "Jogos Santa Casa",
    "verificar": "15:40 de 13/12",
    "fonte": "https://observador.pt/2026/12/12/ciberataque-aos-jogos-santa-casa-expos-dados-de-pequena-fracao-de-apostadores/",
-   "nota": "A 12/12 às 22:40 nada de novo; só vídeo com o aviso lido numa página."
+   "nota": "07:40: a mudança obrigatória da palavra-passe só foi lida num agregador em inglês (memesita.com); RR, JN, Diário Distrito e SAPO não abriram. Só vídeo com o aviso confirmado em 2 fontes ou na fonte oficial."
   },
   {
    "data": "2026-12-13",
@@ -23,9 +23,9 @@
    "hora_provavel": "noite de 13 para 14 (depois da meia-noite)",
    "tema": "Chuva de estrelas Gemínidas (pico)",
    "termo": "chuva de estrelas",
-   "verificar": "07:40 e 15:40 de 13/12",
+   "verificar": "15:40 de 13/12",
    "fonte": "https://lusometeo.com/atualidade/luzes-no-ceu-tempo-no-fim-de-semana-geminideas-33517/",
-   "nota": "Proposta 914. Confirmar nuvens e nevoeiro antes de produzir."
+   "nota": "Proposta 914, ainda por decidir. Não repropor sem facto novo. 07:40: previsão do IPMA para 13/12 (via Algarve Marafado) mantém céu pouco nublado ou limpo, nevoeiro possível ao fim do dia no interior."
   },
   {
    "data": "2026-12-13",
@@ -44,6 +44,33 @@
    "verificar": "15:40 de 13/12",
    "fonte": "https://fpatletismo.pt/atletismo/geral/2026/12/portugal-parte-para-belgrado-com-36-atletas-e-ambicao-no-europeu-de-corta-mato/",
    "nota": "Visto só em resultado de pesquisa; confirmar a data. Só vídeo com medalha."
+  },
+  {
+   "data": "2026-12-13",
+   "hora_provavel": "dia",
+   "tema": "Acampada de Lisboa: reações da Câmara, PSP e Governo à retirada das tendas; feridos, detidos ou novo protesto",
+   "termo": "acampada Lisboa",
+   "verificar": "15:40 de 13/12",
+   "fonte": "https://observador.pt/especiais/tres-horas-de-assembleia-que-terminaram-em-cinco-minutos-de-intervencao-policial-a-noite-em-que-a-acampada-tentou-voltar-a-lisboa/",
+   "nota": "Proposta 915."
+  },
+  {
+   "data": "2026-12-13",
+   "hora_provavel": "noite (hora por confirmar)",
+   "tema": "Liga: FC Porto-Estrela da Amadora",
+   "termo": "Porto Estrela da Amadora",
+   "verificar": "22:40 de 13/12",
+   "fonte": "https://observador.pt/prognosticos/onde-assistir-fc-porto-estrela-amadora-13-12/",
+   "nota": "Visto só em resultado de pesquisa. Só vídeo com facto de debate (arbitragem, recorde, surpresa)."
+  },
+  {
+   "data": "2026-12-13",
+   "hora_provavel": "noite",
+   "tema": "Gala do Big Brother All Stars (TVI)",
+   "termo": "Big Brother All Stars",
+   "verificar": "22:40 de 13/12",
+   "fonte": "https://tvi.iol.pt/bigbrother/big-brother-all-stars/gala/gala-de-emocoes-fortes-no-big-brother-all-stars-saiba-o-que-esta-reservado-para-esta-noite",
+   "nota": "Fonte é a página da gala anterior. Só vídeo com momento marcante confirmado."
   },
   {
    "data": "2026-12-14",

@@ -1,5 +1,5 @@
 {
- "ultima_execucao": "2026-12-12T22:40:00Z",
+ "ultima_execucao": "2026-12-13T07:40:00Z",
  "items": [
   {
    "id": 901,
@@ -663,7 +663,7 @@
    "ponte": "QUANTO CUSTA / IR VER?",
    "tipo_fecho": "escolha",
    "proposta": "news/propostas/909.md",
-   "estado": "proposta"
+   "estado": "expirada"
   },
   {
    "id": 910,
@@ -726,7 +726,7 @@
    "ponte": "O QUE DIZ / O SPORTING?",
    "tipo_fecho": "sóbrio",
    "proposta": "news/propostas/910.md",
-   "estado": "proposta"
+   "estado": "expirada"
   },
   {
    "id": 911,
@@ -801,6 +801,16 @@
      "tipo": "tentativa de leitura (não conta)",
      "lida_em": "2026-12-12T22:42:00Z",
      "nota": "publicado há menos de 1 h; o Buffer ainda não atualizou (metricsUpdatedAt anterior à publicação): não disponível"
+    },
+    {
+     "tipo": "primeira leitura",
+     "lida_em": "2026-12-13T07:42:00Z",
+     "visualizacoes": "não disponível",
+     "gostos": "não disponível",
+     "comentarios": "não disponível",
+     "partilhas": "não disponível",
+     "tempo_medio_s": "não disponível",
+     "nota": "o Buffer ainda não atualizou desde antes da publicação (metricsUpdatedAt 12/12 21:44:06Z); os zeros não são valores reais"
     }
    ]
   },
@@ -878,7 +888,19 @@
    "caracteres_gastos": 426,
    "creditos_gastos": 216.5,
    "ficheiro": "videos/noticias/galo_news_avioneta_galiza_v912.mp4",
-   "nota_producao": "pausas da voz encurtadas (35,4 s -> 31,7 s + 0,45 s de fim), sem acelerar; som sem sino, canto do galo nem «Siga» (cópia de tools/edit em pasta de trabalho)"
+   "nota_producao": "pausas da voz encurtadas (35,4 s -> 31,7 s + 0,45 s de fim), sem acelerar; som sem sino, canto do galo nem «Siga» (cópia de tools/edit em pasta de trabalho)",
+   "metricas": [
+    {
+     "tipo": "primeira leitura",
+     "lida_em": "2026-12-13T07:42:00Z",
+     "visualizacoes": "não disponível",
+     "gostos": "não disponível",
+     "comentarios": "não disponível",
+     "partilhas": "não disponível",
+     "tempo_medio_s": "não disponível",
+     "nota": "o Buffer ainda não atualizou desde antes da publicação (metricsUpdatedAt 12/12 23:23:09Z); os zeros não são valores reais"
+    }
+   ]
   },
   {
    "id": 913,
@@ -976,6 +998,62 @@
    "ponte": "DE ONDE / ELAS VÊM?",
    "tipo_fecho": "partilha",
    "proposta": "news/propostas/914.md"
+  },
+  {
+   "id": 915,
+   "data": "2026-12-13",
+   "hora_inicio": "07:40",
+   "chave": "acampada-lisboa-municipio-2026-12-13",
+   "tema": "Acampada em Lisboa: polícia retira as tendas da Praça do Município",
+   "factos_chave": [
+    "cerca de 10 tendas retiradas pela Polícia Municipal, com uso da força e apoio da PSP (Lusa)",
+    "Câmara tinha recusado o local (segurança; menos de 100 m do Tribunal da Relação) e proposto outros",
+    "manifestantes: inaceitável; protestos continuam",
+    "desmobilização cerca das 4h",
+    "Observador não registou feridos no local"
+   ],
+   "categoria": "Política, economia e bolso",
+   "gatilho": "Efeito café (debate)",
+   "pontuacao": {
+    "total": 10,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar (pedido de acesso à página sem resposta)",
+   "fontes": [
+    {
+     "link": "https://www.noticiasaominuto.com/pais/3098715/psp-interveio-sobre-a-acampada-de-lisboa",
+     "lido": "2026-12-13, entre 07:45 e 07:55 (Lisboa)",
+     "frase": "a retirada das tendas com o uso da força por parte de elementos da Polícia Municipal",
+     "nota": "Lusa, 01:52"
+    },
+    {
+     "link": "https://observador.pt/especiais/tres-horas-de-assembleia-que-terminaram-em-cinco-minutos-de-intervencao-policial-a-noite-em-que-a-acampada-tentou-voltar-a-lisboa/",
+     "lido": "2026-12-13, entre 07:45 e 07:55 (Lisboa)",
+     "frase": "No local, não se registaram feridos",
+     "nota": "04:17"
+    },
+    {
+     "link": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2486/",
+     "lido": "2026-12-13, entre 07:45 e 07:55 (Lisboa)",
+     "frase": "A Acampada de Lisboa decidiu desmobilizar o protesto da Praça do Município."
+    },
+    {
+     "link": "https://www.noticiasaominuto.com/pais/3097816/razoes-de-seguranca-cml-rejeita-acampada-frente-a-moedas-e-da-3-locais",
+     "lido": "2026-12-13, entre 07:45 e 07:55 (Lisboa)",
+     "frase": "se situa a menos de 100 metros de um órgão de soberania"
+    }
+   ],
+   "sensivel": true,
+   "motivo_classificacao": "intervenção policial com uso da força; protesto político",
+   "anti_repeticao": "a 905 anunciava a manifestação (não produzida); facto novo: intervenção policial e desmobilização na madrugada",
+   "titulo_ecra": "ACAMPADA EM LISBOA / ESTA MADRUGADA",
+   "ponte": "E AS TENDAS / VOLTARAM?",
+   "tipo_fecho": "sóbrio",
+   "estado": "proposta",
+   "proposta": "news/propostas/915.md"
   }
  ]
 }

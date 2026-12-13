@@ -1064,14 +1064,16 @@
    "titulo_ecra": "ACAMPADA EM LISBOA / ESTA MADRUGADA",
    "ponte": "E AS TENDAS / VOLTARAM?",
    "tipo_fecho": "sóbrio",
-   "estado": "proposta",
+   "estado": "em produção",
    "proposta": "news/propostas/915.md",
    "reavaliacao": {
     "lida_em": "2026-12-13T09:00:00Z",
     "google_trends": "não estava nos 25 visíveis de 92",
     "total": 9,
     "motivo": "sem sinal de pesquisa no Google; Pesquisa desce para 1"
-   }
+   },
+   "versao": "915C",
+   "producao_iniciada": "2026-12-13T17:45:00+00:00"
   },
   {
    "id": 916,

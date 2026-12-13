@@ -25,7 +25,15 @@ json.dump({'subcuts': sorted(sub), 'twist': {'t': tw, 'end': linhas[3], 'cut_at_
            'early_tpl': [[t, 'closeup'] for t in cortes if t < 7.0]}, open(W + '/timing.json', 'w'))
 os.makedirs(P, exist_ok=True)
 open(P + '/tempos.js', 'w').write('const CORTES=%s, DUR=%s;' % (json.dumps(cortes), DUR))
-shutil.copy(os.path.join(HERE, 'v915c_config.json'), W + '/config.json')
+cfg = json.load(open(os.path.join(HERE, 'v915c_config.json'), encoding='utf-8'))
+# efeitos de momento, presos às palavras
+def fx(t, kind, gain=.5, pan=0.0): return {'at': round(t, 3), 'kind': kind, 'gain': gain, 'pan': pan}
+c = cortes
+cfg['sfx'] = [fx(c[3] + .10, 'pop', .5, -.4), fx(c[3] + .30, 'pop', .5, .4), fx(c[3] + .50, 'pop', .5), fx(c[4] + .25, 'clack', .5), fx(c[4] + .60, 'clack', .45),
+              fx(at(3, 'quebras'), 'thump', .7), fx(c[7] + .42, 'clack', .6), fx(c[8] + .1, 'rustle', .5), fx(tw, 'heartbeat', .7),
+              fx(at(6, 'sete'), 'chime', .5), fx(c[14] + .15, 'pop', .5, -.5), fx(c[14] + .55, 'pop', .5, .5),
+              fx(c[15] + .62, 'pop', .6, -.5), fx(c[15] + .93, 'pop', .6, .5), fx(c[15] + 1.24, 'pop', .5, -.2), fx(at(7, 'envie'), 'rustle', .7)]
+json.dump(cfg, open(W + '/config.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 nomes = '1A 1B 1C 2A 2B 3A 3B 4A 4B 4C 5A 5B 6A 6B 7A 7B 8A 8B'.split()
 shots = [{'id': n, 'line': int(n[0]), 't': a, 'sec': round(b - a, 3)} for n, a, b in zip(nomes, cortes, cortes[1:] + [DUR])]
 json.dump({'engine': 'kit3d', 'cena': 'v915c', 'dur': DUR, 'shots': shots}, open(W + '/story_915c.json', 'w'), indent=1)

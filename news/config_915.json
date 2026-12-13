@@ -1,0 +1,232 @@
+{
+ "hook": [
+  "ARRANCAR TENDAS:",
+  "CERTO OU ERRADO?"
+ ],
+ "abertura": 2,
+ "bridge": {
+  "text": "DE QUE LADO\nESTÁ O PAÍS?"
+ },
+ "tags": [
+  {
+   "at": {
+    "word": "meses",
+    "off": 0.15
+   },
+   "text": "2 MESES\nDE PROTESTO",
+   "dur": 1.6,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "contra"
+   },
+   "text": "NOVA LEI\nDAS RENDAS",
+   "dur": 1.1,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "dirigente"
+   },
+   "text": "ROSSIO,\nLISBOA",
+   "dur": 1.2,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "quebras"
+   },
+   "text": "QUEBRAS\nATÉ 30%",
+   "dur": 1.7,
+   "kind": "p"
+  },
+  {
+   "at": {
+    "word": "Provedoria"
+   },
+   "text": "SEGUNDO A\nPROVEDORIA",
+   "dur": 1.9,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "Nessa"
+   },
+   "text": "PORTO,\nMESMA NOITE",
+   "dur": 1.2,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "13"
+   },
+   "text": "13 POLÍCIAS\nFERIDOS (PSP)",
+   "dur": 1.9,
+   "kind": "p"
+  },
+  {
+   "at": {
+    "word": "Sete"
+   },
+   "text": "7 EM 10\nDAVAM RAZÃO",
+   "dur": 1.9,
+   "kind": "p"
+  },
+  {
+   "at": {
+    "word": "envie"
+   },
+   "text": "ENVIE A QUEM\nDISCORDA",
+   "dur": 1.15,
+   "kind": "d"
+  }
+ ],
+ "versus": [
+  {
+   "at": {
+    "word": "Ficam"
+   },
+   "text": "FICAM",
+   "x": 300,
+   "y": 600
+  },
+  {
+   "at": {
+    "word": "saem?"
+   },
+   "text": "SAEM",
+   "x": 790,
+   "y": 600
+  }
+ ],
+ "versus_end": {
+  "word": "envie"
+ },
+ "keywords": [
+  "tendas",
+  "Lisboa",
+  "rendas",
+  "dirigente",
+  "30",
+  "novembro",
+  "Provedoria",
+  "13",
+  "Porto",
+  "Sete",
+  "Ficam",
+  "saem"
+ ],
+ "alert_words": [
+  "feridos",
+  "discorda"
+ ],
+ "shake_words": [
+  "arranca",
+  "bastonadas"
+ ],
+ "sfx": [
+  {
+   "at": 3.696,
+   "kind": "pop",
+   "gain": 0.5,
+   "pan": -0.4
+  },
+  {
+   "at": 3.896,
+   "kind": "pop",
+   "gain": 0.5,
+   "pan": 0.4
+  },
+  {
+   "at": 4.096,
+   "kind": "pop",
+   "gain": 0.5,
+   "pan": 0.0
+  },
+  {
+   "at": 6.472,
+   "kind": "clack",
+   "gain": 0.5,
+   "pan": 0.0
+  },
+  {
+   "at": 6.822,
+   "kind": "clack",
+   "gain": 0.45,
+   "pan": 0.0
+  },
+  {
+   "at": 9.571,
+   "kind": "thump",
+   "gain": 0.7,
+   "pan": 0.0
+  },
+  {
+   "at": 11.733,
+   "kind": "clack",
+   "gain": 0.6,
+   "pan": 0.0
+  },
+  {
+   "at": 13.078,
+   "kind": "rustle",
+   "gain": 0.5,
+   "pan": 0.0
+  },
+  {
+   "at": 13.86,
+   "kind": "heartbeat",
+   "gain": 0.7,
+   "pan": 0.0
+  },
+  {
+   "at": 21.938,
+   "kind": "chime",
+   "gain": 0.5,
+   "pan": 0.0
+  },
+  {
+   "at": 24.317,
+   "kind": "pop",
+   "gain": 0.5,
+   "pan": -0.5
+  },
+  {
+   "at": 24.717,
+   "kind": "pop",
+   "gain": 0.5,
+   "pan": 0.5
+  },
+  {
+   "at": 26.406,
+   "kind": "pop",
+   "gain": 0.6,
+   "pan": -0.5
+  },
+  {
+   "at": 26.716,
+   "kind": "pop",
+   "gain": 0.6,
+   "pan": 0.5
+  },
+  {
+   "at": 27.026,
+   "kind": "pop",
+   "gain": 0.5,
+   "pan": -0.2
+  },
+  {
+   "at": 26.796,
+   "kind": "rustle",
+   "gain": 0.7,
+   "pan": 0.0
+  }
+ ],
+ "loops": [],
+ "music": "mystic",
+ "drums": [],
+ "punch_gap": 2.0,
+ "loop_end": true,
+ "cta_tag": true
+}

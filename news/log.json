@@ -1061,10 +1061,10 @@
    "sensivel": true,
    "motivo_classificacao": "intervenção policial com uso da força; protesto político",
    "anti_repeticao": "a 905 anunciava a manifestação (não produzida); facto novo: intervenção policial e desmobilização na madrugada",
-   "titulo_ecra": "ACAMPADA EM LISBOA / ESTA MADRUGADA",
-   "ponte": "E AS TENDAS / VOLTARAM?",
+   "titulo_ecra": "ARRANCAR TENDAS: / CERTO OU ERRADO?",
+   "ponte": "DE QUE LADO ESTÁ O PAÍS?",
    "tipo_fecho": "sóbrio",
-   "estado": "em produção",
+   "estado": "produzido",
    "proposta": "news/propostas/915.md",
    "reavaliacao": {
     "lida_em": "2026-12-13T09:00:00Z",
@@ -1073,7 +1073,13 @@
     "motivo": "sem sinal de pesquisa no Google; Pesquisa desce para 1"
    },
    "versao": "915C",
-   "producao_iniciada": "2026-12-13T17:45:00+00:00"
+   "producao_iniciada": "2026-12-13T17:45:00+00:00",
+   "nota_estado": "vídeo 915 C pronto; à espera do OK do João para publicar (sugestão: 13/12 às 20:30)",
+   "fecho": "escolha (FICAM ou SAEM) e partilha, por decisão do João",
+   "comentario_fixar": "FICAM ou SAEM? E porquê? Responda com respeito, de um lado ou do outro. 👇",
+   "duracao": 31.35,
+   "caracteres": 430,
+   "ficheiro": "videos/noticias/galo_news_acampada_lisboa_v915.mp4"
   },
   {
    "id": 916,

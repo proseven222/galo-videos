@@ -4,14 +4,14 @@
  "bridge": {"text": "DE QUE LADO\nESTÁ O PAÍS?"},
  "tags": [
   {"at": {"word": "meses", "off": 0.15}, "text": "2 MESES\nDE PROTESTO", "dur": 1.6, "kind": "d"},
-  {"at": {"word": "lei"}, "text": "NOVA LEI\nDAS RENDAS", "dur": 1.5, "kind": "d"},
+  {"at": {"word": "contra"}, "text": "NOVA LEI\nDAS RENDAS", "dur": 1.1, "kind": "d"},
   {"at": {"word": "dirigente"}, "text": "ROSSIO,\nLISBOA", "dur": 1.2, "kind": "d"},
   {"at": {"word": "quebras"}, "text": "QUEBRAS\nATÉ 30%", "dur": 1.7, "kind": "p"},
   {"at": {"word": "Provedoria"}, "text": "SEGUNDO A\nPROVEDORIA", "dur": 1.9, "kind": "d"},
   {"at": {"word": "Nessa"}, "text": "PORTO,\nMESMA NOITE", "dur": 1.2, "kind": "d"},
   {"at": {"word": "13"}, "text": "13 POLÍCIAS\nFERIDOS (PSP)", "dur": 1.9, "kind": "p"},
   {"at": {"word": "Sete"}, "text": "7 EM 10\nDAVAM RAZÃO", "dur": 1.9, "kind": "p"},
-  {"at": {"word": "envie"}, "text": "ENVIE A QUEM\nDISCORDA", "dur": 1.5, "kind": "d"}
+  {"at": {"word": "envie"}, "text": "ENVIE A QUEM\nDISCORDA", "dur": 1.15, "kind": "d"}
  ],
  "versus": [
   {"at": {"word": "Ficam"}, "text": "FICAM", "x": 300, "y": 600},

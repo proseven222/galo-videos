@@ -42,6 +42,10 @@ Ler o catálogo abaixo. Se o elemento já existe, usar; se quase serve, acrescen
 | Avioneta bimotor de asa alta | `elementos/avioneta.js` (`avioneta`) | tipo Tecnam P2006T, sem matrícula; hélices; vidros que não parecem cara | v912 |
 | Mar: fundo, superfície, lancha, navio-grua, mergulhador, rótulos, flores | `elementos/mar.js` (`fundoMar`, `superficie`, `lancha`, `navioGrua`, `mergulhador`, `rotulo`, `flutuante`) | cenas de mar, buscas, mergulho, resgate, homenagem | v912 |
 | Mapa do litoral Porto–Galiza | `elementos/mapa_noroeste.js` (`mapaNoroeste`, usa mar) | relevo com o rio Minho, alfinetes e nomes | v912 |
+| Pessoas de cidade com cara, cabelo e roupa; polícia sem insígnias | `elementos/urbano.js` (`urbano`) | pernas e braços com articulações, expressões; bonés, capacete, gorro, cachecol, avental | v915c |
+| Adereços de protesto | `elementos/protesto.js` (`tenda`, `cartaz`, `balaoFala`, `aviaoPapel`, `faixaTexto`) | tenda de campismo, cartazes, balões de fala, avião de papel, textura com texto | v915c |
+| Praça e loja de Lisboa | `elementos/lisboa.js` (`calcada`, `pacos`, `pelourinho`, `candeeiro`, `grade`, `loja`) | calçada, Paços do Concelho, pelourinho, candeeiros, grades, fachada de loja | v915c |
+| Porto à noite | `elementos/porto.js` (`casasPorto`, `ponteArco`, `capaceteObj`, `lupaObj`) | casas coloridas, ponte em arco, capacete, lupa | v915c |
 
 **Cada elemento novo:** um ficheiro em `elementos/` (1.ª linha a explicar a função) e uma linha nesta tabela, no mesmo commit do vídeo.
 

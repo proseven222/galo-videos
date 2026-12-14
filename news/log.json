@@ -1,5 +1,5 @@
 {
- "ultima_execucao": "2026-12-13T22:40:29Z",
+ "ultima_execucao": "2026-12-14T07:40:40Z",
  "items": [
   {
    "id": 901,
@@ -1220,8 +1220,9 @@
    "titulo_ecra": "GASÓLEO AMANHÃ: / DESCE MENOS",
    "ponte": "PORQUE DESCE / MENOS?",
    "tipo_fecho": "partilha",
-   "estado": "proposta",
-   "proposta": "news/propostas/917.md"
+   "estado": "expirada",
+   "proposta": "news/propostas/917.md",
+   "expirada_em": "2026-12-14T07:40:40Z"
   },
   {
    "id": 918,
@@ -1282,8 +1283,9 @@
    "titulo_ecra": "BENFICA-BRAGA: / SEM DURÁN",
    "ponte": "PORQUÊ / SÓ AGORA?",
    "tipo_fecho": "sóbrio",
-   "estado": "proposta",
-   "proposta": "news/propostas/918.md"
+   "estado": "expirada",
+   "proposta": "news/propostas/918.md",
+   "expirada_em": "2026-12-14T07:40:40Z"
   },
   {
    "id": 919,
@@ -1344,8 +1346,9 @@
    "titulo_ecra": "SANTA CASA: / MUDE A PALAVRA-PASSE",
    "ponte": "E AS APOSTAS, / ESTÃO SEGURAS?",
    "tipo_fecho": "sóbrio",
-   "estado": "proposta",
-   "proposta": "news/propostas/919.md"
+   "estado": "expirada",
+   "proposta": "news/propostas/919.md",
+   "expirada_em": "2026-12-14T07:40:40Z"
   },
   {
    "id": 920,
@@ -1408,6 +1411,114 @@
    "tipo_fecho": "escolha",
    "estado": "proposta",
    "proposta": "news/propostas/920.md"
+  },
+  {
+   "id": 921,
+   "data": "2026-12-14",
+   "hora_inicio": "07:40",
+   "chave": "alunos-sem-professor-2026-12-13",
+   "tema": "4.417 alunos sem aulas a pelo menos uma disciplina (dados de 30/11)",
+   "categoria": "Política, economia e bolso",
+   "gatilho": "Utilidade para famílias e efeito café",
+   "factos_chave": [
+    "4.417 alunos sem aulas a pelo menos uma disciplina a 30/11",
+    "50.128 a 30/9 e 12.767 a 31/10",
+    "3.º ciclo mais afetado",
+    "Seixal 634",
+    "sem comparação com anos anteriores (sistema novo)"
+   ],
+   "pontuacao": {
+    "total": 10,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar (o pedido de acesso à página não teve resposta)",
+   "fontes": [
+    {
+     "link": "https://cnnportugal.iol.pt/educacao/escolas/foi-preciso-sistema-nasa-para-saber-ha-4-417-alunos-sem-aulas-este-ano-saiba-onde-em-que-anos-e-disciplinas/20261213/6b1ef6820cf2c0fc744b99d3",
+     "lido": "2026-12-14, entre 07:50 e 08:10 (Lisboa)",
+     "frase": "Os dados são de 30 de novembro",
+     "nota": "13/12 20:14"
+    },
+    {
+     "link": "https://observador.pt/2026/12/13/4-417-alunos-nao-tiveram-aulas-a-pelo-menos-uma-disciplina-desde-o-inicio-do-ano-terceiro-ciclo-e-o-mais-afetado/",
+     "lido": "2026-12-14, entre 07:50 e 08:10 (Lisboa)",
+     "frase": "eram 4.417 no dia 30 de novembro",
+     "nota": "13/12 22:04"
+    },
+    {
+     "link": "https://www.jornaldenegocios.pt/economia/educacao/detalhe/ha-4-417-alunos-sem-professores-desde-o-inicio-do-ano-letivo",
+     "lido": "2026-12-14, entre 07:50 e 08:10 (Lisboa)",
+     "frase": "96% estejam sem aulas apenas a uma disciplina",
+     "nota": "Lusa 22:37"
+    }
+   ],
+   "sensivel": false,
+   "anti_repeticao": "nada no registo nem no Buffer (7 dias); a 902 é outro acontecimento",
+   "titulo_ecra": "ALUNOS SEM PROFESSOR: / QUANTOS SÃO?",
+   "ponte": "E EM SETEMBRO, / QUANTOS ERAM?",
+   "tipo_fecho": "partilha",
+   "estado": "proposta",
+   "proposta": "news/propostas/921.md"
+  },
+  {
+   "id": 922,
+   "data": "2026-12-14",
+   "hora_inicio": "07:40",
+   "chave": "bb-allstars-expulsao-2026-12-13",
+   "tema": "Big Brother All Stars: Rúben Boa Nova expulso dias depois de liderar a popularidade",
+   "categoria": "Televisão e entretenimento",
+   "gatilho": "Efeito café e reviravolta",
+   "factos_chave": [
+    "Rúben Boa Nova expulso na gala de 13/12 com 20%",
+    "liderava o ranking semanal de popularidade",
+    "Catarina Miranda primeira finalista",
+    "final a 31/12"
+   ],
+   "pontuacao": {
+    "total": 9,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 2,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar (o pedido de acesso à página não teve resposta)",
+   "fontes": [
+    {
+     "link": "https://www.hiper.fm/big-brother-all-stars-ruben-boa-nova-foi-expulso-joana-albuquerque-e-luis-goncalves-foram-salvos/",
+     "lido": "2026-12-14, entre 07:50 e 08:10 (Lisboa)",
+     "frase": "o menos votado pelo público com 20%"
+    },
+    {
+     "link": "https://infocul.pt/ruben-boa-nova-faz-balanco-do-big-brother-all-stars-foi-aturar-um-monte-de-egos-inflamados/",
+     "lido": "2026-12-14, entre 07:50 e 08:10 (Lisboa)",
+     "frase": "marcada para 31 de dezembro"
+    },
+    {
+     "link": "https://www.noticiasaominuto.com/fama/3099030/bb-boa-nova-era-o-mais-popular-mas-foi-expulso-e-ha-uma-finalista",
+     "lido": "2026-12-14, entre 07:50 e 08:10 (Lisboa)",
+     "frase": "considerado o concorrente mais popular"
+    },
+    {
+     "link": "https://dioguinho.com/ruben-boa-nova-e-o-concorrente-expulso-do-big-brother-all-stars-dias-apos-liderar-o-ranking-de-popularidade/",
+     "lido": "2026-12-14, entre 07:50 e 08:10 (Lisboa)",
+     "frase": "no qual o nortenho tinha assumido a liderança"
+    },
+    {
+     "link": "https://tvi.iol.pt/bigbrother/big-brother-all-stars/catarina-miranda/a-espera-terminou-big-brother-all-stars-ja-tem-o-primeiro-finalista-e-o-nome-pode-surpreende-lo",
+     "lido": "2026-12-14, entre 07:50 e 08:10 (Lisboa)",
+     "frase": "Catarina Miranda garantiu o tão desejado Passaporte para a Final"
+    }
+   ],
+   "sensivel": false,
+   "anti_repeticao": "nada no registo nem no Buffer (7 dias)",
+   "titulo_ecra": "BIG BROTHER: / SAIU QUEM?",
+   "ponte": "COM QUANTOS / VOTOS SAIU?",
+   "tipo_fecho": "escolha",
+   "estado": "proposta",
+   "proposta": "news/propostas/922.md"
   }
  ]
 }

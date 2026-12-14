@@ -1,11 +1,23 @@
 // Os planos da 920 (uma imagem por momento). cena(nome, E) -> {vista, blur, svg}
 const CENAS = {
-  '1_gancho': () => ({ vista: 'bancada', blur: 5, svg:
-    boneco(540, 940, 1.22, { pele: 'clara', forma: 'redonda', kit: 'porto', humor: 'raiva', cabelo: 'curto', pintura: true, bracos: 'punhos' }) +
-    `<g transform="rotate(-6 540 1120)"><rect x="405" y="1085" width="270" height="72" rx="10" fill="#08080a" stroke="#fff" stroke-width="7"/>${txt('PIIII', 540, 1144, 62, '#fff', { sw: 0, ls: 10 })}</g>` +
-    explosao(815, 615, 168, '#@!%?!', 92, 9) +
-    txt('PORTO GANHOU', 540, 318, 136) + txt('E CHORA?', 540, 470, 150, AMB) +
-    legenda(['O', 'PORTO', 'GANHOU'], 1) }),
+  '1_gancho': (E3, t = 9) => {
+    const cl = v => Math.max(0, Math.min(1, v)), io = v => { v = cl(v); return v < .5 ? 4 * v * v * v : 1 - Math.pow(-2 * v + 2, 3) / 2; }, mola = v => { v = cl(v); return v === 0 ? 0 : 1 + 2.7 * Math.pow(v - 1, 3) + 1.7 * Math.pow(v - 1, 2); };
+    const T = .42, z = io(t / T), k = .52 + .48 * z + Math.max(0, t - T) * .03, bate = t >= T && t < T + .3 ? (1 - (t - T) / .3) : 0;
+    const sx = Math.sin(t * 95) * 24 * bate, sy = Math.cos(t * 77) * 18 * bate, ty = 1000 - 60 * z;
+    const mundo = (dentro) => `<g transform="translate(${540 + sx} ${ty + sy}) scale(${k}) translate(-540 -940)">${dentro}</g>`;
+    const treme = Math.sin(t * 38) * 7;
+    const atras = `<g style="filter:blur(${(4.5 * z).toFixed(1)}px)">` + fila(-190, .5, -520, 250, 10, 1, .2) + fila(150, .6, -430, 290, 8, 4, .12) + fila(560, .72, -300, 340, 6, 2, .05) + '</g>';
+    const lado = fila(1130, .8, -500, 415, 6, 3, 0, 420);
+    const frente = fila(1500 + 640 * z, .9, -520, 430, 6, 5, .1) + fila(1920 + 760 * z, 1.05, -700, 470, 7, 2, .16) + fila(2420 + 760 * z, 1.15, -520, 500, 6, 4, .24);
+    const foco = `<radialGradient id="foco" cx="540" cy="${ty + 60}" r="${380 + 900 * z}" gradientUnits="userSpaceOnUse"><stop offset=".42" stop-color="#020617" stop-opacity="0"/><stop offset="1" stop-color="#020617" stop-opacity="${.3 * (1 - z) + .12}"/></radialGradient><rect width="1080" height="1920" fill="url(#foco)"/>` +
+      (z < 1 ? `<path d="M470 0 L610 0 L${760} ${ty + 330} L320 ${ty + 330}Z" fill="#fff6c8" opacity="${.2 * (1 - z)}"/>` : '');
+    const piii = t >= T ? `<g transform="translate(540 ${1120}) scale(${mola((t - T) / .18)}) rotate(-6)"><rect x="-135" y="-36" width="270" height="72" rx="10" fill="#08080a" stroke="#fff" stroke-width="7"/>${txt('PIIII', 0, 23, 62, '#fff', { sw: 0, ls: 10 })}</g>` : '';
+    const balao = t >= T ? `<g transform="translate(815 615) scale(${mola((t - T) / .24) * (1 + .04 * Math.sin(t * 22))}) translate(-815 -615)">${explosao(815, 615, 168, '#@!%?!', 92, 9)}</g>` : '';
+    return { vista: 'bancada', blur: 1.5 + 3.5 * z, zoom3d: 1.02 + .1 * z, svg:
+      mundo(atras + lado + boneco(540 + treme, 940 + Math.abs(treme), 1.22, { pele: 'clara', forma: 'redonda', kit: 'porto', humor: 'raiva', cabelo: 'curto', pintura: true, bracos: 'punhos' }) + frente) +
+      foco + piii + balao + (t >= T && t < T + .12 ? `<rect width="1080" height="1920" fill="#fff" opacity="${.26 * (1 - (t - T) / .12)}"/>` : '') +
+      txt('PORTO GANHOU', 540, 318, 136) + txt('E CHORA?', 540, 470, 150, AMB) +
+      (t >= .75 ? legenda(['O', 'PORTO', 'GANHOU'], t < 1 ? 0 : t < 1.35 ? 1 : 2) : '') }; },
   '2_ponte': () => ({ vista: 'bancada', blur: 8, svg:
     boneco(540, 1080, 1.0, { pele: 'clara', forma: 'redonda', kit: 'porto', humor: 'raiva', cabelo: 'curto', pintura: true, bracos: 'punhos' }) +
     cartao(185, 820, -18, 1.2) + cartao(895, 820, 18, 1.2) +

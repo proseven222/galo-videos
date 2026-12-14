@@ -10,7 +10,7 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}ca
 <script>${three}</script><script>${fs.readFileSync(D + '/estadio.js', 'utf8')}\n${fs.readFileSync(D + '/bonecos.js', 'utf8')}\n${fs.readFileSync(D + '/cenas.js', 'utf8')}
 const E3 = estadio(document.getElementById('c')), LOGO = 'data:image/webp;base64,${b64(R + '/tools/edit/galo_logo.webp')}';
 window.mostrar = async (n, t) => { const q = CENAS[n]; let r; const v = { '1_gancho': 'bancada', '2_ponte': 'bancada', '3_pontos': 'alto', '4_queixa': 'lado', '5_agua': 'baliza', '6_samu': 'bancada', '7_vermelhos': 'centro', '8_pergunta': 'bancada' }[n];
-  E3.draw(v); r = q(E3, t); document.getElementById('c').style.transform = t === undefined ? 'none' : 'scale(' + (1 + .025 * t) + ')'; document.getElementById('c').style.filter = r.blur ? 'blur(' + r.blur + 'px)' : 'none';
+  E3.draw(v); r = q(E3, t); document.getElementById('c').style.transform = 'scale(' + (r.zoom3d || (t === undefined ? 1 : 1 + .025 * t)) + ')'; document.getElementById('c').style.filter = r.blur ? 'blur(' + r.blur + 'px)' : 'none';
   document.getElementById('s').innerHTML = r.svg + '<image href="' + LOGO + '" x="866" y="40" width="170" opacity=".55"/>'; await document.fonts.ready; };
 window.NOMES = Object.keys(CENAS); document.fonts.load('100px Anton').then(() => window.READY = true);</script>`;
 (async () => {

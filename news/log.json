@@ -1439,7 +1439,7 @@
    "titulo_ecra": "PORTO GANHOU / E CHORA?",
    "ponte": "E AO / INTERVALO?",
    "tipo_fecho": "escolha",
-   "estado": "rascunho",
+   "estado": "publicado",
    "proposta": "news/propostas/920.md",
    "guiao_revisto": "2026-12-14, a pedido do João (mais retenção e discussão)",
    "em_producao_em": "2026-12-14T10:30:00Z",
@@ -1454,7 +1454,8 @@
    "ficheiro": "videos/noticias/galo_news_porto-estrela_v920.mp4",
    "post_id": "6b1fc637046f24a80464672e",
    "rascunho_criado_em": "2026-12-14T10:34:31Z",
-   "nota_estado": "rascunho no Buffer (sem publicar); v2: som de estádio 5% mais baixo e três correções de imagem"
+   "nota_estado": "publicado pelo João fora deste registo do Buffer (o rascunho 6b1fc637046f24a80464672e continuava como rascunho); legenda usada não verificada",
+   "publicado_em": "2026-12-14 (confirmado pelo João; hora e link não verificados)"
   },
   {
    "id": 921,

@@ -63,7 +63,7 @@ if V2:
 else:
     ev.append(f"Dialogue: 2,{T(0)},{T(3.45)},Hook,,0,0,0,,{{\\an5\\pos(540,330)\\fscx88\\fscy88\\t(0,120,\\fscx108\\fscy108)\\t(120,240,\\fscx100\\fscy100)\\fad(0,200)}}{H[0]}\\N{{\\1c{ACT}}}{H[1]}")
 if S:
-    ev.append(f"Dialogue: 2,{T(1.45)},{T(HEND)},Tag,,0,0,0,,{{\\an5\\pos(540,{730 if V2 else 560})\\frz-3\\fscx60\\fscy60\\t(0,120,\\fscx114\\fscy114)\\t(120,220,\\fscx100\\fscy100)\\fad(0,{80 if V2 else 200})}}  {S[0]}\\N  {S[1]}  ")
+    ev.append(f"Dialogue: 2,{T(1.45)},{T(HEND)},Tag,,0,0,0,,{{\\an5\\pos(540,{max(730, max(470,330+hfs)+hfs+150) if V2 else 560})\\frz-3\\fscx60\\fscy60\\t(0,120,\\fscx114\\fscy114)\\t(120,220,\\fscx100\\fscy100)\\fad(0,{80 if V2 else 200})}}  {S[0]}\\N  {S[1]}  ")
 if C:
     CE=2.45 if BT else 2.95          # v2: o número final fica ~0,6 s no ecrã antes da ponte (igual em sfx.py)
     CF,CY,LF,LY=(260,920,84,1120) if V2 else (170,960,72,1100)

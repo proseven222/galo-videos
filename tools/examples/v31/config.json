@@ -1,0 +1,197 @@
+{
+ "abertura": 2,
+ "hook": [
+  "POR QUE UMA IGREJA",
+  "FEITA DE OSSOS?"
+ ],
+ "stamp": [
+  "O QUE A ESCOLA",
+  "NÃO TE CONTOU"
+ ],
+ "bridge": {
+  "text": "QUANTAS PESSOAS\nNAS PAREDES?"
+ },
+ "desafio": {
+  "at": {
+   "word": "Desafio:"
+  },
+  "until": {
+   "word": "resposta?"
+  }
+ },
+ "amanha": {
+  "at": {
+   "word": "AMANHÃ"
+  },
+  "text": "A BIBLIOTECA\nDOS MORCEGOS"
+ },
+ "versus": [
+  {
+   "at": {
+    "word": "Entravas"
+   },
+   "text": "ENTRAVAS?",
+   "x": 320
+  },
+  {
+   "at": {
+    "word": "fugias?"
+   },
+   "text": "FUGIAS?",
+   "x": 770
+  }
+ ],
+ "versus_end": {
+  "word": "AMANHÃ"
+ },
+ "tags": [
+  {
+   "at": {
+    "word": "Capela",
+    "off": -0.1
+   },
+   "text": "CAPELA DOS OSSOS\nÉVORA",
+   "dur": 2.6,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "frades"
+   },
+   "text": "FRADES\nFRANCISCANOS",
+   "dur": 1.4,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "século"
+   },
+   "text": "SÉCULO XVI",
+   "dur": 1.9,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "Mas"
+   },
+   "text": "ENTÃO PARA\nQUÊ?",
+   "dur": 1.6,
+   "kind": "t"
+  },
+  {
+   "at": {
+    "word": "dois"
+   },
+   "text": "DOIS CORPOS\nEM VITRINES",
+   "dur": 2.2,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "Cerca"
+   },
+   "text": "CERCA DE\n5 MIL PESSOAS",
+   "dur": 1.6,
+   "kind": "p"
+  },
+  {
+   "at": {
+    "word": "entrada"
+   },
+   "text": "O AVISO\nÀ ENTRADA",
+   "dur": 2.0,
+   "kind": "d"
+  }
+ ],
+ "keywords": [
+  "cinco",
+  "Capela",
+  "caveiras",
+  "franciscanos",
+  "espaço",
+  "assustar",
+  "morte",
+  "vitrines",
+  "criança",
+  "avisam",
+  "esperamos",
+  "fugias"
+ ],
+ "alert_words": [
+  "caveiras",
+  "morte",
+  "corpos",
+  "esperamos"
+ ],
+ "sfx": [
+  {
+   "at": 0.05,
+   "kind": "belllo",
+   "gain": 0.6
+  },
+  {
+   "at": 1.45,
+   "kind": "rustle",
+   "gain": 0.35
+  },
+  {
+   "at": 10.95,
+   "kind": "clack",
+   "gain": 0.45
+  },
+  {
+   "at": 12.7,
+   "kind": "clack",
+   "gain": 0.4
+  },
+  {
+   "at": 19.16,
+   "kind": "riser",
+   "gain": 0.45
+  },
+  {
+   "at": 31.3,
+   "kind": "stab",
+   "gain": 0.6
+  },
+  {
+   "at": 24.1,
+   "kind": "bell",
+   "gain": 0.5
+  },
+  {
+   "at": 34.58,
+   "kind": "belllo",
+   "gain": 0.55
+  },
+  {
+   "at": 42.35,
+   "kind": "pop",
+   "gain": 0.5
+  },
+  {
+   "at": 42.4,
+   "kind": "rustle",
+   "gain": 0.4
+  }
+ ],
+ "loops": [
+  {
+   "kind": "heartbeat",
+   "from": 17.9,
+   "to": 20.0,
+   "every": 0.9,
+   "gain": 0.35
+  },
+  {
+   "kind": "heartbeat",
+   "from": 34.6,
+   "to": 38.0,
+   "every": 0.9,
+   "gain": 0.35
+  }
+ ],
+ "music": "dark",
+ "punch_gap": 2.0,
+ "loop_end": true
+}

@@ -1749,6 +1749,16 @@
    "sensivel": false,
    "motivo_classificacao": "falha técnica; sem vítimas, crimes, acusações, menores ou saúde",
    "estado": "proposta"
+  },
+  {
+   "id": 925,
+   "data": "2026-12-14",
+   "hora_inicio": "17:30",
+   "chave": "benfica-braga-2026-12-14",
+   "tema": "Liga: Benfica-Braga (14/12, 20:15): polémicas, resultado e distância para o Porto",
+   "categoria": "Futebol e desporto",
+   "estado": "reservado (conversa com o João)",
+   "nota": "Pedido do João em conversa: vídeo de 20-25 s no fim do jogo. É tratado nessa conversa; o radar das 22:40 não deve propor este jogo."
   }
  ]
 }

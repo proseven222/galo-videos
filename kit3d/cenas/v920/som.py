@@ -51,9 +51,8 @@ p(0, vento(.36), .50); p(.34, grave(.7), .66); p(.34, multidao(.8, .02, .5, 400,
 for t in [1.02, 2.05, 6.58, 8.90, 10.64, 14.30, 16.80, 21.62, 23.36]: p(t - .13, vento(.26), .34)
 p(T(3), pop(700), .45); p(2.05, chora(.45), .20); p(T(9) - .03, apito(.34), .34)
 p(3.22, grave(.45), .55); p(3.22, vento(.3, False), .35); p(3.34, apito(.18), .25)
-for i in range(9): p(3.40 + i * .065, tique(), .26)
 p(4.55, pop(430), .42)
-for i in range(3): p(T(13) + i * .14, pop(560 + i * 130), .42)
+for i in range(3): p(T(16) - .32 + i * .14, pop(560 + i * 130), .42)
 p(T(16) - .04, ding(1047), .42); p(T(16) - .04, grave(.4), .48)
 p(6.62, pop(300, .2), .40); p(T(21) - .03, grave(.6, 150, 45), .62); p(T(21) - .03, multidao(.9, .03, .5, 200, 1500), .30)
 p(T(26) - .03, trovao(), .62)
@@ -83,6 +82,7 @@ for k in range(int(DUR / passo) + 1):
     fundo[i:i + len(x)] += x[:N - i]
 env = lp(np.abs(voz), 6); env = np.clip(env / (np.percentile(env, 90) + 1e-9), 0, 1)
 fundo *= 1 - .45 * env; fx *= 1 - .22 * env
+fundo *= .95                                             # som de estádio 5% mais baixo (pedido do João)
 sus = np.ones(N); a, b = int(18.15 * SR), int(19.28 * SR); sus[a:b] = .45; k = np.hanning(int(.08 * SR)); sus = np.convolve(sus, k / k.sum(), 'same'); fundo *= sus; fx *= sus
 a, b = int(18.15 * SR), int(19.12 * SR); g = np.ones(N); g[a:b] = 1.45; voz = voz * np.convolve(g, k / k.sum(), 'same')   # sussurro percetível
 # censura: apito de 1 kHz sobre "raio"

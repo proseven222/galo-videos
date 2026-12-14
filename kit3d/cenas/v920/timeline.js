@@ -39,9 +39,9 @@ function choraArbitro(t) { const tr = Math.sin(t * 44) * 6, a = em(t, T(9) - .12
     (a > 0 ? G(175 - (1 - a) * 500, 700, .52, arbitrito('susto', 12), -12) + cartao(355 - (1 - a) * 500, 660, 14, 1.0) : '') }; }
 
 function pontos(t) {
-  const t0 = 3.22, tit = 4.55, sobe = T(13), tres = T(16) - .04;
+  const t0 = 3.22, tit = 4.55, sobe = T(16) - .32, tres = T(16) - .04;
   const carta = (x, cor, kit, nome, dx) => `<g transform="translate(${dx} 0)"><rect x="${x - 215}" y="668" width="430" height="518" rx="40" fill="${cor}" stroke="#fff" stroke-width="10"/><rect x="${x - 185}" y="698" width="60" height="458" rx="30" fill="#fff" opacity=".12"/>` + camisola(x, 712, .54, kit) + txt(nome, x, 990, 92) + '</g>';
-  const entra = sai((t - t0) / .3), n40 = Math.round(40 * sai((t - t0 - .15) / .55)), subiu = t >= sobe, n = subiu ? Math.min(37, 35 + Math.floor((t - sobe) / .14)) : 34;
+  const entra = sai((t - t0) / .3), subiu = t >= sobe, n = subiu ? Math.min(37, 35 + Math.floor((t - sobe) / .14)) : 34;
   const salto = Math.sin(cl((t - tres) / .5) * Math.PI) * 60, ok = t >= tres;
   const flash = t >= tres && t < tres + .35 ? `<circle cx="780" cy="1095" r="${80 + (t - tres) * 900}" fill="none" stroke="${AMB}" stroke-width="${22 * (1 - (t - tres) / .35)}"/>` : '';
   const sai2 = sai((t - tit + .12) / .12);
@@ -50,7 +50,7 @@ function pontos(t) {
   return { vista: 'alto', blur: 8, foco: ok ? [780, 1060, 1 + .1 * sai((t - tres) / .25)] : null, top: ponte + titulo, svg:
     G(300 - (1 - entra) * 600, 592, .41, cabeca({ pele: 'clara', forma: 'redonda', cabelo: 'curto', humor: subiu ? 'choro' : 'raiva', pintura: true })) +
     G(780 + (1 - entra) * 600, 592 - salto * .5, .41, cabeca({ pele: 'bronze', forma: 'longa', cabelo: 'risca', cor: '#15100c', humor: subiu ? 'alegre' : 'raiva' })) +
-    carta(300, '#1553c4', 'porto', 'PORTO', -(1 - entra) * 600) + txt(String(n40), 300 - (1 - entra) * 600, 1150, 180) +
+    carta(300, '#1553c4', 'porto', 'PORTO', -(1 - entra) * 600) + txt('40', 300 - (1 - entra) * 600, 1150, 180) +
     carta(780, '#c8202d', 'benfica', 'BENFICA', (1 - entra) * 600) +
     (subiu ? txt('34', 662, 1140, 110, '#ffb9be') + L('M610 1100 L715 1096', 12, '#fff') + txt('➜', 772, 1125, 72) + flash + pop(895, 1095, em(t, sobe, .3), txt(String(n), 895, 1155, 170, AMB)) : txt('34', 780 + (1 - entra) * 600, 1150, 180)) +
     (t > T(12) ? pop(540, 1255, em(t, T(12), .26) * (ok ? 1 + .25 * Math.max(0, 1 - (t - tres) / .3) : 1), placa(ok ? 'DIFERENÇA: 3' : 'DIFERENÇA: 6', 540, 1272, 78, ok ? '#c8202d' : '#0b1030', '#fff')) : '') };
@@ -123,7 +123,7 @@ function barriga(t, comLagrimas = true) { const b = 1 + .12 * Math.sin(cl((t - T
     G(540, 1255, b, `<clipPath id="bz"><ellipse cx="0" cy="0" rx="330" ry="198"/></clipPath><ellipse cx="0" cy="0" rx="330" ry="198" fill="#f7f9ff"/><g clip-path="url(#bz)">${[-5, -3, -1, 1, 3, 5].map(i => `<path d="M${i * 62 - 31} -250 q${i * 16} 250 0 500 h62 q${i * 16} -250 0 -500Z" fill="#1553c4"/>`).join('')}<path d="M90 -250 C360 -60 300 180 60 260 L360 260 L360 -250Z" fill="#000" opacity=".2"/></g><ellipse cx="0" cy="0" rx="330" ry="198" fill="none" ${SK(9)}/>` + E(-6, 115, 17, 23, '#8a5538', SK(5))) +
     punho(225, 1300 + Math.sin(t * 13) * 14, 'clara', 62, 1.5) + punho(855, 1300 - Math.sin(t * 13) * 14, 'clara', -62, 1.5); }
 function cheia(t) { return { vista: 'bancada', blur: 8, svg: barriga(t),
-    top: pop(540, 290, em(t, T(58) - .06), txt('O PORTO', 385, 330, 124)) + pop(755, 290, em(t, T(60) - .05), txt('CHORA', 755, 330, 124)) +
+    top: pop(540, 290, em(t, T(58) - .06), txt('O PORTO', 368, 330, 124)) + pop(772, 290, em(t, T(60) - .05), txt('CHORA', 772, 330, 124)) +
       pop(540, 450, em(t, T(62) - .08), txt('DE BARRIGA', 540, 478, 144, AMB)) + pop(540, 600, em(t, T(63) - .06), txt('CHEIA?', 540, 632, 156, AMB)) }; }
 function manda(t) { const vai = (Math.sin(t * 14) + 1) * 16, chip = (x, cor, texto, t0, cx) => pop(cx, 1505, em(t, t0) * (1 + .04 * Math.sin(t * 15 + cx)), `<rect x="${x}" y="1440" width="370" height="130" rx="65" fill="${cor}" stroke="#fff" stroke-width="8"/>` + txt(texto, cx, 1532, 70, '#fff', { sw: 0 }));
   return { vista: 'bancada', blur: 8, svg: barriga(t) + chip(150, '#1553c4', 'TEM RAZÃO', T(65) - .1, 335) + chip(560, '#d5202c', 'CHORA', T(67) - .05, 745),

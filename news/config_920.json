@@ -18,5 +18,6 @@
   "audio.py",
   "video.js",
   "som.py"
- ]
+ ],
+ "masterizacao": "volume=1.0dB,alimiter=limit=0.75:level=disabled (ganho fixo; o loudnorm dinâmico subia o fundo nas pausas)"
 }

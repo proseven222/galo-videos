@@ -1,0 +1,22 @@
+{
+ "hook": [
+  "PORTO GANHOU",
+  "E CHORA?"
+ ],
+ "bridge": {
+  "text": "E AO\nINTERVALO?"
+ },
+ "punch_gap": 2.0,
+ "loop_end": true,
+ "voz": {
+  "voice_id": "BMx0x1OMlUwe9Nnvy96U",
+  "modelo": "eleven_v4",
+  "velocidade": 1.08,
+  "censura": "apito sobre «raio»"
+ },
+ "montagem": [
+  "audio.py",
+  "video.js",
+  "som.py"
+ ]
+}

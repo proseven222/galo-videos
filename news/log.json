@@ -1436,12 +1436,13 @@
    ],
    "sensivel": false,
    "anti_repeticao": "Nada no registo nem no Buffer (7 dias) sobre este jogo.",
-   "titulo_ecra": "PORTO GANHA / E CHORA?",
+   "titulo_ecra": "PORTO GANHOU / E CHORA?",
    "ponte": "E AO / INTERVALO?",
    "tipo_fecho": "escolha",
-   "estado": "proposta",
+   "estado": "em produção",
    "proposta": "news/propostas/920.md",
-   "guiao_revisto": "2026-12-14, a pedido do João (mais retenção e discussão)"
+   "guiao_revisto": "2026-12-14, a pedido do João (mais retenção e discussão)",
+   "em_producao_em": "2026-12-14T10:30:00Z"
   },
   {
    "id": 921,

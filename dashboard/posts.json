@@ -275,7 +275,7 @@
    "video": 27,
    "date": "2026-12-13",
    "time": "18:00",
-   "status": "scheduled",
+   "status": "published",
    "title": "Boitatá, a cobra de fogo (lenda do Brasil)",
    "tiktokTitle": "🔥 Boitatá, a cobra de fogo",
    "hookStyle": "A · Pergunta chocante (abertura v2, fórmula do v17, sem contador)",
@@ -329,6 +329,21 @@
    "bufferPostId": "6b1e76e974fb1334094749c7",
    "duration": 51.9,
    "description": "🇵🇹 Portugal ainda reclama uma cidade que está na Espanha.\n\nÉ Olivença. O Tratado de Alcanizes, de 1297, a deu a Portugal. Mais tarde passou a ser administrada pela Espanha, e Portugal mantém a reivindicação. Tema sensível: aqui, só os fatos.\n\nVocê conhecia essa história? 👇\n\nSiga para a próxima história improvável! 🐔\n\n#olivenca #fronteira #historia\n\n⚠️ Vídeo feito com IA."
+  },
+  {
+   "id": "v31",
+   "video": 31,
+   "date": "2026-12-17",
+   "time": "18:00",
+   "status": "scheduled",
+   "title": "Capela dos Ossos (Évora, século XVI)",
+   "tiktokTitle": "💀 Por que uma igreja feita de ossos?",
+   "hookStyle": "A · Pergunta + Desafio do Galo (1.º; sem a imagem IA)",
+   "hookText": "POR QUE UMA IGREJA / FEITA DE OSSOS? · QUANTAS PESSOAS NAS PAREDES?",
+   "videoUrl": "https://raw.githubusercontent.com/proseven222/galo-videos/main/videos/galo_capela_ossos_v31.mp4",
+   "bufferPostId": "6b1fc846a7d3caaf47fd84d0",
+   "duration": 47.9,
+   "description": "💀 Aposto que tu não aguentavas cinco minutos aqui dentro.\n\nNa Capela dos Ossos, em Évora, ossos e caveiras cobrem as paredes e os pilares. E à entrada há um aviso para ti.\n\nEntravas ou fugias? 👇 Marca o amigo que fugia primeiro.\n\nSiga para a próxima história improvável! 🐔\n\n#capeladosossos #evora #historia\n\n⚠️ Vídeo feito com IA."
   }
  ]
 }

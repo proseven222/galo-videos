@@ -1,6 +1,6 @@
 {
- "next_video": 31,
- "next_publish_date": "2026-12-17",
+ "next_video": 32,
+ "next_publish_date": "2026-12-18",
  "timezone": "Europe/Lisbon",
  "publish_time": "18:00",
  "buffer_channel_id": "6b059f178541f09ecb8a802e",
@@ -203,6 +203,15 @@
    "hook_text": "CIDADE NA ESPANHA, / PORTUGAL RECLAMA",
    "file": "videos/galo_olivenca_v30.mp4",
    "note": "2D sépia (RUNBOOK; 3D na tarefa diária só com OK do João); abertura v2 + fórmula v17 + 3.1.6; ponte QUEM MANDA LÁ, NA PRÁTICA?; 24 planos (média 2,16 s, máx. 3,6 s); reviravolta em 'resolveu'; tense; versus SABIA!/NÃO SABIA; 51,9 s, -1,4 dBTP, 61 MB"
+  },
+  {
+   "video": 31,
+   "date": "2026-12-17",
+   "post_id": "6b1fc846a7d3caaf47fd84d0",
+   "hook_style": "A-pergunta chocante + Desafio do Galo",
+   "hook_text": "POR QUE UMA IGREJA / FEITA DE OSSOS?",
+   "file": "videos/galo_capela_ossos_v31.mp4",
+   "note": "1.º do formato Desafio (3.1.5); SEM o teste da imagem IA (assets/v31_ia.png não existe no repositório); selo O QUE A ESCOLA NÃO TE CONTOU; ponte QUANTAS PESSOAS NAS PAREDES?; descrição sem o número da resposta; 26 planos (média 1,84 s, máx. 3,7 s); reviravolta em 'resposta?'; dark + sino/coração; 47,9 s, -1,4 dBTP, -14,2 LUFS, 56 MB"
   }
  ],
  "errors": [

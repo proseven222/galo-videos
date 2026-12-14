@@ -1647,7 +1647,8 @@
    ],
    "sensivel": false,
    "motivo_classificacao": "dados oficiais agregados, sem casos concretos nem menores identificados; a contestação da contagem é dita sem a acusação",
-   "estado": "proposta"
+   "estado": "proposta",
+   "variante_B": "guião 923B em news/narr.json, pedido pelo João a 14/12 (forte, com acusação atribuída e pergunta para comentários); produzir com 'gera 923B'"
   },
   {
    "id": 924,

@@ -2,15 +2,6 @@
  "items": [
   {
    "data": "2026-12-14",
-   "hora_provavel": "madrugada/manhã",
-   "tema": "Avioneta na Galiza: recuperação do aparelho e dos corpos",
-   "termo": "avioneta Galiza",
-   "verificar": "22:40 de 14/12",
-   "fonte": "https://executivedigest.sapo.pt/problema-tecnico-suspense-resgate-dos-corpos-e-da-avioneta-que-caiu-na-galiza/",
-   "nota": "15:40: retomada ao amanhecer; nenhuma página lida confirma corpos ou aeronave retirados (última: 11:01). Só vídeo com a recuperação concluída. Sensível."
-  },
-  {
-   "data": "2026-12-14",
    "hora_provavel": "semana de 14/12, dia por confirmar",
    "tema": "Governo apresenta a reforma da educação aos diretores das escolas",
    "termo": "reforma da educação",
@@ -26,15 +17,6 @@
    "verificar": "15:40 de 15/12",
    "fonte": "https://eco.sapo.pt/2026/12/11/tripulantes-da-easyjet-convocam-greve-de-cinco-dias-para-o-final-do-ano/",
    "nota": "Ver proposta 904. A greve de 19 a 23/12 foi desconvocada a 18/11. 15:40 de 14/12: nada novo."
-  },
-  {
-   "data": "2026-12-14",
-   "hora_provavel": "noite (jogo às 20:15)",
-   "tema": "Liga: Benfica-SC Braga, sem Durán (um jogo de castigo; Benfica contesta)",
-   "termo": "Benfica Braga",
-   "verificar": "22:40 de 14/12",
-   "fonte": "https://diadejogo.pt/noticias/benfica-sobre-duran-timing-nao-e-certamente-inocente-2026-12-11",
-   "nota": "O castigo saiu a 11/12 antes da janela de hoje; só vídeo com o jogo ou facto novo."
   },
   {
    "data": "2026-12-14",
@@ -55,24 +37,6 @@
    "nota": "15:40 de 14/12: nada confirmado nas pesquisas."
   },
   {
-   "data": "2026-12-14",
-   "hora_provavel": "noite",
-   "tema": "Falha da Meta: causa revelada ou nova falha",
-   "termo": "WhatsApp em baixo",
-   "verificar": "22:40 de 14/12",
-   "fonte": "https://www.maistecnologia.com/instagram-facebook-e-whatsapp-voltam-apos-falha-global/",
-   "nota": "Ver proposta 924."
-  },
-  {
-   "data": "2026-12-14",
-   "hora_provavel": "noite",
-   "tema": "FPF: reação de Proença à rutura de Madaíl por causa de Marques Mendes",
-   "termo": "Pedro Proença",
-   "verificar": "22:40 de 14/12",
-   "fonte": "https://observador.pt/2026/12/14/novo-caso-na-fpf-gilberto-madail-retira-apoio-a-proenca-apos-escolha-de-marques-mendes-para-o-conselho-superior/",
-   "nota": "15:40: nota 7, fora. Só com reação ou desenvolvimento forte."
-  },
-  {
    "data": "2026-12-15",
    "hora_provavel": "terça-feira",
    "tema": "Orçamento do Estado 2027 segue para promulgação do Presidente (20 dias para decidir)",
@@ -91,13 +55,40 @@
    "nota": "Proposta de outubro: +1,5% no mercado regulado (só título de pesquisa). A data de 15/12 é a regra habitual da ERSE; confirmar."
   },
   {
+   "data": "2026-12-15",
+   "hora_provavel": "manhã",
+   "tema": "Avioneta na Galiza: buscas pelo terceiro ocupante",
+   "termo": "avioneta Galiza",
+   "verificar": "07:40 e 15:40 de 15/12",
+   "fonte": "https://elprogreso.es/galicia/recuperan-dos-tres-cuerpos-avioneta-siniestrada-oia/202612142112382020771.html",
+   "nota": "Ver proposta 928. Sensível. Só com novidade sobre o terceiro ocupante."
+  },
+  {
+   "data": "2026-12-15",
+   "hora_provavel": "dia",
+   "tema": "Inspeções automóveis: os 12 detidos ouvidos pelo juiz (medidas de coação)",
+   "termo": "inspeção automóvel",
+   "verificar": "15:40 e 22:40 de 15/12",
+   "fonte": "https://observador.pt/2026/12/14/inspecao-falhada-pj-detem-12-suspeitos-por-alegado-esquema-de-corrupcao-em-centros-de-inspecao-automovel-na-margem-sul/",
+   "nota": "Detenções a 14/12 de manhã; sensível (suspeitas). Data das medidas por confirmar."
+  },
+  {
+   "data": "2026-12-15",
+   "hora_provavel": "tarde (hora por confirmar)",
+   "tema": "Óscares: listas curtas (há curtas de animação portuguesas na corrida)",
+   "termo": "Óscares curtas portuguesas",
+   "verificar": "22:40 de 15/12",
+   "fonte": "https://www.nacionale.com/en/articles/when-are-oscar-shortlists-2027-announced-99th-oscars-categories-time",
+   "nota": "Data vista só no título de pesquisa; confirmar na Academia."
+  },
+  {
    "data": "2026-12-16",
    "hora_provavel": "dia (avisos podem sair a 14 ou 15)",
    "tema": "Regresso da chuva ao continente, por vezes forte (previsão do IPMA)",
    "termo": "chuva quarta-feira",
    "verificar": "15:40 de 14/12 e 15:40 de 15/12",
    "fonte": "https://www.dn.pt/sociedade/chuva-regressa-na-prxima-semana-em-todo-o-territrio-continental",
-   "nota": "Ainda sem avisos; só vídeo com aviso laranja ou vermelho."
+   "nota": "22:40 de 14/12: só aviso amarelo de chuva em Braga para 16/12 (9h-15h, PressNET). Só vídeo com aviso laranja ou vermelho."
   },
   {
    "data": "2026-12-16",
@@ -125,6 +116,15 @@
    "verificar": "22:40 de 17/12",
    "fonte": "https://www.rtp.pt/noticias/taca-de-portugal/sporting-joga-oitavos-da-taca-em-16-de-dezembro-fc-porto-e-benfica-no-dia-seguinte_d1781669",
    "nota": "Fonte de 25/11; confirmar horas."
+  },
+  {
+   "data": "2026-12-17",
+   "hora_provavel": "a partir de quinta-feira",
+   "tema": "Greve dos maquinistas da CP: serviços mínimos, comboios suprimidos (18/12 total)",
+   "termo": "greve CP",
+   "verificar": "15:40 de 16/12, 07:40 de 17 e 18/12",
+   "fonte": "https://observador.pt/2026/12/14/cp-maquinistas-avancam-com-greve-total-na-sexta-feira-e-na-passagem-de-ano/",
+   "nota": "Ver proposta 926. Facto novo: decisão do Tribunal Arbitral sobre serviços mínimos."
   },
   {
    "data": "2026-12-18",
@@ -161,6 +161,15 @@
    "verificar": "15:40 de 21/12",
    "fonte": "https://pt.euronews.com/2026/12/13/portugal-tripulantes-de-cabine-da-easyjet-e-ryanair-anunciam-greves-para-a-quadra-natalici",
    "nota": "Confirmada por Euronews (13/12). É pessoal de terra, não de cabine."
+  },
+  {
+   "data": "2026-12-31",
+   "hora_provavel": "04:00",
+   "tema": "Greve total no Metro do Porto na passagem de ano (31/12 a 2/1)",
+   "termo": "greve Metro do Porto",
+   "verificar": "15:40 de 28/12",
+   "fonte": "https://dn.pt/local-geral/maquinistas-convocam-greve-total-no-metro-do-porto-no-perodo-da-passagem-de-ano",
+   "nota": "Pré-aviso do SMAQ; Metro Sul do Tejo de 22/12 a 1/1."
   },
   {
    "data": "2027-01-04",

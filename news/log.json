@@ -1,5 +1,5 @@
 {
- "ultima_execucao": "2026-12-14T15:40:45Z",
+ "ultima_execucao": "2026-12-14T22:40:17Z",
  "items": [
   {
    "id": 901,
@@ -822,6 +822,19 @@
      "partilhas": 0,
      "tempo_medio_s": 9.23,
      "tempo_medio_sobre_duracao": 0.278
+    },
+    {
+     "tipo": "primeira leitura com 24 h ou mais",
+     "fonte": "Buffer",
+     "lida_em": "2026-12-14T22:42:00Z",
+     "metricsUpdatedAt": "2026-12-14T17:50:00Z",
+     "visualizacoes": 415,
+     "gostos": 21,
+     "comentarios": 1,
+     "partilhas": 0,
+     "tempo_medio_s": 9.11,
+     "duracao_s": 33.2,
+     "tempo_medio_sobre_duracao_pct": 27
     }
    ]
   },
@@ -921,8 +934,22 @@
      "partilhas": 1,
      "tempo_medio_s": 10.5,
      "tempo_medio_sobre_duracao": 0.327
+    },
+    {
+     "tipo": "primeira leitura com 24 h ou mais",
+     "fonte": "Buffer",
+     "lida_em": "2026-12-14T22:42:00Z",
+     "metricsUpdatedAt": "2026-12-14T17:50:00Z",
+     "visualizacoes": 505,
+     "gostos": 9,
+     "comentarios": 0,
+     "partilhas": 1,
+     "tempo_medio_s": 10.55,
+     "duracao_s": 32.1,
+     "tempo_medio_sobre_duracao_pct": 33
     }
-   ]
+   ],
+   "nota_factual": "14/12 22:40: só dois corpos recuperados da avioneta; buscas continuam pelo terceiro ocupante (Lusa, Europa Press). O vídeo afirma que os três foram encontrados dentro da avioneta. João avisado; nada alterado. Ver proposta 928."
   },
   {
    "id": 913,
@@ -1116,6 +1143,20 @@
      "partilhas": "não disponível",
      "tempo_medio_s": "não disponível",
      "nota": "o Buffer não atualizou desde antes da publicação (metricsUpdatedAt 13/12 17:43:25Z); os zeros não são valores reais"
+    },
+    {
+     "tipo": "primeira leitura com valores (dados com menos de 24 h)",
+     "fonte": "Buffer",
+     "lida_em": "2026-12-14T22:42:00Z",
+     "metricsUpdatedAt": "2026-12-14T17:50:00Z",
+     "visualizacoes": 369,
+     "gostos": 4,
+     "comentarios": 1,
+     "partilhas": 0,
+     "tempo_medio_s": 4.96,
+     "duracao_s": 31.35,
+     "tempo_medio_sobre_duracao_pct": 16,
+     "nota": "dados do Buffer com cerca de 21 h; não conta como leitura de 24 h"
     }
    ]
   },
@@ -1518,6 +1559,19 @@
       820,
       720
      ]
+    },
+    {
+     "tipo": "leitura Buffer (dados com ~7 h)",
+     "fonte": "Buffer",
+     "lida_em": "2026-12-14T22:42:00Z",
+     "metricsUpdatedAt": "2026-12-14T17:50:00Z",
+     "visualizacoes": 6382,
+     "gostos": 128,
+     "comentarios": 5,
+     "partilhas": 19,
+     "tempo_medio_s": 15.32,
+     "duracao_s": 24.83,
+     "tempo_medio_sobre_duracao_pct": 62
     }
    ]
   },
@@ -1569,7 +1623,7 @@
    "titulo_ecra": "ALUNOS SEM PROFESSOR: / QUANTOS SÃO?",
    "ponte": "E EM SETEMBRO, / QUANTOS ERAM?",
    "tipo_fecho": "partilha",
-   "estado": "proposta",
+   "estado": "expirada",
    "proposta": "news/propostas/921.md",
    "substituida_por": 923,
    "nota_15h40": "O Ministério divulgou hoje 98.662 alunos sem aulas a alguma disciplina uma semana ou mais em novembro; o guião 921 ficou incompleto. Proposta 923 substitui-a."
@@ -1628,7 +1682,7 @@
    "titulo_ecra": "BIG BROTHER: / SAIU QUEM?",
    "ponte": "COM QUANTOS / VOTOS SAIU?",
    "tipo_fecho": "escolha",
-   "estado": "proposta",
+   "estado": "expirada",
    "proposta": "news/propostas/922.md"
   },
   {
@@ -1759,6 +1813,198 @@
    "categoria": "Futebol e desporto",
    "estado": "reservado (conversa com o João)",
    "nota": "Pedido do João em conversa: vídeo de 20-25 s no fim do jogo. É tratado nessa conversa; o radar das 22:40 não deve propor este jogo."
+  },
+  {
+   "id": 926,
+   "data": "2026-12-14",
+   "hora_inicio": "22:40",
+   "chave": "greve-cp-maquinistas-2026-12-17",
+   "tema": "Greve dos maquinistas da CP de 17 de dezembro a 1 de janeiro (total a 18/12 e na passagem de ano)",
+   "factos_chave": [
+    "greve total na CP a 18/12 (sexta-feira)",
+    "greve total das 20h de 31/12 às 6h de 1/1",
+    "17/12: paragem em serviços específicos",
+    "19 a 23/12: greves parciais nos urbanos de Lisboa",
+    "CP: perturbações de 17/12 a 1/1; reembolso ou troca grátis para Alfa Pendular, Intercidades, Internacional, InterRegional e Regional",
+    "serviços mínimos ainda não definidos"
+   ],
+   "categoria": "Política, economia e bolso",
+   "gatilho": "Utilidade nas próximas 48 horas e dor no bolso",
+   "pontuacao": {
+    "total": 10,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "estava («greve cp», 2 mil+, iniciado cerca de 3 h antes da leitura das ~22:45)",
+   "fontes": [
+    {
+     "link": "https://observador.pt/2026/12/14/cp-maquinistas-avancam-com-greve-total-na-sexta-feira-e-na-passagem-de-ano/",
+     "lido": "2026-12-14, entre as 22:40 e as 22:54 (Lisboa)",
+     "frase": "Os maquinistas irão ainda parar totalmente a partir das 20h00 do dia 31 de dezembro até 06h00 de 1 de janeiro.",
+     "nota": "Lusa, 18:54"
+    },
+    {
+     "link": "https://www.diariocoimbra.pt/2026/12/14/maquinistas-da-cp-convocam-greves-totais-e-parciais-entre-17-de-dezembro-e-1-de-janeiro/",
+     "lido": "2026-12-14, entre as 22:40 e as 22:54 (Lisboa)",
+     "frase": "greve total na CP para sexta-feira, 18 de dezembro",
+     "nota": "texto próprio a partir do comunicado do SMAQ, 18:18"
+    },
+    {
+     "link": "https://executivedigest.sapo.pt/maquinistas-convocam-greves-na-cp-metro-do-porto-e-metro-sul-durante-o-natal-e-passagem-de-ano/",
+     "lido": "2026-12-14, entre as 22:40 e as 22:54 (Lisboa)",
+     "frase": "paralisações parciais a 17 de dezembro, abrangendo serviços específicos",
+     "nota": "texto próprio, 16:12"
+    },
+    {
+     "link": "https://www.cmjornal.pt/sociedade/detalhe/cp-alerta-para-perturbacoes-devido-a-greve-dos-maquinistas-a-partir-de-quinta-feira",
+     "lido": "2026-12-14, entre as 22:40 e as 22:54 (Lisboa)",
+     "frase": "a CP permitirá o reembolso, no valor total do bilhete adquirido",
+     "nota": "Lusa, 19:04, a citar o aviso da CP"
+    },
+    {
+     "link": "https://echoboomer.pt/nova-greve-maquinistas-cp-perturbacoes-1-janeiro",
+     "lido": "2026-12-14, entre as 22:40 e as 22:54 (Lisboa)",
+     "frase": "o reembolso integral do valor pago ou a troca gratuita para outro comboio",
+     "nota": "texto próprio, 19:58"
+    }
+   ],
+   "sensivel": false,
+   "motivo_classificacao": "pré-aviso de greve; sem vítimas, crimes, acusações, menores ou saúde",
+   "anti_repeticao": "Nada sobre greve na CP no registo nem no Buffer nos últimos 7 dias.",
+   "titulo_ecra": "GREVE NA CP / QUE DIAS?",
+   "ponte": "E O BILHETE / JÁ COMPRADO?",
+   "tipo_fecho": "partilha",
+   "estado": "proposta",
+   "proposta": "news/propostas/926.md"
+  },
+  {
+   "id": 927,
+   "data": "2026-12-14",
+   "hora_inicio": "22:40",
+   "chave": "notas-euro-aves-2026-12-14",
+   "tema": "BCE escolhe o desenho das futuras notas de euro: rios e aves",
+   "factos_chave": [
+    "BCE escolheu o tema «Rios e aves: resiliência na diversidade» (14/12)",
+    "desenho do Atelier Goppel-Toperngpong (Alemanha)",
+    "primeiras notas no início da década de 2030; as atuais mantêm o valor",
+    "50 euros: cegonha-branca a sobrevoar um rio com meandros"
+   ],
+   "categoria": "Política, economia e bolso",
+   "gatilho": "Curiosidade e efeito café (aves ou pontes)",
+   "pontuacao": {
+    "total": 9,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 2,
+    "pesquisa": 2
+   },
+   "google_trends": "estava («novas notas euro», 2 mil+, iniciado cerca de 2 h antes da leitura das ~22:45)",
+   "fontes": [
+    {
+     "link": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.pt.html",
+     "lido": "2026-12-14, entre as 22:40 e as 22:54 (Lisboa)",
+     "frase": "baseada no tema “Rios e aves: resiliência na diversidade”, foi selecionada para a próxima série de notas de euro.",
+     "nota": "oficial (BCE), 14/12"
+    },
+    {
+     "link": "https://ominho.pt/eis-as-novas-notas-euro/",
+     "lido": "2026-12-14, entre as 22:40 e as 22:54 (Lisboa)",
+     "frase": "Nota de 50 euros: cegonha-branca a sobrevoar um rio com meandros",
+     "nota": "texto próprio, 18:30, atualizado 19:19"
+    },
+    {
+     "link": "https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.pr250131~611055a567.pt.html",
+     "lido": "2026-12-14, entre as 22:40 e as 22:54 (Lisboa)",
+     "frase": "Uma cegonha-branca a sobrevoar um rio meandriforme num vale fluvial não confinado",
+     "nota": "oficial (BCE), motivos definidos a 31/01/2025"
+    },
+    {
+     "link": "https://pressnet.pt/2026/12/14/novas-notas-de-euro-vao-ter-aves-e-rios-e-chegam-no-inicio-da-decada-de-2030/",
+     "lido": "2026-12-14, entre as 22:40 e as 22:54 (Lisboa)",
+     "frase": "O desenho foi criado por um casal alemão, Gisela Goppel e Florian Toperngpong",
+     "nota": "texto próprio, 17:25"
+    },
+    {
+     "link": "https://www.dn.pt/sociedade/novas-notas-de-euro-reveladas-aves-assume-protagonismo",
+     "lido": "2026-12-14, entre as 22:40 e as 22:54 (Lisboa)",
+     "frase": "combinam rios, aves e instituições europeias para celebrar uma Europa unida que respeita a diversidade e a natureza",
+     "nota": "texto próprio, 18:09"
+    }
+   ],
+   "sensivel": false,
+   "motivo_classificacao": "decisão anunciada pelo BCE; sem vítimas, crimes, acusações, menores ou saúde",
+   "anti_repeticao": "Nada sobre notas de euro no registo nem no Buffer nos últimos 7 dias.",
+   "titulo_ecra": "NOVAS NOTAS / DE EURO",
+   "ponte": "QUE AVE VAI / NA DE CINQUENTA?",
+   "tipo_fecho": "escolha",
+   "estado": "proposta",
+   "proposta": "news/propostas/927.md"
+  },
+  {
+   "id": 928,
+   "data": "2026-12-14",
+   "hora_inicio": "22:40",
+   "chave": "avioneta-galiza-oia-2026-12-12",
+   "tema": "Avioneta na Galiza: aeronave retirada do mar, recuperados dois corpos; buscas continuam pelo terceiro ocupante",
+   "factos_chave": [
+    "aeronave içada pelas 18h35 de Lisboa de 14/12, ao largo de Oia",
+    "recuperados dois corpos do interior; continuam as buscas pelo terceiro ocupante",
+    "cerca de 70 m de profundidade",
+    "segue a bordo do Don Inda para porto, previsivelmente Vigo",
+    "investigação a cargo do tribunal de Tui"
+   ],
+   "categoria": "Sociedade, consumo e alertas",
+   "gatilho": "Reviravolta (muda o que se dizia no sábado)",
+   "pontuacao": {
+    "total": 9,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 2,
+    "pesquisa": 2
+   },
+   "google_trends": "não estava nos termos lidos (RSS com 10 e os primeiros 25 da lista das últimas 24 h)",
+   "fontes": [
+    {
+     "link": "https://www.dn.pt/internacional/iada-aeronave-que-caiu-na-galiza-e-recuperados-dois-corpos",
+     "lido": "2026-12-14, entre as 22:40 e as 22:54 (Lisboa)",
+     "frase": "as buscas continuam para resgatar o terceiro português",
+     "nota": "Lusa, 20:22, atualizado 21:29"
+    },
+    {
+     "link": "https://elprogreso.es/galicia/recuperan-dos-tres-cuerpos-avioneta-siniestrada-oia/202612142112382020771.html",
+     "lido": "2026-12-14, entre as 22:40 e as 22:54 (Lisboa)",
+     "frase": "Hasta el momento se han recuperado de su interior dos cuerpos, mientras que continúa la búsqueda del tercer ocupante.",
+     "nota": "Europa Press, 21:12 (hora de Espanha), atualizado 21:34"
+    },
+    {
+     "link": "https://www.atlantico.net/vigo/recuperados-cuerpos-restos-avioneta-siniestrada_1_20261214-4531521.html",
+     "lido": "2026-12-14, entre as 22:40 e as 22:54 (Lisboa)",
+     "frase": "Las labores para encontrar el cuerpo restante prosiguen.",
+     "nota": "texto próprio, 21:05"
+    },
+    {
+     "link": "https://www.elespanol.com/treintayseis/vigo/20261214/equipos-rescate-trabajan-contrarreloj-reflotar-avioneta-oia-pontevedra/1003744494555_0.html",
+     "lido": "2026-12-14, entre as 22:40 e as 22:54 (Lisboa)",
+     "frase": "se han recuperado dos cuerpos del interior de la aeronave",
+     "nota": "atribuído à Guarda Civil, 20:22, atualizado 20:53"
+    },
+    {
+     "link": "https://www.noticiasaominuto.com/pais/3099526/retirada-aeronave-do-mar-na-galiza-e-recuperados-dois-dos-tres-corpos",
+     "lido": "2026-12-14, entre as 22:40 e as 22:54 (Lisboa)",
+     "frase": "a aeronave foi retirada da água pelas 19h35 locais",
+     "nota": "Lusa, atualizado 21:07"
+    }
+   ],
+   "sensivel": true,
+   "motivo_classificacao": "três mortes num acidente",
+   "anti_repeticao": "Mesmo acontecimento da 912 (publicada). Facto novo importante: o número mudou (a 912 diz que os três corpos foram encontrados dentro da avioneta; hoje só dois foram recuperados e o terceiro ocupante continua a ser procurado).",
+   "titulo_ecra": "AVIONETA NA GALIZA / O RESGATE",
+   "ponte": "O QUE SE DIZIA / NO SÁBADO?",
+   "tipo_fecho": "sóbrio",
+   "estado": "proposta",
+   "proposta": "news/propostas/928.md"
   }
  ]
 }

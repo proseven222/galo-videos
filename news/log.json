@@ -1402,15 +1402,46 @@
      "link": "https://observador.pt/liveblogs/fc-porto-estrela-da-amadora-dragoes-procuram-voltar-as-vitorias-no-campeonato-e-pressionar-benfica/",
      "lido": "2026-12-13, entre 22:41 e 22:49 (Lisboa)",
      "frase": "página anterior ao jogo, com Samu entre os suplentes"
+    },
+    {
+     "link": "https://www.abola.pt/noticias/fc-porto-arrasa-arbitro-do-jogo-com-o-estrela-da-amadora-2026121408313776273",
+     "lido": "2026-12-14, cerca das 09:00 (Lisboa)",
+     "frase": "Desastroso, decidiu sempre no mesmo sentido e condicionou (FC Porto, Dragões Diário)"
+    },
+    {
+     "link": "https://diadejogo.pt/noticias/fc-porto-arrasa-arbitragem-de-joao-goncalves-2026-12-14",
+     "lido": "2026-12-14, cerca das 09:00 (Lisboa)",
+     "frase": "crítica institucional, assinada pelo próprio clube"
+    },
+    {
+     "link": "https://observador.pt/2026/12/13/as-vezes-ha-coisas-estranhas-sim-as-coisas-estranhas-estao-de-volta-farioli-assume-se-furioso-e-diz-que-foi-dificil-jogar-futebol/",
+     "lido": "2026-12-14, cerca das 09:00 (Lisboa)",
+     "frase": "Peço imensa desculpa, mas hoje estou furioso (Farioli)"
+    },
+    {
+     "link": "https://www.dn.pt/desporto/santa-clara-rouba-primeiros-pontos-ao-fc-porto-nos-ltimos-minutos",
+     "lido": "2026-12-14, cerca das 09:00 (Lisboa)",
+     "frase": "Santa Clara 2-2 FC Porto (05/12): Portistas estiveram a vencer por 2-0"
+    },
+    {
+     "link": "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-os-bravos-acorianos-desafiaram-a-furia-espanhola-santa-clara-empata-o-fc-porto/vZcs7qhL/",
+     "lido": "2026-12-14, cerca das 09:00 (Lisboa)",
+     "frase": "Santa Clara 2-2 FC Porto, golos aos 47, 78, 85 e 90+8"
+    },
+    {
+     "link": "https://www.dnoticias.pt/2026/12/14/516234-benfica-obrigado-a-vencer-sporting-braga-para-manter-distancia-para-o-lider/",
+     "lido": "2026-12-14, cerca das 09:00 (Lisboa)",
+     "frase": "Benfica a seis pontos do líder; joga com o Braga às 20:15"
     }
    ],
    "sensivel": false,
    "anti_repeticao": "Nada no registo nem no Buffer (7 dias) sobre este jogo.",
-   "titulo_ecra": "PORTO-ESTRELA / SÓ AOS 85",
+   "titulo_ecra": "PORTO GANHA / E CHORA?",
    "ponte": "E AO / INTERVALO?",
    "tipo_fecho": "escolha",
    "estado": "proposta",
-   "proposta": "news/propostas/920.md"
+   "proposta": "news/propostas/920.md",
+   "guiao_revisto": "2026-12-14, a pedido do João (mais retenção e discussão)"
   },
   {
    "id": 921,

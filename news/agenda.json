@@ -5,25 +5,16 @@
    "hora_provavel": "madrugada/manhã",
    "tema": "Avioneta na Galiza: recuperação do aparelho e dos corpos",
    "termo": "avioneta Galiza",
-   "verificar": "15:40 de 14/12",
+   "verificar": "22:40 de 14/12",
    "fonte": "https://executivedigest.sapo.pt/problema-tecnico-suspense-resgate-dos-corpos-e-da-avioneta-que-caiu-na-galiza/",
-   "nota": "07:40: operação suspensa à meia-noite por problema técnico; retoma prevista para as 09:00 locais (08:00 em Lisboa). Só vídeo com a recuperação concluída ou facto importante. Sensível."
-  },
-  {
-   "data": "2026-12-14",
-   "hora_provavel": "manhã",
-   "tema": "Novos preços dos combustíveis nos postos",
-   "termo": "preço do gasóleo",
-   "verificar": "15:40 de 14/12",
-   "fonte": "https://cmjornal.pt/economia/detalhe/precisa-de-abastecer-combustiveis-voltam-a-descer-na-proxima-semana",
-   "nota": "A portaria de 11/12 (corte do desconto no ISP) entra em vigor hoje. Ver proposta 903; só vídeo novo se 903 não tiver sido feito e houver preços reais nos postos. 15:40 de 13/12: proposta 917 (-5 e -0,5, Anarec); confirmar preços reais nos postos. 07:40 de 14/12: ainda só previsões (-5 e -0,5, Anarec); sem preços observados. Só novo vídeo com preços reais (DGEG) que tragam um facto novo face à 917."
+   "nota": "15:40: retomada ao amanhecer; nenhuma página lida confirma corpos ou aeronave retirados (última: 11:01). Só vídeo com a recuperação concluída. Sensível."
   },
   {
    "data": "2026-12-14",
    "hora_provavel": "semana de 14/12, dia por confirmar",
    "tema": "Governo apresenta a reforma da educação aos diretores das escolas",
    "termo": "reforma da educação",
-   "verificar": "15:40 de 14/12",
+   "verificar": "15:40 de 15/12",
    "fonte": "https://www.dn.pt/sociedade/governo-prepara-revoluo-na-educao-veja-o-que-vai-mudar",
    "nota": "DN (11/12): «apresentação pública aos diretores das escolas na próxima semana», dia por confirmar. Só vídeo novo se houver novidade importante face ao 902 (datas oficiais, disciplinas, recuo)."
   },
@@ -32,9 +23,9 @@
    "hora_provavel": "dia",
    "tema": "Greve da easyJet (pré-aviso 30/12 a 3/1): posição da empresa, serviços mínimos, possível desconvocação",
    "termo": "greve easyJet",
-   "verificar": "15:40 de 14/12",
+   "verificar": "15:40 de 15/12",
    "fonte": "https://eco.sapo.pt/2026/12/11/tripulantes-da-easyjet-convocam-greve-de-cinco-dias-para-o-final-do-ano/",
-   "nota": "Ver proposta 904. A greve de 19 a 23/12 foi desconvocada a 18/11."
+   "nota": "Ver proposta 904. A greve de 19 a 23/12 foi desconvocada a 18/11. 15:40 de 14/12: nada novo."
   },
   {
    "data": "2026-12-14",
@@ -56,21 +47,30 @@
   },
   {
    "data": "2026-12-14",
-   "hora_provavel": "manhã (cerca das 11:00, hora vista só numa transcrição de rádio)",
-   "tema": "Conferência de imprensa do Governo sobre alunos sem aulas; reações de sindicatos e partidos",
-   "termo": "alunos sem professor",
-   "verificar": "15:40 de 14/12",
-   "fonte": "https://cnnportugal.iol.pt/educacao/escolas/foi-preciso-sistema-nasa-para-saber-ha-4-417-alunos-sem-aulas-este-ano-saiba-onde-em-que-anos-e-disciplinas/20261213/6b1ef6820cf2c0fc744b99d3",
-   "nota": "Ver proposta 921. A Renascença titula que o MEP chama «maquilhados» aos números (página não lida)."
-  },
-  {
-   "data": "2026-12-14",
    "hora_provavel": "dia",
    "tema": "Novo Estatuto do Aluno (manchete do Público)",
    "termo": "estatuto do aluno",
-   "verificar": "15:40 de 14/12",
+   "verificar": "15:40 de 15/12",
    "fonte": "https://www.dnoticias.pt/2026/12/14/516224-separacao-de-bens-nos-casamentos-cresce-55-e-escolas-sem-telemoveis-baixam-bullying/",
-   "nota": "Só visto na revista de imprensa; confirmar o conteúdo."
+   "nota": "15:40 de 14/12: nada confirmado nas pesquisas."
+  },
+  {
+   "data": "2026-12-14",
+   "hora_provavel": "noite",
+   "tema": "Falha da Meta: causa revelada ou nova falha",
+   "termo": "WhatsApp em baixo",
+   "verificar": "22:40 de 14/12",
+   "fonte": "https://www.maistecnologia.com/instagram-facebook-e-whatsapp-voltam-apos-falha-global/",
+   "nota": "Ver proposta 924."
+  },
+  {
+   "data": "2026-12-14",
+   "hora_provavel": "noite",
+   "tema": "FPF: reação de Proença à rutura de Madaíl por causa de Marques Mendes",
+   "termo": "Pedro Proença",
+   "verificar": "22:40 de 14/12",
+   "fonte": "https://observador.pt/2026/12/14/novo-caso-na-fpf-gilberto-madail-retira-apoio-a-proenca-apos-escolha-de-marques-mendes-para-o-conselho-superior/",
+   "nota": "15:40: nota 7, fora. Só com reação ou desenvolvimento forte."
   },
   {
    "data": "2026-12-15",
@@ -197,6 +197,15 @@
    "verificar": "15:40 de 1/1/2027",
    "fonte": "https://www.rtp.pt/noticias/economia/oe2027-redacao-final-aprovada-apos-chega-juntar-declaracao-sobre-iva-zero_n1784672",
    "nota": "Lista de produtos e data de aplicação por confirmar."
+  },
+  {
+   "data": "2027-01-15",
+   "hora_provavel": "dia",
+   "tema": "Painel do Ministério sobre alunos sem aulas: atualização mensal",
+   "termo": "alunos sem aulas",
+   "verificar": "15:40 de 15/1/2027",
+   "fonte": "https://observador.pt/2026/12/14/quase-100-mil-alunos-sem-aulas-durante-uma-semana-em-novembro-ministerio-lanca-sistema-inedito-para-monitorizar-falhas/",
+   "nota": "Atualizado no dia 15 de cada mês ou no dia útil seguinte."
   }
  ]
 }

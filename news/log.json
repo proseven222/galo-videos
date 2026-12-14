@@ -1,5 +1,5 @@
 {
- "ultima_execucao": "2026-12-14T07:40:40Z",
+ "ultima_execucao": "2026-12-14T15:40:45Z",
  "items": [
   {
    "id": 901,
@@ -1439,7 +1439,7 @@
    "titulo_ecra": "PORTO GANHOU / E CHORA?",
    "ponte": "E AO / INTERVALO?",
    "tipo_fecho": "escolha",
-   "estado": "publicado",
+   "estado": "publicado (pelo João)",
    "proposta": "news/propostas/920.md",
    "guiao_revisto": "2026-12-14, a pedido do João (mais retenção e discussão)",
    "em_producao_em": "2026-12-14T10:30:00Z",
@@ -1452,10 +1452,26 @@
     "amostras": 126
    },
    "ficheiro": "videos/noticias/galo_news_porto-estrela_v920.mp4",
-   "post_id": "6b1fc637046f24a80464672e",
+   "post_id": "6b1fcae68af9d4f0de12d479",
    "rascunho_criado_em": "2026-12-14T10:34:31Z",
    "nota_estado": "publicado pelo João; rascunho 6b1fc637046f24a80464672e apagado do Buffer a 14/12, a pedido dele; legenda usada e link não verificados",
-   "publicado_em": "2026-12-14 (confirmado pelo João; hora e link não verificados)"
+   "publicado_em": "2026-12-14T10:53:00Z",
+   "post_id_rascunho": "6b1fc637046f24a80464672e",
+   "link": "https://www.tiktok.com/@ogalosabetudo/video/7719110935482256662",
+   "duracao_s": 24.8,
+   "metricas": [
+    {
+     "tipo": "primeira leitura",
+     "lida_em": "2026-12-14T15:45:00Z",
+     "metricsUpdatedAt": "2026-12-14T10:54:30Z",
+     "visualizacoes": "não disponível",
+     "gostos": "não disponível",
+     "comentarios": "não disponível",
+     "partilhas": "não disponível",
+     "tempo_medio_s": "não disponível",
+     "nota": "o Buffer só leu 1 minuto depois da publicação; os zeros não são valores reais"
+    }
+   ]
   },
   {
    "id": 921,
@@ -1506,7 +1522,9 @@
    "ponte": "E EM SETEMBRO, / QUANTOS ERAM?",
    "tipo_fecho": "partilha",
    "estado": "proposta",
-   "proposta": "news/propostas/921.md"
+   "proposta": "news/propostas/921.md",
+   "substituida_por": 923,
+   "nota_15h40": "O Ministério divulgou hoje 98.662 alunos sem aulas a alguma disciplina uma semana ou mais em novembro; o guião 921 ficou incompleto. Proposta 923 substitui-a."
   },
   {
    "id": 922,
@@ -1564,6 +1582,124 @@
    "tipo_fecho": "escolha",
    "estado": "proposta",
    "proposta": "news/propostas/922.md"
+  },
+  {
+   "id": 923,
+   "data": "2026-12-14",
+   "hora_inicio": "15:40",
+   "chave": "alunos-sem-aulas-nasa-2026-12-14",
+   "tema": "98.662 alunos sem aulas a alguma disciplina uma semana ou mais em novembro (diagnóstico do Ministério)",
+   "factos_chave": [
+    "98.662 alunos sem aulas a pelo menos uma disciplina durante uma semana ou mais em novembro",
+    "4.417 sem professor a alguma disciplina desde o início do ano (30/11)",
+    "3.º ciclo mais afetado; Francês com mais falhas",
+    "ministro pediu ao EduQa um plano de recuperação",
+    "Missão Escola Pública contesta a contagem dos 4.417"
+   ],
+   "categoria": "Política, economia e bolso",
+   "gatilho": "utilidade para famílias e efeito café",
+   "pontuacao": {
+    "total": 10,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "não estava nos 10 termos do RSS lido às ~15:45 (13:30-15:20); às ~09:20 estava 'educação'",
+   "substitui": 921,
+   "fontes": [
+    {
+     "link": "https://observador.pt/2026/12/14/quase-100-mil-alunos-sem-aulas-durante-uma-semana-em-novembro-ministerio-lanca-sistema-inedito-para-monitorizar-falhas/",
+     "lido": "2026-12-14, entre as 15:45 e as 15:58 (Lisboa)",
+     "frase": "houve 98.662 alunos que não tiveram aulas a pelo menos uma disciplina durante pelo menos uma semana",
+     "nota": "15:08, texto próprio"
+    },
+    {
+     "link": "https://24noticias.sapo.pt/atualidade/artigos/falta-de-professores-deixa-quase-99-mil-alunos-sem-aulas-durante-pelo-menos-uma-semana",
+     "lido": "2026-12-14, entre as 15:45 e as 15:58 (Lisboa)",
+     "frase": "O terceiro ciclo é o mais afetado",
+     "nota": "12:52, texto próprio; 98.662, Francês, plano de recuperação solicitado"
+    },
+    {
+     "link": "https://cnnportugal.iol.pt/nasa-agse/alunos-sem-aulas/a-tarefa-ciclopica-que-permitiu-revelar-4-417-alunos-sem-aulas/20261214/6b1ffa250cf294b9345edced",
+     "lido": "2026-12-14, entre as 15:45 e as 15:58 (Lisboa)",
+     "frase": "O ministro garantiu que já foi pedido ao EduQa um plano de recuperação de aprendizagens para os alunos que estiveram sem aulas.",
+     "nota": "14:16, texto próprio; também 98.662 e 4.417"
+    },
+    {
+     "link": "https://www.dn.pt/sociedade/mais-de-80-mil-alunos-sem-aulas-veja-os-principais-nmeros-do-diagnstico-do-governo",
+     "lido": "2026-12-14, entre as 15:45 e as 15:58 (Lisboa)",
+     "frase": "foi pedido um plano ao EduQa",
+     "nota": "15:04, com Lusa; Francês 1.259, 7.º ano 1.256"
+    },
+    {
+     "link": "https://cnnportugal.iol.pt/escolas/alunos-sem-aulas/ficaram-por-contar-centenas-ate-milhares-de-alunos-professores-acusam-ministro-de-maquilhar-numeros/20261214/6b1fc44f0cf22114c912afbd",
+     "lido": "2026-12-14, entre as 15:45 e as 15:58 (Lisboa)",
+     "frase": "ficaram por contar centenas, até milhares de alunos",
+     "nota": "10:26, Lusa; porta-voz da Missão Escola Pública"
+    },
+    {
+     "link": "https://observador.pt/programas/explicador/alunos-sem-aulas-ministerio-esta-a-maquilhar-os-numeros/",
+     "lido": "2026-12-14, entre as 15:45 e as 15:58 (Lisboa)",
+     "frase": "tivemos acesso ao inquérito que foi enviado às escolas",
+     "nota": "12:48, entrevista própria da Rádio Observador à porta-voz (transcrição automática)"
+    }
+   ],
+   "sensivel": false,
+   "motivo_classificacao": "dados oficiais agregados, sem casos concretos nem menores identificados; a contestação da contagem é dita sem a acusação",
+   "estado": "proposta"
+  },
+  {
+   "id": 924,
+   "data": "2026-12-14",
+   "hora_inicio": "15:40",
+   "chave": "falha-meta-whatsapp-2026-12-14",
+   "tema": "WhatsApp, Instagram e Facebook falharam esta madrugada, também em Portugal",
+   "factos_chave": [
+    "falha a partir de cerca das 4h de 14/12",
+    "WhatsApp, Instagram e Facebook, em vários países",
+    "queixas em Portugal no Downdetector (Lisboa, Porto, Coimbra, Braga, Castelo Branco, Setúbal)",
+    "Meta pediu desculpa, diz que resolveu, causa não revelada"
+   ],
+   "categoria": "Tecnologia e IA",
+   "gatilho": "curiosidade e utilidade",
+   "pontuacao": {
+    "total": 8,
+    "conversa": 3,
+    "atualidade": 1,
+    "interesse": 2,
+    "pesquisa": 2
+   },
+   "google_trends": "não estava nos 10 termos do RSS lido às ~15:45 (13:30-15:20); a madrugada não foi possível verificar",
+   "fontes": [
+    {
+     "link": "https://www.diariocoimbra.pt/2026/12/14/whatsapp-instagram-e-facebook-registam-falhas-globais-com-impacto-em-portugal/",
+     "lido": "2026-12-14, entre as 15:45 e as 15:58 (Lisboa)",
+     "frase": "As dificuldades no acesso iniciaram-se às 4h00",
+     "nota": "11:52, texto próprio; regiões do Downdetector"
+    },
+    {
+     "link": "https://www.maistecnologia.com/instagram-facebook-e-whatsapp-voltam-apos-falha-global/",
+     "lido": "2026-12-14, entre as 15:45 e as 15:58 (Lisboa)",
+     "frase": "A Meta diz que já resolveu a falha, mas ainda não revelou a causa do problema.",
+     "nota": "14:20, texto próprio com base na BBC News"
+    },
+    {
+     "link": "https://infocul.pt/falha-nos-servicos-da-meta-afeta-facebook-instagram-e-whatsapp-em-varios-paises/",
+     "lido": "2026-12-14, entre as 15:45 e as 15:58 (Lisboa)",
+     "frase": "A origem da falha generalizada não foi, para já, esclarecida pela tecnológica.",
+     "nota": "08:15, texto próprio; refere ocorrências em Portugal"
+    },
+    {
+     "link": "https://pt.euronews.com/2026/12/14/meta-sofre-falha-global-instagram-whatsapp-e-facebook-em-baixo",
+     "lido": "2026-12-14, entre as 15:45 e as 15:58 (Lisboa)",
+     "frase": "os relatos de problemas começaram a disparar por volta das 5.43 CET",
+     "nota": "07:21 CET; mensagens por entregar"
+    }
+   ],
+   "sensivel": false,
+   "motivo_classificacao": "falha técnica; sem vítimas, crimes, acusações, menores ou saúde",
+   "estado": "proposta"
   }
  ]
 }

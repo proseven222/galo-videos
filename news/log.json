@@ -1470,6 +1470,54 @@
      "partilhas": "não disponível",
      "tempo_medio_s": "não disponível",
      "nota": "o Buffer só leu 1 minuto depois da publicação; os zeros não são valores reais"
+    },
+    {
+     "tipo": "leitura ~7 h",
+     "fonte": "TikTok Studio, capturas do João",
+     "lida_em": "2026-12-14T17:02:00Z",
+     "visualizacoes": 5806,
+     "gostos": 119,
+     "comentarios": 5,
+     "partilhas": 17,
+     "guardados": 7,
+     "tempo_medio_s": 15.29,
+     "duracao_s": 24.8,
+     "tempo_medio_sobre_duracao_pct": 62,
+     "completo_pct": 38.7,
+     "seguidores_novos": 1,
+     "tempo_total": "25h52m27s",
+     "retencao_pct": {
+      "0:01": 81,
+      "0:03": 65,
+      "0:08": 51,
+      "0:24": 31
+     },
+     "trafego_pct": {
+      "para_ti": 99.0,
+      "perfil": 0.9,
+      "outros": 0.1
+     },
+     "publico_pct": {
+      "homens": 82,
+      "mulheres": 18,
+      "18-24": 31,
+      "25-34": 43,
+      "Portugal": 91.2,
+      "Suica": 2.5,
+      "Romenia": 1.6,
+      "Luxemburgo": 1.4,
+      "Franca": 1.2
+     },
+     "visualizacoes_por_hora_aprox": [
+      0,
+      10,
+      320,
+      950,
+      2700,
+      620,
+      820,
+      720
+     ]
     }
    ]
   },

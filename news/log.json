@@ -1,5 +1,5 @@
 {
- "ultima_execucao": "2026-12-14T22:40:17Z",
+ "ultima_execucao": "2026-12-15T07:40:00Z",
  "items": [
   {
    "id": 901,
@@ -1749,7 +1749,7 @@
    ],
    "sensivel": false,
    "motivo_classificacao": "dados oficiais agregados, sem casos concretos nem menores identificados; a contestação da contagem é dita sem a acusação",
-   "estado": "proposta",
+   "estado": "expirada",
    "variante_B": "guião 923B em news/narr.json, pedido pelo João a 14/12 (forte, com acusação atribuída e pergunta para comentários); produzir com 'gera 923B'"
   },
   {
@@ -1802,7 +1802,7 @@
    ],
    "sensivel": false,
    "motivo_classificacao": "falha técnica; sem vítimas, crimes, acusações, menores ou saúde",
-   "estado": "proposta"
+   "estado": "expirada"
   },
   {
    "id": 925,
@@ -2005,6 +2005,128 @@
    "tipo_fecho": "sóbrio",
    "estado": "proposta",
    "proposta": "news/propostas/928.md"
+  },
+  {
+   "id": 929,
+   "data": "2026-12-15",
+   "hora_inicio": "07:40",
+   "chave": "villas-boas-tunel-relatorio-2026-12-15",
+   "tema": "Villas-Boas e o túnel do Dragão: relatório dos delegados da Liga fala em insultos a elementos do Estrela; fonte do FC Porto nega",
+   "factos_chave": [
+    "relatório dos delegados da Liga (Helena Relvas e Nuno Amaral) a que o Record teve acesso, divulgado a 15/12 (00:09)",
+    "diz que Villas-Boas terá dirigido insultos a elementos do Estrela no túnel depois do jogo",
+    "relatório fala em «troca de palavras acesa» e «alguma confusão»",
+    "fonte do FC Porto diz que nenhuma das declarações atribuídas corresponde à verdade e que tem áudios do Estrela a gritar por Benfica",
+    "precedente de dezembro de 2024: Conselho de Disciplina multou Villas-Boas em 120 euros e a FC Porto SAD em 15.504 euros",
+    "sem processo aberto nem data de castigo nas páginas lidas"
+   ],
+   "categoria": "Futebol e desporto",
+   "gatilho": "efeito café",
+   "pontuacao": {
+    "total": 9,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 2,
+    "pesquisa": 2
+   },
+   "google_trends": "não estava (lidos os primeiros 25 de 108 termos)",
+   "fontes": [
+    {
+     "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/fc-porto-contesta-veracidade-do-relatorio-dos-delegados-da-liga-apos-o-jogo-com-o-e-amadora",
+     "lido": "2026-12-15, entre as 07:45 e as 08:15 (Lisboa)",
+     "frase": "nenhuma das declarações que são imputadas a André Villas-Boas no relatório correspondem à verdade",
+     "nota": "00:09, Record com acesso ao relatório"
+    },
+    {
+     "link": "https://www.abola.pt/noticias/filhos-da-p-vao-para-a-toca-relatorio-revela-insultos-de-villas-boas-a-elementos-do-estrela-2026121507271030702",
+     "lido": "2026-12-15, entre as 07:45 e as 08:15 (Lisboa)",
+     "frase": "houve uma troca de palavras acesa entre as partes originando alguma confusão",
+     "nota": "07:27; «Fonte do FC Porto nega estas declarações»"
+    },
+    {
+     "link": "https://observador.pt/2026/12/15/filhos-da-p-vao-para-a-toca-relatorio-fala-em-troca-de-palavras-confusao-e-insulto-de-villas-boas-no-tunel-apos-fc-porto-estrela/",
+     "lido": "2026-12-15, entre as 07:45 e as 08:15 (Lisboa)",
+     "frase": "agora o filme voltou a repetir-se",
+     "nota": "00:50; cita a CMTV; precedente de multas 2024/25"
+    },
+    {
+     "link": "https://diadejogo.pt/noticias/villas-boas-nega-insultos-no-tunel-do-dragao-2026-12-13",
+     "lido": "2026-12-15, entre as 07:45 e as 08:15 (Lisboa)",
+     "frase": "Relatório dá insultos de Villas-Boas, FC Porto contesta",
+     "nota": "01:23, atualizado 06:14; cita o Record"
+    }
+   ],
+   "sensivel": true,
+   "motivo_classificacao": "acusação a pessoa identificável (insultos atribuídos ao presidente do FC Porto; o FC Porto nega)",
+   "anti_repeticao": "mesmo jogo do 920 (publicado a 14/12); facto novo: relatório dos delegados e posição do FC Porto, de 15/12",
+   "titulo_ecra": "VILLAS-BOAS / TÚNEL DO DRAGÃO",
+   "ponte": "QUEM DIZ / TER ÁUDIOS?",
+   "tipo_fecho": "sóbrio",
+   "comentario_para_fixar": "nenhum (tema sensível)",
+   "titulo_post": "🚇 Villas-Boas e o túnel: o que diz o relatório",
+   "estado": "proposta",
+   "caracteres": 424,
+   "proposta": "news/propostas/929.md"
+  },
+  {
+   "id": 930,
+   "data": "2026-12-15",
+   "hora_inicio": "07:40",
+   "chave": "greves-aviacao-easyjet-ryanair-2026-12-27",
+   "tema": "Greves da Ryanair (handling, 27 e 28/12) e da easyJet (tripulantes, 30/12 a 3/1) ameaçam voos no fim de ano, sobretudo no Porto",
+   "factos_chave": [
+    "Ryanair/Groundlink: greve total do handling a 27 e 28/12 (SITAVA) e greve ao trabalho suplementar de 25/12 a 31/1",
+    "easyJet: greve de cinco dias dos tripulantes de 30/12 a 3/1 (SNPVAC); 88% dos associados que votaram rejeitaram a proposta",
+    "DN (14/12, 22:00): centenas de ligações em risco, principalmente no aeroporto do Porto",
+    "Lusa: 293 voos da easyJet programados na passagem de ano, 188 no Porto e 105 em Lisboa",
+    "NÃO usados: «800 voos» e «150 mil passageiros» (só no DN; corpo não lido)"
+   ],
+   "categoria": "Política, economia e bolso",
+   "gatilho": "dor no bolso e utilidade (planear viagens; greves daqui a 12 dias ou mais)",
+   "pontuacao": {
+    "total": 9,
+    "conversa": 3,
+    "atualidade": 1,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "não estava (lidos os primeiros 25 de 108 termos)",
+   "fontes": [
+    {
+     "link": "https://www.forbespt.com/greves-na-ryanair-e-na-easyjet-ameacam-perturbar-operacoes-aereas-na-epoca-festiva/",
+     "lido": "2026-12-15, entre as 07:45 e as 08:15 (Lisboa)",
+     "frase": "greve total de 48 horas nos dias 27 e 28 de dezembro",
+     "nota": "12/12 16:47, com Lusa"
+    },
+    {
+     "link": "https://pt.euronews.com/2026/12/13/portugal-tripulantes-de-cabine-da-easyjet-e-ryanair-anunciam-greves-para-a-quadra-natalici",
+     "lido": "2026-12-15, entre as 07:45 e as 08:15 (Lisboa)",
+     "frase": "estão programados 293 voos",
+     "nota": "13/12 18:21, Lusa (mesma origem da Forbes)"
+    },
+    {
+     "link": "https://www.dn.pt/economia/greves-da-easyjet-e-ryanair-ameaam-800-voos-e-150-mil-passageiros-no-fim-de-ano",
+     "lido": "2026-12-15, entre as 07:45 e as 08:15 (Lisboa)",
+     "frase": "podem levar ao cancelamento de centenas de ligações, principalmente no aeroporto do Porto",
+     "nota": "14/12 22:00; só título, subtítulo e metadados"
+    },
+    {
+     "link": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2594/",
+     "lido": "2026-12-15, entre as 07:45 e as 08:15 (Lisboa)",
+     "frase": "A Ryanair vai parar a 27 e 28 de dezembro",
+     "nota": "15/12 07:16; transcrição gerada por IA; relata a partir do DN"
+    }
+   ],
+   "sensivel": false,
+   "anti_repeticao": "904 (só easyJet) expirou sem ser publicada; facto novo: greve do handling da Ryanair e estimativa para o Porto",
+   "titulo_ecra": "GREVE EASYJET / E RYANAIR",
+   "ponte": "ONDE HÁ MAIS / VOOS EM RISCO?",
+   "tipo_fecho": "partilha",
+   "comentario_para_fixar": "Tem voo marcado entre 27 de dezembro e 3 de janeiro? Diga para onde vai 👇",
+   "titulo_post": "✈️ Greves easyJet e Ryanair: que voos?",
+   "estado": "proposta",
+   "caracteres": 423,
+   "proposta": "news/propostas/930.md"
   }
  ]
 }

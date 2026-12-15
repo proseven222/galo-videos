@@ -16,7 +16,7 @@
    "termo": "greve easyJet",
    "verificar": "15:40 de 15/12",
    "fonte": "https://eco.sapo.pt/2026/12/11/tripulantes-da-easyjet-convocam-greve-de-cinco-dias-para-o-final-do-ano/",
-   "nota": "Ver proposta 904. A greve de 19 a 23/12 foi desconvocada a 18/11. 15:40 de 14/12: nada novo."
+   "nota": "Ver propostas 904 (expirada) e 930. Pré-aviso do SNPVAC: 30/12 a 3/1; a greve de 19 a 23/12 foi desconvocada a 18/11. Verificar desconvocação e serviços mínimos."
   },
   {
    "data": "2026-12-14",
@@ -43,7 +43,7 @@
    "termo": "Orçamento do Estado 2027",
    "verificar": "15:40 de 15/12",
    "fonte": "https://www.cmjornal.pt/politica/detalhe/decreto-do-orcamento-do-estado-para-2027-publicado-no-diario-da-assembleia-da-republica",
-   "nota": "Chega e Governo em desacordo sobre a norma do IVA zero em alimentos; só factos e posições."
+   "nota": "Decreto publicado a 11/12; segue hoje para Belém (a confirmar). Seguro: «Estou à espera que o Orçamento chegue a Belém». 20 dias para promulgar ou vetar. Só factos e posições."
   },
   {
    "data": "2026-12-15",
@@ -52,7 +52,7 @@
    "termo": "preço da luz 2027",
    "verificar": "15:40 de 15/12",
    "fonte": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/erse-propoe-subida-de-1-5-no-preco-da-eletricidade-a-partir-de-janeiro-de-2027",
-   "nota": "Proposta de outubro: +1,5% no mercado regulado (só título de pesquisa). A data de 15/12 é a regra habitual da ERSE; confirmar."
+   "nota": "Proposta de 15/10: +1,5% no regulado (casal sem filhos +0,54 €/mês). A ERSE tem de decidir até hoje, 15/12; 07:40: o comunicado final ainda não estava na lista. Verificar às 15:40."
   },
   {
    "data": "2026-12-15",
@@ -61,7 +61,7 @@
    "termo": "avioneta Galiza",
    "verificar": "07:40 e 15:40 de 15/12",
    "fonte": "https://elprogreso.es/galicia/recuperan-dos-tres-cuerpos-avioneta-siniestrada-oia/202612142112382020771.html",
-   "nota": "Ver proposta 928. Sensível. Só com novidade sobre o terceiro ocupante."
+   "nota": "Ver proposta 928. Sensível. 07:40 de 15/12: nenhuma notícia nova sobre o terceiro ocupante."
   },
   {
    "data": "2026-12-15",
@@ -97,7 +97,7 @@
    "termo": "Sporting Atlético",
    "verificar": "22:40 de 16/12",
    "fonte": "https://www.rtp.pt/noticias/taca-de-portugal/sporting-joga-oitavos-da-taca-em-16-de-dezembro-fc-porto-e-benfica-no-dia-seguinte_d1781669",
-   "nota": "Fonte de 25/11; confirmar hora. Só vídeo com surpresa ou debate."
+   "nota": "Árbitro: Anzhony Rodrigues (A Bola, 14/12). Fonte de 25/11 para o dia e hora; confirmar. Só vídeo com surpresa ou debate."
   },
   {
    "data": "2026-12-16",
@@ -115,7 +115,7 @@
    "termo": "Taça de Portugal",
    "verificar": "22:40 de 17/12",
    "fonte": "https://www.rtp.pt/noticias/taca-de-portugal/sporting-joga-oitavos-da-taca-em-16-de-dezembro-fc-porto-e-benfica-no-dia-seguinte_d1781669",
-   "nota": "Fonte de 25/11; confirmar horas."
+   "nota": "Árbitros: Gustavo Correia (Leiria-FC Porto) e Miguel Fonseca (Benfica-Tondela), segundo A Bola de 14/12. Confirmar horas."
   },
   {
    "data": "2026-12-17",
@@ -154,13 +154,13 @@
    "nota": "Confirmar com despacho oficial antes de fazer vídeo."
   },
   {
-   "data": "2026-12-25",
+   "data": "2026-12-27",
    "hora_provavel": "27 e 28/12 (total); trabalho suplementar 25/12 a 31/1",
    "tema": "Greve do handling da Ryanair (SITAVA)",
    "termo": "greve Ryanair",
    "verificar": "15:40 de 21/12",
    "fonte": "https://pt.euronews.com/2026/12/13/portugal-tripulantes-de-cabine-da-easyjet-e-ryanair-anunciam-greves-para-a-quadra-natalici",
-   "nota": "Confirmada por Euronews (13/12). É pessoal de terra, não de cabine."
+   "nota": "Ver proposta 930. SITAVA/Groundlink. Pode ser desconvocada ou ter serviços mínimos."
   },
   {
    "data": "2026-12-31",
@@ -215,6 +215,42 @@
    "verificar": "15:40 de 15/1/2027",
    "fonte": "https://observador.pt/2026/12/14/quase-100-mil-alunos-sem-aulas-durante-uma-semana-em-novembro-ministerio-lanca-sistema-inedito-para-monitorizar-falhas/",
    "nota": "Atualizado no dia 15 de cada mês ou no dia útil seguinte."
+  },
+  {
+   "data": "2026-12-15",
+   "hora_provavel": "dia",
+   "tema": "Relatório dos delegados sobre Villas-Boas no túnel: Estrela e Conselho de Disciplina",
+   "termo": "Villas-Boas túnel",
+   "verificar": "15:40 de 15/12 e 22:40 de 15/12",
+   "fonte": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/fc-porto-contesta-veracidade-do-relatorio-dos-delegados-da-liga-apos-o-jogo-com-o-e-amadora",
+   "nota": "Ver proposta 929 (sensível). Facto novo: processo ou inquérito do Conselho de Disciplina, ou divulgação dos áudios do FC Porto."
+  },
+  {
+   "data": "2026-12-21",
+   "hora_provavel": "segunda-feira (inferido de «próxima segunda-feira»)",
+   "tema": "Benfica-Rio Ave: Marco Silva com quatro amarelos; um quinto deixa-o fora do banco no dérbi",
+   "termo": "Marco Silva dérbi",
+   "verificar": "22:40 de 21/12",
+   "fonte": "https://www.abola.pt/noticias/marco-silva-pode-falhar-o-derbi-espero-que-o-proximo-arbitro-nao-esteja-a-ouvir-2026121423550875139",
+   "nota": "Sem processo disciplinar; só a regra dos quatro amarelos. Só vídeo se for admoestado."
+  },
+  {
+   "data": "2026-12-29",
+   "hora_provavel": "dia",
+   "tema": "Dérbi Benfica-Sporting na Luz",
+   "termo": "Benfica Sporting",
+   "verificar": "22:40 de 29/12",
+   "fonte": "https://www.abola.pt/noticias/marco-silva-pode-falhar-o-derbi-espero-que-o-proximo-arbitro-nao-esteja-a-ouvir-2026121423550875139",
+   "nota": "Data segundo A Bola de 14/12; confirmar hora e árbitro."
+  },
+  {
+   "data": "2026-12-30",
+   "hora_provavel": "30/12 a 3/1",
+   "tema": "Greve dos tripulantes da easyJet (SNPVAC)",
+   "termo": "greve easyJet",
+   "verificar": "15:40 de 21/12 e 15:40 de 28/12",
+   "fonte": "https://www.forbespt.com/greves-na-ryanair-e-na-easyjet-ameacam-perturbar-operacoes-aereas-na-epoca-festiva/",
+   "nota": "Ver proposta 930."
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "next_video": 32,
- "next_publish_date": "2026-12-19",
+ "next_video": 33,
+ "next_publish_date": "2026-12-20",
  "timezone": "Europe/Lisbon",
  "publish_time": "18:00",
  "buffer_channel_id": "6b059f178541f09ecb8a802e",
@@ -212,6 +212,15 @@
    "hook_text": "POR QUE UMA IGREJA / FEITA DE OSSOS?",
    "file": "videos/galo_capela_ossos_v31.mp4",
    "note": "1.º do formato Desafio (3.1.5); SEM o teste da imagem IA (assets/v31_ia.png não existe no repositório); selo O QUE A ESCOLA NÃO TE CONTOU; ponte QUANTAS PESSOAS NAS PAREDES?; descrição sem o número da resposta; 26 planos (média 1,84 s, máx. 3,7 s); reviravolta em 'resposta?'; dark + sino/coração; 47,9 s, -1,4 dBTP, -14,2 LUFS, 56 MB"
+  },
+  {
+   "video": 32,
+   "date": "2026-12-19",
+   "post_id": "6b211887db2b2670abc619fd",
+   "hook_style": "A-pergunta + Desafio do Galo",
+   "hook_text": "MORCEGOS DENTRO / DE UMA BIBLIOTECA?",
+   "file": "videos/galo_biblioteca_joanina_v32.mp4",
+   "note": "2.º do formato Desafio (3.1.5); selo O QUE A ESCOLA NÃO TE CONTOU; ponte POR QUE NINGUÉM OS EXPULSA? (resposta aos 30,8 s, comem os insetos); 25 planos (média 1,91 s, máx. 3,87 s); reviravolta em 'resposta?' (29,8 s); mystic + porta/batimento/tique-taque; versus GENIAL?/NOJENTO?; cartão AMANHÃ (soldado Onoda); ícones novos *32; 47,6 s, -1,5 dBTP, -14,2 LUFS, 53 MB"
   }
  ],
  "errors": [

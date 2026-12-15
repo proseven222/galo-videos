@@ -1,58 +1,22 @@
 {
  "items": [
   {
-   "data": "2026-12-14",
-   "hora_provavel": "semana de 14/12, dia por confirmar",
-   "tema": "Governo apresenta a reforma da educação aos diretores das escolas",
-   "termo": "reforma da educação",
-   "verificar": "15:40 de 15/12",
-   "fonte": "https://www.dn.pt/sociedade/governo-prepara-revoluo-na-educao-veja-o-que-vai-mudar",
-   "nota": "DN (11/12): «apresentação pública aos diretores das escolas na próxima semana», dia por confirmar. Só vídeo novo se houver novidade importante face ao 902 (datas oficiais, disciplinas, recuo)."
-  },
-  {
-   "data": "2026-12-14",
-   "hora_provavel": "dia",
-   "tema": "Greve da easyJet (pré-aviso 30/12 a 3/1): posição da empresa, serviços mínimos, possível desconvocação",
-   "termo": "greve easyJet",
-   "verificar": "15:40 de 15/12",
-   "fonte": "https://eco.sapo.pt/2026/12/11/tripulantes-da-easyjet-convocam-greve-de-cinco-dias-para-o-final-do-ano/",
-   "nota": "Ver propostas 904 (expirada) e 930. Pré-aviso do SNPVAC: 30/12 a 3/1; a greve de 19 a 23/12 foi desconvocada a 18/11. Verificar desconvocação e serviços mínimos."
-  },
-  {
-   "data": "2026-12-14",
-   "hora_provavel": "dia por anunciar",
-   "tema": "Regulamento da Lei da Nacionalidade publicado no Diário da República",
-   "termo": "lei da nacionalidade",
-   "verificar": "15:40 de 14/12 e seguintes",
-   "fonte": "https://postal.pt/nacional/oficial-antonio-jose-seguro-promulgou-o-diploma-que-regulamenta-lei-da-nacionalidade/",
-   "nota": "Promulgado a 13/12. A publicação é o facto novo; só factos e posições."
-  },
-  {
-   "data": "2026-12-14",
-   "hora_provavel": "dia",
-   "tema": "Novo Estatuto do Aluno (manchete do Público)",
-   "termo": "estatuto do aluno",
-   "verificar": "15:40 de 15/12",
-   "fonte": "https://www.dnoticias.pt/2026/12/14/516224-separacao-de-bens-nos-casamentos-cresce-55-e-escolas-sem-telemoveis-baixam-bullying/",
-   "nota": "15:40 de 14/12: nada confirmado nas pesquisas."
-  },
-  {
    "data": "2026-12-15",
    "hora_provavel": "terça-feira",
    "tema": "Orçamento do Estado 2027 segue para promulgação do Presidente (20 dias para decidir)",
    "termo": "Orçamento do Estado 2027",
    "verificar": "15:40 de 15/12",
    "fonte": "https://www.cmjornal.pt/politica/detalhe/decreto-do-orcamento-do-estado-para-2027-publicado-no-diario-da-assembleia-da-republica",
-   "nota": "Decreto publicado a 11/12; segue hoje para Belém (a confirmar). Seguro: «Estou à espera que o Orçamento chegue a Belém». 20 dias para promulgar ou vetar. Só factos e posições."
+   "nota": "Já seguiu da Assembleia para Belém (Observador, 12h de 15/12); entrada em vigor prevista para 1/1; 20 dias para promulgar ou vetar. Só factos e posições."
   },
   {
    "data": "2026-12-15",
    "hora_provavel": "dia",
    "tema": "ERSE: tarifas finais de eletricidade para 2027",
    "termo": "preço da luz 2027",
-   "verificar": "15:40 de 15/12",
+   "verificar": "22:40 de 15/12 e 07:40 de 16/12",
    "fonte": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/erse-propoe-subida-de-1-5-no-preco-da-eletricidade-a-partir-de-janeiro-de-2027",
-   "nota": "Proposta de 15/10: +1,5% no regulado (casal sem filhos +0,54 €/mês). A ERSE tem de decidir até hoje, 15/12; 07:40: o comunicado final ainda não estava na lista. Verificar às 15:40."
+   "nota": "15:40 de 15/12: a decisão final ainda não estava em nenhuma página lida (Executive Digest 08:00 e RFM 10:59 dizem que sai hoje; lista de comunicados da ERSE em cópia das 05:42 UTC sem comunicado de 15/12). Proposta de 15/10: +1,5% no regulado (casal sem filhos +0,54 €/mês; casal com dois filhos +1,28 €/mês). Só vídeo se a decisão mudar o número ou for confirmada."
   },
   {
    "data": "2026-12-15",
@@ -61,7 +25,7 @@
    "termo": "avioneta Galiza",
    "verificar": "07:40 e 15:40 de 15/12",
    "fonte": "https://elprogreso.es/galicia/recuperan-dos-tres-cuerpos-avioneta-siniestrada-oia/202612142112382020771.html",
-   "nota": "Ver proposta 928. Sensível. 07:40 de 15/12: nenhuma notícia nova sobre o terceiro ocupante."
+   "nota": "15:16 de 15/12 (Observador): encontrado o terceiro português; o Postal (14:10) ainda dizia que um continuava por localizar. Sensível; proposta 928 expirada; sem proposta nova (sem gatilho de reviravolta)."
   },
   {
    "data": "2026-12-15",
@@ -251,6 +215,24 @@
    "verificar": "15:40 de 21/12 e 15:40 de 28/12",
    "fonte": "https://www.forbespt.com/greves-na-ryanair-e-na-easyjet-ameacam-perturbar-operacoes-aereas-na-epoca-festiva/",
    "nota": "Ver proposta 930."
+  },
+  {
+   "data": "2026-12-15",
+   "hora_provavel": "tarde (hora por confirmar)",
+   "tema": "Tesla: a Comissão Europeia publica a decisão sobre a condução assistida",
+   "termo": "Tesla condução assistida",
+   "verificar": "22:40 de 15/12 e 15:40 de 4/1/2027",
+   "fonte": "https://pplware.sapo.pt/motores/tesla-consegue-luz-verde-na-europa-conducao-assistida-esta-mais-perto-de-chegar-a-portugal/",
+   "nota": "Ver proposta 931. A Long Range e o Dinheiro Vivo apontam para janeiro de 2027 (decisão formal ~3 semanas). Facto novo: publicação ou data para Portugal."
+  },
+  {
+   "data": "2026-12-16",
+   "hora_provavel": "dia",
+   "tema": "Reforma da Justiça: prazos vinculativos para os inquéritos do MP (ministra reúne com os partidos)",
+   "termo": "prazos inquéritos Ministério Público",
+   "verificar": "07:40 de 16/12",
+   "fonte": "https://observador.pt/especiais/reforma-da-justica-ministerio-publico-pode-passar-a-ter-prazos-vinculativos-para-concluir-investigacoes/",
+   "nota": "15:40 de 15/12: Observador (10:03) revela relatório de julho do grupo de trabalho (18/24 meses; máximo 36/48); sindicato do MP: «impunidade»; bastonário: «caminho certo». Nota 7, fora do limite. Só vídeo com proposta de lei ou mais meios a confirmar."
   }
  ]
 }

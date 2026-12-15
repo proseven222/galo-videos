@@ -1,5 +1,5 @@
 {
- "ultima_execucao": "2026-12-15T07:40:00Z",
+ "ultima_execucao": "2026-12-15T15:40:00Z",
  "items": [
   {
    "id": 901,
@@ -1157,6 +1157,13 @@
      "duracao_s": 31.35,
      "tempo_medio_sobre_duracao_pct": 16,
      "nota": "dados do Buffer com cerca de 21 h; não conta como leitura de 24 h"
+    },
+    {
+     "tipo": "tentativa de leitura com 24 h (não conta)",
+     "fonte": "Buffer",
+     "lida_em": "2026-12-15T15:55:00Z",
+     "metricsUpdatedAt": "2026-12-14T17:50:54Z",
+     "nota": "sem atualização do Buffer desde 14/12 17:50Z (369 visualizações, 4 gostos, 1 comentário, 0 partilhas, 4,96 s); ler de novo na próxima execução"
     }
    ]
   },
@@ -1572,6 +1579,13 @@
      "tempo_medio_s": 15.32,
      "duracao_s": 24.83,
      "tempo_medio_sobre_duracao_pct": 62
+    },
+    {
+     "tipo": "tentativa de leitura com 24 h (não conta)",
+     "fonte": "Buffer",
+     "lida_em": "2026-12-15T15:55:00Z",
+     "metricsUpdatedAt": "2026-12-14T17:50:54Z",
+     "nota": "o Buffer não atualiza desde 14/12 17:50Z (6 382 visualizações, 128 gostos, 5 comentários, 19 partilhas, 15,32 s); ler de novo na próxima execução; as capturas do TikTok Studio do João valem mais"
     }
    ]
   },
@@ -1811,8 +1825,18 @@
    "chave": "benfica-braga-2026-12-14",
    "tema": "Liga: Benfica-Braga (14/12, 20:15): polémicas, resultado e distância para o Porto",
    "categoria": "Futebol e desporto",
-   "estado": "reservado (conversa com o João)",
-   "nota": "Pedido do João em conversa: vídeo de 20-25 s no fim do jogo. É tratado nessa conversa; o radar das 22:40 não deve propor este jogo."
+   "estado": "publicado (pelo João, 14/12 22:53)",
+   "nota": "Pedido do João em conversa: vídeo de 20-25 s no fim do jogo. É tratado nessa conversa; o radar das 22:40 não deve propor este jogo.",
+   "post_id": "6b2073cbc39e409ed06118cc",
+   "metricas": [
+    {
+     "tipo": "tentativa de leitura",
+     "fonte": "Buffer",
+     "lida_em": "2026-12-15T15:55:00Z",
+     "metricsUpdatedAt": "2026-12-14T22:55:07Z",
+     "nota": "o Buffer só leu 1 minuto depois da publicação; os zeros não são valores reais (1 comentário); não disponível"
+    }
+   ]
   },
   {
    "id": 926,
@@ -1876,7 +1900,7 @@
    "titulo_ecra": "GREVE NA CP / QUE DIAS?",
    "ponte": "E O BILHETE / JÁ COMPRADO?",
    "tipo_fecho": "partilha",
-   "estado": "proposta",
+   "estado": "expirada",
    "proposta": "news/propostas/926.md"
   },
   {
@@ -1939,7 +1963,7 @@
    "titulo_ecra": "NOVAS NOTAS / DE EURO",
    "ponte": "QUE AVE VAI / NA DE CINQUENTA?",
    "tipo_fecho": "escolha",
-   "estado": "proposta",
+   "estado": "expirada",
    "proposta": "news/propostas/927.md"
   },
   {
@@ -2003,7 +2027,7 @@
    "titulo_ecra": "AVIONETA NA GALIZA / O RESGATE",
    "ponte": "O QUE SE DIZIA / NO SÁBADO?",
    "tipo_fecho": "sóbrio",
-   "estado": "proposta",
+   "estado": "expirada",
    "proposta": "news/propostas/928.md"
   },
   {
@@ -2127,6 +2151,67 @@
    "estado": "proposta",
    "caracteres": 423,
    "proposta": "news/propostas/930.md"
+  },
+  {
+   "id": 931,
+   "data": "2026-12-15",
+   "hora_inicio": "15:40",
+   "chave": "tesla-conducao-assistida-ue-2026-12-15",
+   "tema": "Tesla: a UE aprova a condução assistida («sem mãos no volante»); falta a Comissão publicar a decisão e não há data para Portugal",
+   "factos_chave": [
+    "votação de hoje (15/12) no comité técnico dos Estados-membros (TCMV), por maioria qualificada",
+    "sistema «Tesla Assisted Driving» (antes FSD Supervisionado); só hardware 4 e superior",
+    "sem data para Portugal; pode chegar por atualização, a decisão é da Tesla",
+    "falta a Comissão Europeia publicar formalmente a decisão",
+    "em certas condições permite mãos fora do volante; o condutor continua responsável"
+   ],
+   "categoria": "Tecnologia e IA",
+   "gatilho": "efeito café e curiosidade",
+   "pontuacao": {
+    "total": 9,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 2,
+    "pesquisa": 2
+   },
+   "google_trends": "estava («tesla, inc.», 2 mil+, iniciado há ~6 h)",
+   "fontes": [
+    {
+     "link": "https://eco.sapo.pt/2026/12/15/europa-aprova-tecnologia-da-tesla-para-guiar-sem-maos-no-volante/",
+     "lido": "2026-12-15, a partir das ~15:45 (cópia das 12:35 UTC)",
+     "frase": "sem data prevista de lançamento em Portugal"
+    },
+    {
+     "link": "https://pplware.sapo.pt/motores/tesla-consegue-luz-verde-na-europa-conducao-assistida-esta-mais-perto-de-chegar-a-portugal/",
+     "lido": "2026-12-15, a partir das ~15:45",
+     "frase": "A Comissão Europeia ainda terá de publicar formalmente a decisão"
+    },
+    {
+     "link": "https://longrange.pt/2026/12/15/tesla-assisted-driving-aprovado-uniao-europeia/",
+     "lido": "2026-12-15, a partir das ~15:45 (cópia das 14:19 UTC)",
+     "frase": "os países da União Europeia votaram hoje"
+    },
+    {
+     "link": "https://dinheirovivo.dn.pt/economia/ue-d-luz-verde-ao-sistema-de-conduo-assistida-da-tesla-e-ultrapassa-recusa-de-portugal",
+     "lido": "2026-12-15, a partir das ~15:45",
+     "frase": "nível 2, hands-off, eyes-on; condutor único responsável legal (mesmo texto no Motor24)"
+    },
+    {
+     "link": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
+     "lido": "2026-12-15, a partir das ~15:45 (cópia das 12:51 UTC)",
+     "frase": "after member states voted in favor of an EU-wide approval today"
+    }
+   ],
+   "sensivel": false,
+   "anti_repeticao": "nada sobre a Tesla no log nem no Buffer (7 dias)",
+   "titulo_ecra": "TESLA SEM MÃOS / NA EUROPA",
+   "ponte": "CONDUZ / SOZINHO?",
+   "tipo_fecho": "escolha",
+   "comentario_para_fixar": "Confiava num carro com as mãos fora do volante? Diga porquê 👇",
+   "titulo_post": "🚗 Tesla sem mãos no volante: aprovado na UE",
+   "estado": "proposta",
+   "caracteres": 403,
+   "proposta": "news/propostas/931.md"
   }
  ]
 }

@@ -1614,7 +1614,16 @@
      "tempo_medio_sobre_duracao_pct": 67,
      "nota": "dados com ~30 h"
     }
-   ]
+   ],
+   "promocao_paga": {
+    "fonte": "captura do João, TikTok, 15/12 às 23:23",
+    "inicio": "não confirmado",
+    "visualizacoes_pagas": 227,
+    "custo_eur": 0.37,
+    "custo_por_seguidor_eur": 0.07,
+    "estado": "ativo",
+    "nota": "as métricas posteriores incluem tráfego pago; não comparar como orgânicas"
+   }
   },
   {
    "id": 921,
@@ -1877,7 +1886,16 @@
      "tempo_medio_sobre_duracao_pct": 65,
      "nota": "dados com ~18 h; ainda sem 24 h"
     }
-   ]
+   ],
+   "promocao_paga": {
+    "fonte": "captura do João, TikTok, 15/12 às 23:23",
+    "inicio": "não confirmado",
+    "visualizacoes_pagas": 18,
+    "custo_eur": 0.02,
+    "custo_por_seguidor_eur": null,
+    "estado": "parcialmente rejeitado",
+    "nota": "as métricas posteriores incluem tráfego pago; não comparar como orgânicas"
+   }
   },
   {
    "id": 926,

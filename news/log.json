@@ -1,5 +1,5 @@
 {
- "ultima_execucao": "2026-12-15T15:40:00Z",
+ "ultima_execucao": "2026-12-15T22:40:00Z",
  "items": [
   {
    "id": 901,
@@ -1164,6 +1164,19 @@
      "lida_em": "2026-12-15T15:55:00Z",
      "metricsUpdatedAt": "2026-12-14T17:50:54Z",
      "nota": "sem atualização do Buffer desde 14/12 17:50Z (369 visualizações, 4 gostos, 1 comentário, 0 partilhas, 4,96 s); ler de novo na próxima execução"
+    },
+    {
+     "tipo": "primeira leitura com 24 h ou mais",
+     "fonte": "Buffer",
+     "lida_em": "2026-12-15T22:40:00Z",
+     "metricsUpdatedAt": "2026-12-15T16:51:41Z",
+     "visualizacoes": 411,
+     "gostos": 6,
+     "comentarios": 1,
+     "partilhas": 0,
+     "tempo_medio_s": 4.91,
+     "duracao_s": 31.35,
+     "tempo_medio_sobre_duracao_pct": 16
     }
    ]
   },
@@ -1586,6 +1599,20 @@
      "lida_em": "2026-12-15T15:55:00Z",
      "metricsUpdatedAt": "2026-12-14T17:50:54Z",
      "nota": "o Buffer não atualiza desde 14/12 17:50Z (6 382 visualizações, 128 gostos, 5 comentários, 19 partilhas, 15,32 s); ler de novo na próxima execução; as capturas do TikTok Studio do João valem mais"
+    },
+    {
+     "tipo": "primeira leitura com 24 h ou mais",
+     "fonte": "Buffer",
+     "lida_em": "2026-12-15T22:40:00Z",
+     "metricsUpdatedAt": "2026-12-15T16:51:41Z",
+     "visualizacoes": 8720,
+     "gostos": 180,
+     "comentarios": 8,
+     "partilhas": 28,
+     "tempo_medio_s": 16.76,
+     "duracao_s": 24.83,
+     "tempo_medio_sobre_duracao_pct": 67,
+     "nota": "dados com ~30 h"
     }
    ]
   },
@@ -1835,6 +1862,20 @@
      "lida_em": "2026-12-15T15:55:00Z",
      "metricsUpdatedAt": "2026-12-14T22:55:07Z",
      "nota": "o Buffer só leu 1 minuto depois da publicação; os zeros não são valores reais (1 comentário); não disponível"
+    },
+    {
+     "tipo": "primeira leitura",
+     "fonte": "Buffer",
+     "lida_em": "2026-12-15T22:40:00Z",
+     "metricsUpdatedAt": "2026-12-15T16:51:41Z",
+     "visualizacoes": 17430,
+     "gostos": 921,
+     "comentarios": 73,
+     "partilhas": 57,
+     "tempo_medio_s": 19.72,
+     "duracao_s": 30.25,
+     "tempo_medio_sobre_duracao_pct": 65,
+     "nota": "dados com ~18 h; ainda sem 24 h"
     }
    ]
   },
@@ -2088,7 +2129,7 @@
    "tipo_fecho": "sóbrio",
    "comentario_para_fixar": "nenhum (tema sensível)",
    "titulo_post": "🚇 Villas-Boas e o túnel: o que diz o relatório",
-   "estado": "proposta",
+   "estado": "expirada",
    "caracteres": 424,
    "proposta": "news/propostas/929.md"
   },
@@ -2148,7 +2189,7 @@
    "tipo_fecho": "partilha",
    "comentario_para_fixar": "Tem voo marcado entre 27 de dezembro e 3 de janeiro? Diga para onde vai 👇",
    "titulo_post": "✈️ Greves easyJet e Ryanair: que voos?",
-   "estado": "proposta",
+   "estado": "expirada",
    "caracteres": 423,
    "proposta": "news/propostas/930.md"
   },
@@ -2212,6 +2253,190 @@
    "estado": "proposta",
    "caracteres": 403,
    "proposta": "news/propostas/931.md"
+  },
+  {
+   "id": 932,
+   "data": "2026-12-15",
+   "hora_inicio": "22:40",
+   "chave": "eletricidade-tarifas-2027",
+   "tema": "Preço da luz em 2027: a ERSE fixa subida de 1,9% no mercado regulado em janeiro (gás regulado também sobe cerca de 2%)",
+   "factos_chave": [
+    "tarifa regulada de eletricidade sobe em média 1,9% em janeiro de 2027 (proposta de 15/10 era 1,5%)",
+    "casal sem filhos (3,45 kVA, 1900 kWh/ano): 38,50 €/mês, +0,73 €; casal com dois filhos (6,9 kVA, 5000 kWh/ano): 99,23 €/mês, +1,50 €",
+    "cerca de 775 mil clientes no mercado regulado; no mercado livre o preço depende do contrato",
+    "gás natural regulado sobe cerca de 2% em janeiro"
+   ],
+   "categoria": "Política, economia e bolso",
+   "gatilho": "Dor no bolso",
+   "pontuacao": {
+    "total": 10,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar (só veio uma cópia antiga, de 26/10)",
+   "fontes": [
+    {
+     "link": "https://eco.sapo.pt/2026/12/15/afinal-precos-da-luz-no-mercado-regulado-sobem-19-em-2027/",
+     "lido": "2026-12-15, entre as 22:45 e as 23:20 (Lisboa)",
+     "frase": "as tarifas transitórias [...] apresentam, em média, uma variação de 1,9%",
+     "nota": "texto próprio do ECO (Ana Batalha Oliveira), 21:06, em atualização"
+    },
+    {
+     "link": "https://pressnet.pt/2026/12/15/eletricidade-no-mercado-regulado-sobe-19-em-janeiro-mais-do-que-o-proposto-em-outubro/",
+     "lido": "2026-12-15, entre as 22:45 e as 23:20 (Lisboa)",
+     "frase": "As tarifas finais aplicam-se apenas aos 775 mil consumidores do mercado regulado.",
+     "nota": "redação PressNET, 21:27; dá os dois exemplos de casal e o gás"
+    },
+    {
+     "link": "https://executivedigest.sapo.pt/conta-da-luz-vai-aumentar-em-2027-erse-aprova-subida-de-19-no-mercado-regulado/",
+     "lido": "2026-12-15, entre as 22:45 e as 23:20 (Lisboa)",
+     "frase": "casal com dois filhos: 99,23 euros por mês, um acréscimo de 1,50 euros",
+     "nota": "cópia Lusa, 21:39"
+    },
+    {
+     "link": "https://dinheirovivo.dn.pt/economia/erse-aprova-subida-de-19-do-preo-da-eletricidade-no-mercado-regulado",
+     "lido": "2026-12-15, entre as 22:45 e as 23:20 (Lisboa)",
+     "frase": "acima dos 1,5% propostos em outubro",
+     "nota": "cópia Lusa, 21:27 (conta como a mesma fonte que a anterior)"
+    }
+   ],
+   "sensivel": false,
+   "anti_repeticao": "nada sobre o preço da eletricidade no log nem no Buffer (7 dias); o vídeo de hoje às 16:08 sobre casas frias é outro tema",
+   "titulo_ecra": "PREÇO DA LUZ / QUANTO SOBE?",
+   "ponte": "E O / GÁS?",
+   "tipo_fecho": "partilha",
+   "comentario_para_fixar": "Está no mercado regulado ou no livre? Vale a pena confirmar na fatura 👇",
+   "titulo_post": "💡 Preço da luz em 2027: quanto sobe?",
+   "estado": "proposta",
+   "caracteres": 415,
+   "proposta": "news/propostas/932.md"
+  },
+  {
+   "id": 933,
+   "data": "2026-12-15",
+   "hora_inicio": "22:40",
+   "chave": "oscares-curta-porque-hoje-e-sabado-2027",
+   "tema": "Curta portuguesa «Porque Hoje É Sábado», de Alice Eça Guimarães, na shortlist dos Óscares 2027",
+   "factos_chave": [
+    "uma de 15 finalistas a Melhor Curta de Animação, entre 98 qualificadas (Academia, 15/12)",
+    "realizadora Alice Eça Guimarães; coprodução Portugal, França e Espanha; sem diálogos",
+    "história: uma mulher tenta gozar a folga e é constantemente interrompida pelas tarefas domésticas",
+    "nomeações a 21/1/2027; cerimónia a 14/3/2027"
+   ],
+   "categoria": "Arte, cinema e património",
+   "gatilho": "Curiosidade",
+   "pontuacao": {
+    "total": 9,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 2,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar (só veio uma cópia antiga, de 26/10)",
+   "fontes": [
+    {
+     "link": "https://press.oscars.org/news/99th-oscarsr-shortlists-12-award-categories-announced",
+     "lido": "2026-12-15, entre as 22:45 e as 23:20 (Lisboa)",
+     "frase": "Fifteen films will advance in the Animated Short Film category [...] Ninety-eight films qualified in the category.",
+     "nota": "fonte oficial; lista inclui «Because Today Is Saturday»"
+    },
+    {
+     "link": "https://c7nema.net/producoes/item/150897-oscares-2027-porque-hoje-e-sabado-entre-os-finalistas-enquanto-a-odisseia-lidera.html",
+     "lido": "2026-12-15, entre as 22:45 e as 23:20 (Lisboa)",
+     "frase": "constantemente interrompida pelas tarefas domésticas",
+     "nota": "texto próprio, 21:05"
+    },
+    {
+     "link": "https://bomdia.eu/curta-de-animacao-portuguesa-entra-na-shortlist-dos-oscares/",
+     "lido": "2026-12-15, entre as 22:45 e as 23:20 (Lisboa)",
+     "frase": "entre os 15 candidatos que continuam na corrida",
+     "nota": "texto próprio, 21:30; diz que o filme não tem diálogos"
+    },
+    {
+     "link": "https://www.diarioaveiro.pt/2026/12/15/curta-metragem-porque-hoje-e-sabado-e-finalista-para-os-oscares-2027/",
+     "lido": "2026-12-15, entre as 22:45 e as 23:20 (Lisboa)",
+     "frase": "está entre os finalistas a uma nomeação para os Óscares de 2027",
+     "nota": "agências, 19:45"
+    }
+   ],
+   "sensivel": false,
+   "anti_repeticao": "nada sobre os Óscares no log nem no Buffer (7 dias)",
+   "titulo_ecra": "PORTUGAL NOS / ÓSCARES?",
+   "ponte": "SOBRE O / QUE É?",
+   "tipo_fecho": "escolha",
+   "comentario_para_fixar": "Já conhecia este filme? Chega à nomeação: sim ou não? 👇",
+   "titulo_post": "🎬 Óscares 2027: há uma curta portuguesa",
+   "estado": "proposta",
+   "caracteres": 412,
+   "proposta": "news/propostas/933.md"
+  },
+  {
+   "id": 934,
+   "data": "2026-12-15",
+   "hora_inicio": "22:40",
+   "chave": "greve-cp-maquinistas-2026-12-17",
+   "tema": "Greve da CP na sexta, 18/12: decididos serviços mínimos de cerca de 25%, só nos comboios urbanos",
+   "factos_chave": [
+    "greve total dos maquinistas a 18/12; paragens parciais até 1/1",
+    "serviços mínimos de cerca de 25% dos comboios urbanos a 18/12 (decisão arbitral do CES, 14/12, pública a 15/12)",
+    "Alfa Pendular, Intercidades, InterRegional e Regional sem serviços mínimos",
+    "CP: reembolso total ou troca gratuita para bilhetes de Alfa Pendular, Intercidades, Internacional, InterRegional e Regional"
+   ],
+   "categoria": "Política, economia e bolso",
+   "gatilho": "Utilidade nas próximas 48 horas",
+   "pontuacao": {
+    "total": 9,
+    "conversa": 3,
+    "atualidade": 1,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar hoje (estava ontem, «greve cp»)",
+   "fontes": [
+    {
+     "link": "https://ces.pt/wp-content/uploads/2026/12/Acordao_ARB_41_2026.pdf",
+     "lido": "2026-12-15, entre as 22:45 e as 23:20 (Lisboa)",
+     "frase": "serviços mínimos operacionais de 25% [...] dos comboios urbanos para o dia 18 de dezembro de 2026",
+     "nota": "fonte oficial (CES)"
+    },
+    {
+     "link": "https://observador.pt/2026/12/15/decretados-servicos-minimos-para-greve-dos-maquinistas-da-cp-na-sexta-feira/",
+     "lido": "2026-12-15, entre as 22:45 e as 23:20 (Lisboa)",
+     "frase": "serviços mínimos, de 25%, com mais incidência nas horas de ponta",
+     "nota": "Lusa, 10:14"
+    },
+    {
+     "link": "https://www.dn.pt/sociedade/comboios-urbanos-de-lisboa-e-porto-com-25-de-circulao-na-greve-de-sexta-feira",
+     "lido": "2026-12-15, entre as 22:45 e as 23:20 (Lisboa)",
+     "frase": "A decisão aplica-se exclusivamente às ligações urbanas de Lisboa e do Porto",
+     "nota": "texto do DN, 09:14"
+    },
+    {
+     "link": "https://www.dn.pt/sociedade/cp-alerta-para-perturbaes-devido-a-greve-dos-maquinistas-a-partir-de-quinta-feira",
+     "lido": "2026-12-15, entre as 22:45 e as 23:20 (Lisboa)",
+     "frase": "permitirá o reembolso, no valor total do bilhete adquirido, ou a sua troca gratuita",
+     "nota": "DN/Lusa de 14/12 a citar o aviso da CP"
+    },
+    {
+     "link": "https://postal.pt/nacional/greve-da-cp-sim-mas-com-servicos-minimos-os-horarios-de-sexta-feira/",
+     "lido": "2026-12-15, entre as 22:45 e as 23:20 (Lisboa)",
+     "frase": "decidiu, por unanimidade, assegurar cerca de 25% da circulação habitual dos comboios urbanos",
+     "nota": "17:50; inclui Coimbra nos urbanos e conta 243 de 964 comboios (contagem do Postal)"
+    }
+   ],
+   "sensivel": false,
+   "anti_repeticao": "926 (expirada, nunca publicada) era o pré-aviso; facto novo: serviços mínimos decididos",
+   "titulo_ecra": "GREVE NA CP / HÁ COMBOIOS?",
+   "ponte": "E O BILHETE / JÁ COMPRADO?",
+   "tipo_fecho": "partilha",
+   "comentario_para_fixar": "Vai de comboio na sexta? Confirme o seu no site da CP antes de sair 👇",
+   "titulo_post": "🚆 Greve na CP sexta: há serviços mínimos?",
+   "estado": "proposta",
+   "caracteres": 421,
+   "proposta": "news/propostas/934.md",
+   "nota": "o facto novo saiu de manhã, antes da janela desta execução (desde as 14:40); a das 15:40 não o propôs"
   }
  ]
 }

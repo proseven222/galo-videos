@@ -1,58 +1,22 @@
 {
  "items": [
   {
-   "data": "2026-12-15",
-   "hora_provavel": "terça-feira",
-   "tema": "Orçamento do Estado 2027 segue para promulgação do Presidente (20 dias para decidir)",
-   "termo": "Orçamento do Estado 2027",
-   "verificar": "15:40 de 15/12",
-   "fonte": "https://www.cmjornal.pt/politica/detalhe/decreto-do-orcamento-do-estado-para-2027-publicado-no-diario-da-assembleia-da-republica",
-   "nota": "Já seguiu da Assembleia para Belém (Observador, 12h de 15/12); entrada em vigor prevista para 1/1; 20 dias para promulgar ou vetar. Só factos e posições."
-  },
-  {
-   "data": "2026-12-15",
-   "hora_provavel": "dia",
-   "tema": "ERSE: tarifas finais de eletricidade para 2027",
-   "termo": "preço da luz 2027",
-   "verificar": "22:40 de 15/12 e 07:40 de 16/12",
-   "fonte": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/erse-propoe-subida-de-1-5-no-preco-da-eletricidade-a-partir-de-janeiro-de-2027",
-   "nota": "15:40 de 15/12: a decisão final ainda não estava em nenhuma página lida (Executive Digest 08:00 e RFM 10:59 dizem que sai hoje; lista de comunicados da ERSE em cópia das 05:42 UTC sem comunicado de 15/12). Proposta de 15/10: +1,5% no regulado (casal sem filhos +0,54 €/mês; casal com dois filhos +1,28 €/mês). Só vídeo se a decisão mudar o número ou for confirmada."
-  },
-  {
-   "data": "2026-12-15",
-   "hora_provavel": "manhã",
-   "tema": "Avioneta na Galiza: buscas pelo terceiro ocupante",
-   "termo": "avioneta Galiza",
-   "verificar": "07:40 e 15:40 de 15/12",
-   "fonte": "https://elprogreso.es/galicia/recuperan-dos-tres-cuerpos-avioneta-siniestrada-oia/202612142112382020771.html",
-   "nota": "15:16 de 15/12 (Observador): encontrado o terceiro português; o Postal (14:10) ainda dizia que um continuava por localizar. Sensível; proposta 928 expirada; sem proposta nova (sem gatilho de reviravolta)."
-  },
-  {
-   "data": "2026-12-15",
+   "data": "2026-12-16",
    "hora_provavel": "dia",
    "tema": "Inspeções automóveis: os 12 detidos ouvidos pelo juiz (medidas de coação)",
    "termo": "inspeção automóvel",
-   "verificar": "15:40 e 22:40 de 15/12",
+   "verificar": "07:40 de 16/12",
    "fonte": "https://observador.pt/2026/12/14/inspecao-falhada-pj-detem-12-suspeitos-por-alegado-esquema-de-corrupcao-em-centros-de-inspecao-automovel-na-margem-sul/",
-   "nota": "Detenções a 14/12 de manhã; sensível (suspeitas). Data das medidas por confirmar."
-  },
-  {
-   "data": "2026-12-15",
-   "hora_provavel": "tarde (hora por confirmar)",
-   "tema": "Óscares: listas curtas (há curtas de animação portuguesas na corrida)",
-   "termo": "Óscares curtas portuguesas",
-   "verificar": "22:40 de 15/12",
-   "fonte": "https://www.nacionale.com/en/articles/when-are-oscar-shortlists-2027-announced-99th-oscars-categories-time",
-   "nota": "Data vista só no título de pesquisa; confirmar na Academia."
+   "nota": "15/12 22:40: medidas de coação não encontradas. Sensível."
   },
   {
    "data": "2026-12-16",
    "hora_provavel": "dia (avisos podem sair a 14 ou 15)",
    "tema": "Regresso da chuva ao continente, por vezes forte (previsão do IPMA)",
    "termo": "chuva quarta-feira",
-   "verificar": "15:40 de 14/12 e 15:40 de 15/12",
+   "verificar": "07:40 e 15:40 de 16/12",
    "fonte": "https://www.dn.pt/sociedade/chuva-regressa-na-prxima-semana-em-todo-o-territrio-continental",
-   "nota": "22:40 de 14/12: só aviso amarelo de chuva em Braga para 16/12 (9h-15h, PressNET). Só vídeo com aviso laranja ou vermelho."
+   "nota": "15/12: só avisos amarelos (chuva 9h-15h em 7 distritos; neve acima de 1400 m na Guarda e Castelo Branco). Só vídeo com laranja ou vermelho."
   },
   {
    "data": "2026-12-16",
@@ -73,6 +37,24 @@
    "nota": "Visto só no título de pesquisa; confirmar."
   },
   {
+   "data": "2026-12-16",
+   "hora_provavel": "dia",
+   "tema": "Relatório dos delegados sobre Villas-Boas no túnel: Estrela e Conselho de Disciplina",
+   "termo": "Villas-Boas túnel",
+   "verificar": "15:40 de 16/12",
+   "fonte": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/fc-porto-contesta-veracidade-do-relatorio-dos-delegados-da-liga-apos-o-jogo-com-o-e-amadora",
+   "nota": "15/12 22:40: sem processo ou áudios novos encontrados. Ver proposta 929 (expirada)."
+  },
+  {
+   "data": "2026-12-16",
+   "hora_provavel": "dia",
+   "tema": "Reforma da Justiça: prazos vinculativos para os inquéritos do MP (ministra reúne com os partidos)",
+   "termo": "prazos inquéritos Ministério Público",
+   "verificar": "07:40 de 16/12",
+   "fonte": "https://observador.pt/especiais/reforma-da-justica-ministerio-publico-pode-passar-a-ter-prazos-vinculativos-para-concluir-investigacoes/",
+   "nota": "15:40 de 15/12: Observador (10:03) revela relatório de julho do grupo de trabalho (18/24 meses; máximo 36/48); sindicato do MP: «impunidade»; bastonário: «caminho certo». Nota 7, fora do limite. Só vídeo com proposta de lei ou mais meios a confirmar."
+  },
+  {
    "data": "2026-12-17",
    "hora_provavel": "19:00 e 20:45",
    "tema": "Taça de Portugal: U. Leiria-FC Porto e Benfica-Tondela",
@@ -88,7 +70,25 @@
    "termo": "greve CP",
    "verificar": "15:40 de 16/12, 07:40 de 17 e 18/12",
    "fonte": "https://observador.pt/2026/12/14/cp-maquinistas-avancam-com-greve-total-na-sexta-feira-e-na-passagem-de-ano/",
-   "nota": "Ver proposta 926. Facto novo: decisão do Tribunal Arbitral sobre serviços mínimos."
+   "nota": "Ver proposta 934. Serviços mínimos (~25% nos urbanos a 18/12) já decididos pelo CES. Facto novo: supressões reais ou acordo."
+  },
+  {
+   "data": "2026-12-17",
+   "hora_provavel": "tarde (hora por confirmar)",
+   "tema": "BCE decide as taxas de juro (analistas esperam subida de 25 pontos base para 2,75%)",
+   "termo": "BCE juros prestação da casa",
+   "verificar": "15:40 de 17/12",
+   "fonte": "https://www.democrata.es/pt/economia/o-bce-elevara-a-taxa-de-deposito-para-2-75-esta-quinta-feira-segundo-o-consenso-de-analistas/",
+   "nota": "Uma fonte (13/12). Forte para o bolso: confirmar no BCE. É previsão até sair a decisão."
+  },
+  {
+   "data": "2026-12-17",
+   "hora_provavel": "17 e 18/12",
+   "tema": "Conselho Europeu em Bruxelas",
+   "termo": "Conselho Europeu",
+   "verificar": "22:40 de 17/12",
+   "fonte": "https://executivedigest.sapo.pt/explicador-dois-dias-para-discutir-o-futuro-da-europa-governo-e-montenegro-chamados-ao-parlamento-o-que-esta-em-jogo-para-portugal/",
+   "nota": "Só vídeo com impacto direto em Portugal."
   },
   {
    "data": "2026-12-18",
@@ -109,6 +109,15 @@
    "nota": "Hora e local por anunciar."
   },
   {
+   "data": "2026-12-21",
+   "hora_provavel": "segunda-feira (inferido de «próxima segunda-feira»)",
+   "tema": "Benfica-Rio Ave: Marco Silva com quatro amarelos; um quinto deixa-o fora do banco no dérbi",
+   "termo": "Marco Silva dérbi",
+   "verificar": "22:40 de 21/12",
+   "fonte": "https://www.abola.pt/noticias/marco-silva-pode-falhar-o-derbi-espero-que-o-proximo-arbitro-nao-esteja-a-ouvir-2026121423550875139",
+   "nota": "Sem processo disciplinar; só a regra dos quatro amarelos. Só vídeo se for admoestado."
+  },
+  {
    "data": "2026-12-24",
    "hora_provavel": "dia",
    "tema": "Tolerância de ponto na função pública (24 e 31/12, segundo o CM)",
@@ -125,78 +134,6 @@
    "verificar": "15:40 de 21/12",
    "fonte": "https://pt.euronews.com/2026/12/13/portugal-tripulantes-de-cabine-da-easyjet-e-ryanair-anunciam-greves-para-a-quadra-natalici",
    "nota": "Ver proposta 930. SITAVA/Groundlink. Pode ser desconvocada ou ter serviços mínimos."
-  },
-  {
-   "data": "2026-12-31",
-   "hora_provavel": "04:00",
-   "tema": "Greve total no Metro do Porto na passagem de ano (31/12 a 2/1)",
-   "termo": "greve Metro do Porto",
-   "verificar": "15:40 de 28/12",
-   "fonte": "https://dn.pt/local-geral/maquinistas-convocam-greve-total-no-metro-do-porto-no-perodo-da-passagem-de-ano",
-   "nota": "Pré-aviso do SMAQ; Metro Sul do Tejo de 22/12 a 1/1."
-  },
-  {
-   "data": "2027-01-04",
-   "hora_provavel": "próximas semanas, dia por anunciar",
-   "tema": "Plano Nacional de Imigração (anunciado por Montenegro a 13/12)",
-   "termo": "plano de imigração",
-   "verificar": "15:40 de 4/1/2027, ou quando for apresentado",
-   "fonte": "https://executivedigest.sapo.pt/montenegro-avisa-que-estrangeiros-que-nao-cumpram-as-regras-serao-expulsos/",
-   "nota": "A data desta linha é só de controlo. Política: só factos e posições."
-  },
-  {
-   "data": "2027-01-05",
-   "hora_provavel": "dia",
-   "tema": "Lei do arrendamento volta à comissão no Parlamento (só uma fonte)",
-   "termo": "lei das rendas",
-   "verificar": "15:40 de 5/1/2027",
-   "fonte": "https://oregioes.pt/lei-arrendamento-urbano-regressa-parlamento-janeiro/",
-   "nota": "Confirmar no Parlamento antes de usar a data."
-  },
-  {
-   "data": "2027-01-05",
-   "hora_provavel": "dia",
-   "tema": "Manifestação contra a nova lei do arrendamento (Acampada de Lisboa)",
-   "termo": "manifestação rendas",
-   "verificar": "15:40 de 5/1/2027",
-   "fonte": "https://ovilaverdense.pt/acampada-de-lisboa-anuncia-protestos-a-19-de-dezembro-e-5-de-janeiro/",
-   "nota": "Local por confirmar (pondera-se a Assembleia da República)."
-  },
-  {
-   "data": "2027-01-06",
-   "hora_provavel": "dia",
-   "tema": "Iniciativa do BE para IVA zero nos alimentos, se o Governo não a aplicar a 1/1 (RTP)",
-   "termo": "IVA zero alimentos",
-   "verificar": "15:40 de 1/1/2027",
-   "fonte": "https://www.rtp.pt/noticias/economia/oe2027-redacao-final-aprovada-apos-chega-juntar-declaracao-sobre-iva-zero_n1784672",
-   "nota": "Lista de produtos e data de aplicação por confirmar."
-  },
-  {
-   "data": "2027-01-15",
-   "hora_provavel": "dia",
-   "tema": "Painel do Ministério sobre alunos sem aulas: atualização mensal",
-   "termo": "alunos sem aulas",
-   "verificar": "15:40 de 15/1/2027",
-   "fonte": "https://observador.pt/2026/12/14/quase-100-mil-alunos-sem-aulas-durante-uma-semana-em-novembro-ministerio-lanca-sistema-inedito-para-monitorizar-falhas/",
-   "nota": "Atualizado no dia 15 de cada mês ou no dia útil seguinte."
-  },
-  {
-   "data": "2026-12-15",
-   "hora_provavel": "dia",
-   "tema": "Relatório dos delegados sobre Villas-Boas no túnel: Estrela e Conselho de Disciplina",
-   "termo": "Villas-Boas túnel",
-   "verificar": "15:40 de 15/12 e 22:40 de 15/12",
-   "fonte": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/fc-porto-contesta-veracidade-do-relatorio-dos-delegados-da-liga-apos-o-jogo-com-o-e-amadora",
-   "nota": "Ver proposta 929 (sensível). Facto novo: processo ou inquérito do Conselho de Disciplina, ou divulgação dos áudios do FC Porto."
-  },
-  {
-   "data": "2026-12-21",
-   "hora_provavel": "segunda-feira (inferido de «próxima segunda-feira»)",
-   "tema": "Benfica-Rio Ave: Marco Silva com quatro amarelos; um quinto deixa-o fora do banco no dérbi",
-   "termo": "Marco Silva dérbi",
-   "verificar": "22:40 de 21/12",
-   "fonte": "https://www.abola.pt/noticias/marco-silva-pode-falhar-o-derbi-espero-que-o-proximo-arbitro-nao-esteja-a-ouvir-2026121423550875139",
-   "nota": "Sem processo disciplinar; só a regra dos quatro amarelos. Só vídeo se for admoestado."
   },
   {
    "data": "2026-12-29",
@@ -217,22 +154,103 @@
    "nota": "Ver proposta 930."
   },
   {
-   "data": "2026-12-15",
-   "hora_provavel": "tarde (hora por confirmar)",
-   "tema": "Tesla: a Comissão Europeia publica a decisão sobre a condução assistida",
-   "termo": "Tesla condução assistida",
-   "verificar": "22:40 de 15/12 e 15:40 de 4/1/2027",
-   "fonte": "https://pplware.sapo.pt/motores/tesla-consegue-luz-verde-na-europa-conducao-assistida-esta-mais-perto-de-chegar-a-portugal/",
-   "nota": "Ver proposta 931. A Long Range e o Dinheiro Vivo apontam para janeiro de 2027 (decisão formal ~3 semanas). Facto novo: publicação ou data para Portugal."
+   "data": "2026-12-31",
+   "hora_provavel": "04:00",
+   "tema": "Greve total no Metro do Porto na passagem de ano (31/12 a 2/1)",
+   "termo": "greve Metro do Porto",
+   "verificar": "15:40 de 28/12",
+   "fonte": "https://dn.pt/local-geral/maquinistas-convocam-greve-total-no-metro-do-porto-no-perodo-da-passagem-de-ano",
+   "nota": "Pré-aviso do SMAQ; Metro Sul do Tejo de 22/12 a 1/1."
   },
   {
-   "data": "2026-12-16",
+   "data": "2027-01-01",
+   "hora_provavel": "00:00",
+   "tema": "Entram em vigor os novos preços da luz (+1,9%) e do gás (cerca de +2%) no mercado regulado",
+   "termo": "preço da luz 2027",
+   "verificar": "15:40 de 31/12",
+   "fonte": "https://pressnet.pt/2026/12/15/eletricidade-no-mercado-regulado-sobe-19-em-janeiro-mais-do-que-o-proposto-em-outubro/",
+   "nota": "Ver proposta 932."
+  },
+  {
+   "data": "2027-01-04",
+   "hora_provavel": "dia por anunciar (20 dias desde 15/12)",
+   "tema": "Orçamento do Estado 2027 segue para promulgação do Presidente (20 dias para decidir)",
+   "termo": "Orçamento do Estado 2027",
+   "verificar": "22:40 de cada dia até haver decisão",
+   "fonte": "https://www.cmjornal.pt/politica/detalhe/decreto-do-orcamento-do-estado-para-2027-publicado-no-diario-da-assembleia-da-republica",
+   "nota": "Enviado a Belém a 15/12; a data desta linha é o limite aproximado. Só factos e posições."
+  },
+  {
+   "data": "2027-01-04",
+   "hora_provavel": "próximas semanas, dia por anunciar",
+   "tema": "Plano Nacional de Imigração (anunciado por Montenegro a 13/12)",
+   "termo": "plano de imigração",
+   "verificar": "15:40 de 4/1/2027, ou quando for apresentado",
+   "fonte": "https://executivedigest.sapo.pt/montenegro-avisa-que-estrangeiros-que-nao-cumpram-as-regras-serao-expulsos/",
+   "nota": "A data desta linha é só de controlo. Política: só factos e posições."
+  },
+  {
+   "data": "2027-01-04",
+   "hora_provavel": "dia por anunciar",
+   "tema": "Tesla: a Comissão Europeia publica a decisão sobre a condução assistida",
+   "termo": "Tesla condução assistida",
+   "verificar": "15:40 de 4/1/2027 ou quando sair",
+   "fonte": "https://pplware.sapo.pt/motores/tesla-consegue-luz-verde-na-europa-conducao-assistida-esta-mais-perto-de-chegar-a-portugal/",
+   "nota": "15/12 22:40: sem publicação da Comissão nem data para Portugal. Proposta 931 por responder."
+  },
+  {
+   "data": "2027-01-05",
    "hora_provavel": "dia",
-   "tema": "Reforma da Justiça: prazos vinculativos para os inquéritos do MP (ministra reúne com os partidos)",
-   "termo": "prazos inquéritos Ministério Público",
-   "verificar": "07:40 de 16/12",
-   "fonte": "https://observador.pt/especiais/reforma-da-justica-ministerio-publico-pode-passar-a-ter-prazos-vinculativos-para-concluir-investigacoes/",
-   "nota": "15:40 de 15/12: Observador (10:03) revela relatório de julho do grupo de trabalho (18/24 meses; máximo 36/48); sindicato do MP: «impunidade»; bastonário: «caminho certo». Nota 7, fora do limite. Só vídeo com proposta de lei ou mais meios a confirmar."
+   "tema": "Lei do arrendamento volta à comissão no Parlamento (só uma fonte)",
+   "termo": "lei das rendas",
+   "verificar": "15:40 de 5/1/2027",
+   "fonte": "https://oregioes.pt/lei-arrendamento-urbano-regressa-parlamento-janeiro/",
+   "nota": "Confirmar no Parlamento antes de usar a data."
+  },
+  {
+   "data": "2027-01-05",
+   "hora_provavel": "dia",
+   "tema": "Manifestação contra a nova lei do arrendamento (Acampada de Lisboa)",
+   "termo": "manifestação rendas",
+   "verificar": "15:40 de 5/1/2027",
+   "fonte": "https://ovilaverdense.pt/acampada-de-lisboa-anuncia-protestos-a-19-de-dezembro-e-5-de-janeiro/",
+   "nota": "Local por confirmar (pondera-se a Assembleia da República)."
+  },
+  {
+   "data": "2027-01-05",
+   "hora_provavel": "20:15 (5 e 6/1); final a 9/1",
+   "tema": "Final four da Taça da Liga em Leiria, com fora de jogo semiautomático",
+   "termo": "fora de jogo semiautomático",
+   "verificar": "22:40 de 5/1/2027",
+   "fonte": "https://www.abola.pt/noticias/fora-de-jogo-semiautomatico-sera-utilizado-na-final-four-da-taca-da-liga-2026121517454123767",
+   "nota": "5/1 FC Porto-Benfica; 6/1 Sporting-Famalicão."
+  },
+  {
+   "data": "2027-01-06",
+   "hora_provavel": "dia",
+   "tema": "Iniciativa do BE para IVA zero nos alimentos, se o Governo não a aplicar a 1/1 (RTP)",
+   "termo": "IVA zero alimentos",
+   "verificar": "15:40 de 1/1/2027",
+   "fonte": "https://www.rtp.pt/noticias/economia/oe2027-redacao-final-aprovada-apos-chega-juntar-declaracao-sobre-iva-zero_n1784672",
+   "nota": "Lista de produtos e data de aplicação por confirmar."
+  },
+  {
+   "data": "2027-01-15",
+   "hora_provavel": "dia",
+   "tema": "Painel do Ministério sobre alunos sem aulas: atualização mensal",
+   "termo": "alunos sem aulas",
+   "verificar": "15:40 de 15/1/2027",
+   "fonte": "https://observador.pt/2026/12/14/quase-100-mil-alunos-sem-aulas-durante-uma-semana-em-novembro-ministerio-lanca-sistema-inedito-para-monitorizar-falhas/",
+   "nota": "Atualizado no dia 15 de cada mês ou no dia útil seguinte."
+  },
+  {
+   "data": "2027-01-21",
+   "hora_provavel": "dia (tarde em Portugal)",
+   "tema": "Nomeações dos Óscares (curta «Porque Hoje É Sábado» na shortlist)",
+   "termo": "Óscares nomeações",
+   "verificar": "15:40 de 21/1/2027",
+   "fonte": "https://press.oscars.org/news/99th-oscarsr-shortlists-12-award-categories-announced",
+   "nota": "Ver proposta 933. Cerimónia a 14/3/2027."
   }
  ]
 }

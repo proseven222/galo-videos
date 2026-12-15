@@ -1,0 +1,206 @@
+{
+ "abertura": 2,
+ "hook": [
+  "MORCEGOS DENTRO",
+  "DE UMA BIBLIOTECA?"
+ ],
+ "stamp": [
+  "O QUE A ESCOLA",
+  "NÃO TE CONTOU"
+ ],
+ "bridge": {
+  "text": "POR QUE NINGUÉM\nOS EXPULSA?"
+ },
+ "desafio": {
+  "at": {
+   "word": "Desafio:"
+  },
+  "until": {
+   "word": "resposta?"
+  }
+ },
+ "amanha": {
+  "at": {
+   "word": "AMANHÃ"
+  },
+  "text": "O SOLDADO QUE\nNÃO SABIA"
+ },
+ "versus": [
+  {
+   "at": {
+    "word": "Genial"
+   },
+   "text": "GENIAL?",
+   "x": 320
+  },
+  {
+   "at": {
+    "word": "nojento?"
+   },
+   "text": "NOJENTO?",
+   "x": 770
+  }
+ ],
+ "versus_end": {
+  "word": "AMANHÃ"
+ },
+ "tags": [
+  {
+   "at": {
+    "word": "Biblioteca",
+    "nth": 1,
+    "off": -0.1
+   },
+   "text": "BIBLIOTECA JOANINA\nCOIMBRA",
+   "dur": 2.4,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "18"
+   },
+   "text": "SÉCULO XVIII",
+   "dur": 1.8,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "60000"
+   },
+   "text": "MAIS DE\n60 MIL LIVROS",
+   "dur": 1.8,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "Mas"
+   },
+   "text": "QUANDO A\nPORTA FECHA...",
+   "dur": 1.7,
+   "kind": "t"
+  },
+  {
+   "at": {
+    "word": "sujam"
+   },
+   "text": "E SUJAM TUDO",
+   "dur": 1.5,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "couro.",
+    "off": -0.7
+   },
+   "text": "MESAS COBERTAS\nCOM COURO",
+   "dur": 1.8,
+   "kind": "d"
+  },
+  {
+   "at": {
+    "word": "Comem"
+   },
+   "text": "INSETOS QUE\nDEVORAM LIVROS",
+   "dur": 2.4,
+   "kind": "p"
+  }
+ ],
+ "keywords": [
+  "morcegos",
+  "expulsar",
+  "Joanina",
+  "ouro",
+  "porta",
+  "sujam",
+  "couro",
+  "insetos",
+  "Guardas",
+  "nojento?"
+ ],
+ "alert_words": [
+  "morcegos",
+  "sujam",
+  "insetos"
+ ],
+ "sfx": [
+  {
+   "at": 0.05,
+   "kind": "thump",
+   "gain": 0.6
+  },
+  {
+   "at": 1.45,
+   "kind": "rustle",
+   "gain": 0.4
+  },
+  {
+   "at": 14.36,
+   "kind": "chime",
+   "gain": 0.35
+  },
+  {
+   "at": 17.4,
+   "kind": "riser",
+   "gain": 0.4
+  },
+  {
+   "at": 18.9,
+   "kind": "door",
+   "gain": 0.5
+  },
+  {
+   "at": 20.1,
+   "kind": "rustle",
+   "gain": 0.5
+  },
+  {
+   "at": 22.3,
+   "kind": "pop",
+   "gain": 0.4
+  },
+  {
+   "at": 24.7,
+   "kind": "rustle",
+   "gain": 0.4
+  },
+  {
+   "at": 29.8,
+   "kind": "stab",
+   "gain": 0.6
+  },
+  {
+   "at": 30.8,
+   "kind": "chime",
+   "gain": 0.6
+  },
+  {
+   "at": 41.4,
+   "kind": "pop",
+   "gain": 0.5
+  },
+  {
+   "at": 41.45,
+   "kind": "rustle",
+   "gain": 0.4
+  }
+ ],
+ "loops": [
+  {
+   "kind": "heartbeat",
+   "from": 18.0,
+   "to": 21.4,
+   "every": 0.9,
+   "gain": 0.35
+  },
+  {
+   "kind": "heartbeat",
+   "from": 34.0,
+   "to": 36.4,
+   "every": 0.9,
+   "gain": 0.3
+  }
+ ],
+ "music": "mystic",
+ "punch_gap": 2.0,
+ "loop_end": true
+}

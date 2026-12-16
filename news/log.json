@@ -1,5 +1,5 @@
 {
- "ultima_execucao": "2026-12-16T07:40:00Z",
+ "ultima_execucao": "2026-12-16T15:40:00Z",
  "items": [
   {
    "id": 901,
@@ -1892,6 +1892,13 @@
      "lida_em": "2026-12-16T07:45:00Z",
      "metricsUpdatedAt": "2026-12-15T16:51:41Z",
      "nota": "o Buffer não atualizou desde a última leitura (dados com ~18 h)"
+    },
+    {
+     "tipo": "tentativa de leitura com 24 h (não conta)",
+     "fonte": "Buffer",
+     "lida_em": "2026-12-16T15:42:00Z",
+     "metricsUpdatedAt": "2026-12-15T16:51:41Z",
+     "nota": "o Buffer não atualizou desde a última leitura (dados com ~18 h)"
     }
    ],
    "promocao_paga": {
@@ -2334,9 +2341,10 @@
    "tipo_fecho": "partilha",
    "comentario_para_fixar": "Está no mercado regulado ou no livre? Vale a pena confirmar na fatura 👇",
    "titulo_post": "💡 Preço da luz em 2027: quanto sobe?",
-   "estado": "proposta",
+   "estado": "expirada",
    "caracteres": 415,
-   "proposta": "news/propostas/932.md"
+   "proposta": "news/propostas/932.md",
+   "expirada_em": "2026-12-16T15:40:00Z"
   },
   {
    "id": 933,
@@ -2393,9 +2401,10 @@
    "tipo_fecho": "escolha",
    "comentario_para_fixar": "Já conhecia este filme? Chega à nomeação: sim ou não? 👇",
    "titulo_post": "🎬 Óscares 2027: há uma curta portuguesa",
-   "estado": "proposta",
+   "estado": "expirada",
    "caracteres": 412,
-   "proposta": "news/propostas/933.md"
+   "proposta": "news/propostas/933.md",
+   "expirada_em": "2026-12-16T15:40:00Z"
   },
   {
    "id": 934,
@@ -2458,10 +2467,11 @@
    "tipo_fecho": "partilha",
    "comentario_para_fixar": "Vai de comboio na sexta? Confirme o seu no site da CP antes de sair 👇",
    "titulo_post": "🚆 Greve na CP sexta: há serviços mínimos?",
-   "estado": "proposta",
+   "estado": "expirada",
    "caracteres": 421,
    "proposta": "news/propostas/934.md",
-   "nota": "o facto novo saiu de manhã, antes da janela desta execução (desde as 14:40); a das 15:40 não o propôs"
+   "nota": "o facto novo saiu de manhã, antes da janela desta execução (desde as 14:40); a das 15:40 não o propôs",
+   "expirada_em": "2026-12-16T15:40:00Z"
   },
   {
    "id": 935,
@@ -2571,6 +2581,170 @@
    ],
    "sensivel": false,
    "estado": "proposta"
+  },
+  {
+   "id": 937,
+   "data": "2026-12-16",
+   "hora_inicio": "15:40",
+   "chave": "abono-familia-suplemento-dezembro-2026",
+   "tema": "Abono de família pago a dobrar: suplemento extraordinário de 100% até ao fim do ano",
+   "factos_chave": [
+    "aprovado em Conselho de Ministros a 16/12",
+    "suplemento igual a 100% do abono (o dobro do montante de dezembro), para todos os beneficiários, incluindo pré-natal e majorações",
+    "cerca de 700 mil famílias e 1 milhão e 45 mil crianças e jovens",
+    "prestação única até 31 de dezembro",
+    "custo de 120 milhões de euros; abono médio de 107 euros por mês"
+   ],
+   "categoria": "Política, economia e bolso",
+   "gatilho": "Dor no bolso / utilidade",
+   "pontuacao": {
+    "total": 10,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar (o pedido de acesso à página ficou sem resposta)",
+   "fontes": [
+    {
+     "link": "https://www.dn.pt/pol%C3%ADtica/montenegro-anuncia-suplemento-extraordinrio-de-100-do-valor-do-abono-de-famlia-para-todos-os-beneficirios",
+     "lido": "2026-12-16, entre as 15:44 e as 15:55 (Lisboa)",
+     "frase": "é equivalente ao pagamento em dobro do montante do abono de família que será devido no mês de dezembro",
+     "nota": "DN, texto próprio, 13:28"
+    },
+    {
+     "link": "https://24noticias.sapo.pt/atualidade/artigos/governo-duplica-abono-de-familia-em-dezembro-medida-abrange-cerca-de-700-mil-familias",
+     "lido": "2026-12-16, entre as 15:44 e as 15:55 (Lisboa)",
+     "frase": "A prestação extraordinária será paga até 31 de dezembro",
+     "nota": "24 Notícias, texto próprio, 13:29"
+    },
+    {
+     "link": "https://contaspoupanca.pt/apoios-sociais/2026-12-16-governo-vai-pagar-um-mes-extra-de-abono-de-familia-em-dezembro-veja-quanto-vai-receber-8aaf145d",
+     "lido": "2026-12-16, entre as 15:44 e as 15:55 (Lisboa)",
+     "frase": "será pago numa única prestação, até 31 de dezembro de 2026",
+     "nota": "Contas Poupança, texto próprio"
+    },
+    {
+     "link": "https://www.altominho.tv/site/2026/12/16/governo-aprova-suplemento-extraordinario-para-todos-os-beneficiarios-de-abono-de-familia/",
+     "lido": "2026-12-16, entre as 15:44 e as 15:55 (Lisboa)",
+     "frase": "O Governo aprovou hoje a atribuição de um suplemento extraordinário correspondente a 100% do abono de família",
+     "nota": "Lusa, 14:02"
+    }
+   ],
+   "sensivel": false,
+   "anti_repeticao": "nada sobre abono no registo nem no Buffer (7 dias)",
+   "titulo_ecra": "ABONO DE FAMÍLIA / A DOBRAR",
+   "ponte": "É PARA / SEMPRE?",
+   "tipo_fecho": "partilha",
+   "estado": "proposta",
+   "proposta": "news/propostas/937.md"
+  },
+  {
+   "id": 938,
+   "data": "2026-12-16",
+   "hora_inicio": "15:40",
+   "chave": "seguro-comboio-beja-atraso-2026-12-16",
+   "tema": "Presidente Seguro vai a Beja de comboio sem avisar e chega com uma hora de atraso",
+   "factos_chave": [
+    "16/12: Seguro apanhou o comboio na Gare do Oriente sem aviso, antes das sete",
+    "chegada a Beja às 10:30, cerca de uma hora atrasado; 40 minutos parado em Casa Branca",
+    "cumpria uma promessa do início de dezembro de voltar sem avisar",
+    "o presidente da CP, Pedro Moreira, diz que o material circulante daquela linha já devia ter sido substituído há vários anos"
+   ],
+   "categoria": "Sociedade, consumo e alertas",
+   "gatilho": "Curiosidade e efeito café",
+   "pontuacao": {
+    "total": 9,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 2,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar (o pedido de acesso à página ficou sem resposta)",
+   "fontes": [
+    {
+     "link": "https://odigital.sapo.pt/seguro-beja-comboio-uma-hora-atraso/",
+     "lido": "2026-12-16, entre as 15:44 e as 15:55 (Lisboa)",
+     "frase": "chegou esta quarta-feira, 16 de dezembro, pelas 10h30",
+     "nota": "O Digital, texto próprio, 10:51; chegada ao Oriente às 06h50"
+    },
+    {
+     "link": "https://www.abola.pt/noticias/isto-nao-e-vida-seguro-fez-viagem-de-comboio-de-surpresa-e-chegou-com-uma-hora-de-atraso-2026121611432856061",
+     "lido": "2026-12-16, entre as 15:44 e as 15:55 (Lisboa)",
+     "frase": "Chegámos com uma hora de atraso, mas vim cumprir aquilo que foi uma promessa minha",
+     "nota": "A Bola, redação, 11:50"
+    },
+    {
+     "link": "https://www.dnoticias.pt/2026/12/16/516512-uma-hora-de-atraso-e-muito-atraso-diz-seguro-a-chegada-a-beja-apos-viagem-surpresa/",
+     "lido": "2026-12-16, entre as 15:44 e as 15:55 (Lisboa)",
+     "frase": "Prometi que viria de surpresa e cá estou",
+     "nota": "Lusa, 11:27; 40 minutos de espera em Casa Branca"
+    },
+    {
+     "link": "https://sol.iol.pt/politica/noticias/presidente-da-cp-desvaloriza-atraso-na-viagem-de-antonio-jose-seguro-nao-e-uma-questao-de-embaraco/20261216/6b22aad80cf22114c912b52c",
+     "lido": "2026-12-16, entre as 15:44 e as 15:55 (Lisboa)",
+     "frase": "naquela linha temos material circulante muito antigo, que já devia ter sido substituído há vários anos",
+     "nota": "SOL, 15:14, a citar entrevista do presidente da CP à Renascença; o O Vilaverdense relata a mesma entrevista"
+    },
+    {
+     "link": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2547/",
+     "lido": "2026-12-16, entre as 15:44 e as 15:55 (Lisboa)",
+     "frase": "(síntese: a CP atribui o atraso à falta de unidades e diz que a frota tem cerca de 46 anos em média)",
+     "nota": "transcrição automática da rádio; só como apoio"
+    }
+   ],
+   "sensivel": false,
+   "anti_repeticao": "nada sobre esta viagem no registo nem no Buffer (7 dias); é um acontecimento diferente da greve da CP (934)",
+   "titulo_ecra": "PRESIDENTE DE COMBOIO / SEM AVISAR",
+   "ponte": "O QUE DIZ / A CP?",
+   "tipo_fecho": "escolha",
+   "estado": "proposta",
+   "proposta": "news/propostas/938.md"
+  },
+  {
+   "id": 939,
+   "data": "2026-12-16",
+   "hora_inicio": "15:40",
+   "chave": "multas-transito-sigir-fim-do-papel-2026-12-16",
+   "tema": "Multas de trânsito: novo sistema digital (SIGIR) acaba com os autos em papel",
+   "factos_chave": [
+    "ANSR apresenta o SIGIR no Porto a 16/12",
+    "os autos em papel acabam; o polícia regista a infração no telemóvel",
+    "1500 smartphones para PSP e GNR, os primeiros entregues hoje",
+    "cerca de 3 milhões de euros (PRR)",
+    "objetivo: melhor controlo dos prazos e menos prescrições"
+   ],
+   "categoria": "Política, economia e bolso",
+   "gatilho": "Utilidade / curiosidade",
+   "pontuacao": {
+    "total": 8,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 2,
+    "pesquisa": 1
+   },
+   "google_trends": "não foi possível verificar (o pedido de acesso à página ficou sem resposta)",
+   "fontes": [
+    {
+     "link": "https://observador.pt/2026/12/16/novo-sistema-das-infracoes-rodoviarias-substitui-multas-em-papel-e-evita-prescricoes/",
+     "lido": "2026-12-16, entre as 15:44 e as 15:55 (Lisboa)",
+     "frase": "vai centralizar e digitalizar o processamento das contraordenações de trânsito, substituindo as multas em papel",
+     "nota": "Lusa, 07:32"
+    },
+    {
+     "link": "https://magg.sapo.pt/atualidade/atualidade-nacional/artigos/novo-sistema-vai-mudar-a-forma-como-sao-aplicadas-as-multas-de-transito-em-portugal-saiba-tudo",
+     "lido": "2026-12-16, entre as 15:44 e as 15:55 (Lisboa)",
+     "frase": "O objetivo é acelerar a tramitação das multas, evitar falhas administrativas e reduzir o risco de prescrição das contraordenações.",
+     "nota": "MAGG, texto próprio, 10:59"
+    }
+   ],
+   "sensivel": false,
+   "anti_repeticao": "nada sobre multas no registo nem no Buffer (7 dias)",
+   "titulo_ecra": "MULTAS EM PAPEL / VÃO ACABAR",
+   "ponte": "PORQUÊ / MUDAR?",
+   "tipo_fecho": "partilha",
+   "estado": "proposta",
+   "proposta": "news/propostas/939.md"
   }
  ]
 }

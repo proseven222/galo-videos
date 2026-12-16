@@ -7,7 +7,7 @@
    "termo": "inspeção automóvel",
    "verificar": "15:40 de 16/12",
    "fonte": "https://observador.pt/2026/12/14/inspecao-falhada-pj-detem-12-suspeitos-por-alegado-esquema-de-corrupcao-em-centros-de-inspecao-automovel-na-margem-sul/",
-   "nota": "07:40 de 16/12: medidas de coação não encontradas. Sensível."
+   "nota": "07:40 de 16/12: medidas de coação não encontradas. Sensível. | 15:40 de 16/12: medidas de coação não encontradas."
   },
   {
    "data": "2026-12-16",
@@ -16,7 +16,7 @@
    "termo": "chuva quarta-feira",
    "verificar": "15:40 de 16/12",
    "fonte": "https://www.dn.pt/sociedade/chuva-regressa-na-prxima-semana-em-todo-o-territrio-continental",
-   "nota": "07:40 de 16/12: só avisos amarelos (chuva/trovoada 9h-15h em 7 distritos; neve acima de 1400 m; 17/12 ao fim do dia no Norte; 18/12 agitação marítima). Só vídeo com laranja ou vermelho."
+   "nota": "07:40 de 16/12: só avisos amarelos (chuva/trovoada 9h-15h em 7 distritos; neve acima de 1400 m; 17/12 ao fim do dia no Norte; 18/12 agitação marítima). Só vídeo com laranja ou vermelho. | 15:40 de 16/12: só avisos amarelos."
   },
   {
    "data": "2026-12-16",
@@ -34,7 +34,7 @@
    "termo": "Vingadores Doomsday",
    "verificar": "15:40 de 16/12",
    "fonte": "https://www.cinemas.nos.pt/filmes/vingadores---doomsday-1788260",
-   "nota": "Proposta 935 enviada às 07:40."
+   "nota": "Proposta 935 enviada às 07:40. | 15:40 de 16/12: estreia em curso; proposta 935 por responder."
   },
   {
    "data": "2026-12-16",
@@ -43,7 +43,7 @@
    "termo": "Villas-Boas túnel",
    "verificar": "15:40 de 16/12",
    "fonte": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/fc-porto-contesta-veracidade-do-relatorio-dos-delegados-da-liga-apos-o-jogo-com-o-e-amadora",
-   "nota": "15/12 22:40: sem processo ou áudios novos encontrados. Ver proposta 929 (expirada)."
+   "nota": "15/12 22:40: sem processo ou áudios novos encontrados. Ver proposta 929 (expirada). | 15:40 de 16/12: nada de novo encontrado."
   },
   {
    "data": "2026-12-16",
@@ -52,7 +52,7 @@
    "termo": "reforma das pensões",
    "verificar": "15:40 de 16/12",
    "fonte": "https://executivedigest.sapo.pt/explicador-governo-trava-reforma-das-pensoes-sem-acordo-politico-bdp-e-tribunal-de-contas-entram-hoje-na-discussao/",
-   "nota": "Audição de 15/12 à tarde, fora da janela das 07:40. Os contributos são facto novo. Política: só factos e posições."
+   "nota": "Audição de 15/12 à tarde, fora da janela das 07:40. Os contributos são facto novo. Política: só factos e posições. | 15:40 de 16/12: contributo do BdP (de 9/10) publicado; nada muda para pensionistas. Não proposto."
   },
   {
    "data": "2026-12-16",
@@ -88,7 +88,7 @@
    "termo": "greve CP",
    "verificar": "15:40 de 16/12, 07:40 de 17 e 18/12",
    "fonte": "https://observador.pt/2026/12/14/cp-maquinistas-avancam-com-greve-total-na-sexta-feira-e-na-passagem-de-ano/",
-   "nota": "Ver proposta 934. Serviços mínimos (~25% nos urbanos a 18/12) já decididos pelo CES. Facto novo: supressões reais ou acordo."
+   "nota": "Ver proposta 934. Serviços mínimos (~25% nos urbanos a 18/12) já decididos pelo CES. Facto novo: supressões reais ou acordo. | 15:40 de 16/12: sem facto novo verificado. A greve começa a 17/12."
   },
   {
    "data": "2026-12-17",
@@ -107,6 +107,15 @@
    "verificar": "22:40 de 17/12",
    "fonte": "https://executivedigest.sapo.pt/explicador-dois-dias-para-discutir-o-futuro-da-europa-governo-e-montenegro-chamados-ao-parlamento-o-que-esta-em-jogo-para-portugal/",
    "nota": "Só vídeo com impacto direto em Portugal."
+  },
+  {
+   "data": "2026-12-17",
+   "hora_provavel": "manhã",
+   "tema": "Viagem de comboio do Presidente: resposta do Governo ou pedido de audição da CP",
+   "termo": "Seguro comboio",
+   "verificar": "07:40 e 15:40 de 17/12",
+   "fonte": "https://sol.iol.pt/politica/noticias/presidente-da-cp-desvaloriza-atraso-na-viagem-de-antonio-jose-seguro-nao-e-uma-questao-de-embaraco/20261216/6b22aad80cf22114c912b52c",
+   "nota": "Proposta 938."
   },
   {
    "data": "2026-12-18",
@@ -179,6 +188,15 @@
    "verificar": "15:40 de 28/12",
    "fonte": "https://dn.pt/local-geral/maquinistas-convocam-greve-total-no-metro-do-porto-no-perodo-da-passagem-de-ano",
    "nota": "Pré-aviso do SMAQ; Metro Sul do Tejo de 22/12 a 1/1."
+  },
+  {
+   "data": "2026-12-31",
+   "hora_provavel": "até 31/12, dia de pagamento por anunciar",
+   "tema": "Pagamento do suplemento extraordinário do abono de família",
+   "termo": "abono de família",
+   "verificar": "15:40 de 18/12 e 21/12",
+   "fonte": "https://24noticias.sapo.pt/atualidade/artigos/governo-duplica-abono-de-familia-em-dezembro-medida-abrange-cerca-de-700-mil-familias",
+   "nota": "Ver proposta 937. Facto novo: data concreta de pagamento."
   },
   {
    "data": "2027-01-01",
@@ -287,6 +305,15 @@
    "verificar": "15:40 de 21/1/2027",
    "fonte": "https://press.oscars.org/news/99th-oscarsr-shortlists-12-award-categories-announced",
    "nota": "Ver proposta 933. Cerimónia a 14/3/2027."
+  },
+  {
+   "data": "2027-01-31",
+   "hora_provavel": "dia",
+   "tema": "Rui Pinto: prazo para sair da casa do programa de proteção (avançado pelo Público)",
+   "termo": "Rui Pinto",
+   "verificar": "quando houver confirmação oficial",
+   "fonte": "https://diadejogo.pt/noticias/rui-pinto-perde-protecao-policial-e-casa-ate-janeiro-2026-12-15",
+   "nota": "Sensível. Só uma origem (Público); o BE pediu audição da ministra da Justiça a 16/12."
   }
  ]
 }

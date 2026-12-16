@@ -1,5 +1,5 @@
 {
- "ultima_execucao": "2026-12-15T22:40:00Z",
+ "ultima_execucao": "2026-12-16T07:40:00Z",
  "items": [
   {
    "id": 901,
@@ -1885,6 +1885,13 @@
      "duracao_s": 30.25,
      "tempo_medio_sobre_duracao_pct": 65,
      "nota": "dados com ~18 h; ainda sem 24 h"
+    },
+    {
+     "tipo": "tentativa de leitura com 24 h (não conta)",
+     "fonte": "Buffer",
+     "lida_em": "2026-12-16T07:45:00Z",
+     "metricsUpdatedAt": "2026-12-15T16:51:41Z",
+     "nota": "o Buffer não atualizou desde a última leitura (dados com ~18 h)"
     }
    ],
    "promocao_paga": {
@@ -2268,7 +2275,7 @@
    "tipo_fecho": "escolha",
    "comentario_para_fixar": "Confiava num carro com as mãos fora do volante? Diga porquê 👇",
    "titulo_post": "🚗 Tesla sem mãos no volante: aprovado na UE",
-   "estado": "proposta",
+   "estado": "expirada",
    "caracteres": 403,
    "proposta": "news/propostas/931.md"
   },
@@ -2455,6 +2462,115 @@
    "caracteres": 421,
    "proposta": "news/propostas/934.md",
    "nota": "o facto novo saiu de manhã, antes da janela desta execução (desde as 14:40); a das 15:40 não o propôs"
+  },
+  {
+   "id": 935,
+   "data": "2026-12-16",
+   "hora_inicio": "07:40",
+   "chave": "vingadores-doomsday-estreia-2026-12-16",
+   "tema": "Estreia hoje de «Vingadores: Doomsday» em Portugal, dois dias antes dos EUA",
+   "factos_chave": [
+    "estreia em Portugal a 16/12/2026",
+    "estreia nos EUA a 18/12 (Disney)",
+    "M/12",
+    "realização de Anthony e Joe Russo",
+    "Robert Downey Jr., antigo Homem de Ferro, é o vilão Doutor Destino"
+   ],
+   "categoria": "Arte, cinema e património",
+   "gatilho": "Curiosidade e efeito café",
+   "pontuacao": {
+    "total": 9,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 2,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar (o pedido de acesso à página ficou sem resposta)",
+   "fontes": [
+    {
+     "link": "https://www.cinemas.nos.pt/filmes/vingadores---doomsday-1788260",
+     "lido": "2026-12-16, entre as 07:42 e as 07:53 (Lisboa)",
+     "frase": "estreia 16-12-2026",
+     "nota": "Cinemas NOS (exibidor); M12"
+    },
+    {
+     "link": "https://cinecartaz.publico.pt/filme/vingadores-doomsday-416214",
+     "lido": "2026-12-16, entre as 07:42 e as 07:53 (Lisboa)",
+     "frase": "a quem é dada vida por Robert Downey Jr.",
+     "nota": "Cinecartaz do Público; estreia 16/12/2026, M/12, Doctor Doom"
+    },
+    {
+     "link": "https://conectado.pt/vingadores-doomsday-estreia-portugal-16-dezembro-duracao/",
+     "lido": "2026-12-16, entre as 07:42 e as 07:53 (Lisboa)",
+     "frase": "chega aos cinemas portugueses a 16 de dezembro",
+     "nota": "texto próprio de 05/12; cita a Disney Portugal e os Cinemas NOS"
+    },
+    {
+     "link": "https://movies.disney.com/avengers-doomsday",
+     "lido": "2026-12-16, entre as 07:42 e as 07:53 (Lisboa)",
+     "frase": "ONLY IN THEATERS DECEMBER 18",
+     "nota": "fonte oficial (Disney, EUA); Directed By Anthony Russo, Joe Russo"
+    },
+    {
+     "link": "https://www.adorocinema.com/noticias/filmes/noticia-1000101685/",
+     "lido": "2026-12-16, entre as 07:42 e as 07:53 (Lisboa)",
+     "frase": "não como Homem de Ferro, mas como o novo vilão principal, Victor von Doom",
+     "nota": "AdoroCinema, 08/09/2024"
+    },
+    {
+     "link": "https://olhardigital.com.br/2026/02/02/cinema-e-streaming/a-volta-triunfal-de-robert-downey-jr-ao-universo-marvel-em-2026/",
+     "lido": "2026-12-16, entre as 07:42 e as 07:53 (Lisboa)",
+     "frase": "o rosto de Tony Stark agora pertence ao vilão da Latvéria",
+     "nota": "Olhar Digital, 02/02/2026; datas de estreia deste texto desatualizadas, não usadas"
+    }
+   ],
+   "sensivel": false,
+   "estado": "proposta"
+  },
+  {
+   "id": 936,
+   "data": "2026-12-16",
+   "hora_inicio": "07:40",
+   "chave": "yolanda-hopkins-elite-surf-2027",
+   "tema": "Surf: Yolanda Hopkins perde em Pipeline, mas garante lugar na elite mundial em 2027",
+   "factos_chave": [
+    "eliminada a 15/12 nos oitavos de final em Pipeline (Havai), 9.º lugar",
+    "1,87 pontos contra 11,84 de Caitlin Simmers",
+    "mantém-se no top 14 (último lugar de acesso) e fica no circuito principal em 2027",
+    "as rivais diretas também foram eliminadas"
+   ],
+   "categoria": "Futebol e desporto",
+   "gatilho": "Curiosidade (reviravolta)",
+   "pontuacao": {
+    "total": 8,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 2,
+    "pesquisa": 1
+   },
+   "google_trends": "não foi possível verificar (o pedido de acesso à página ficou sem resposta)",
+   "fontes": [
+    {
+     "link": "https://www.record.pt/modalidades/surf/detalhe/yolanda-hopkins-garante-permanencia-no-circuito-mundial",
+     "lido": "2026-12-16, entre as 07:42 e as 07:53 (Lisboa)",
+     "frase": "garantiu, esta terça-feira, a continuidade no circuito mundial de surf para 2027",
+     "nota": "Record, 15/12 23:13, texto próprio; 1,87 contra 11,84"
+    },
+    {
+     "link": "https://www.abola.pt/noticias/yolanda-hopkins-assegura-permanencia-entre-a-elite-mundial-2026121600262255966",
+     "lido": "2026-12-16, entre as 07:42 e as 07:53 (Lisboa)",
+     "frase": "o último lugar de acesso ao circuito principal",
+     "nota": "A Bola, 16/12 00:31, redação; 14.º do ranking"
+    },
+    {
+     "link": "https://diadejogo.pt/noticias/yolanda-hopkins-fica-na-elite-mundial-em-2027-2026-12-16",
+     "lido": "2026-12-16, entre as 07:42 e as 07:53 (Lisboa)",
+     "frase": "segurou o 14.º posto do ranking mundial, o último que dá acesso à elite",
+     "nota": "Dia de Jogo, 16/12 01:02, texto próprio"
+    }
+   ],
+   "sensivel": false,
+   "estado": "proposta"
   }
  ]
 }

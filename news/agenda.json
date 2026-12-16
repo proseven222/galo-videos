@@ -5,18 +5,18 @@
    "hora_provavel": "dia",
    "tema": "Inspeções automóveis: os 12 detidos ouvidos pelo juiz (medidas de coação)",
    "termo": "inspeção automóvel",
-   "verificar": "07:40 de 16/12",
+   "verificar": "15:40 de 16/12",
    "fonte": "https://observador.pt/2026/12/14/inspecao-falhada-pj-detem-12-suspeitos-por-alegado-esquema-de-corrupcao-em-centros-de-inspecao-automovel-na-margem-sul/",
-   "nota": "15/12 22:40: medidas de coação não encontradas. Sensível."
+   "nota": "07:40 de 16/12: medidas de coação não encontradas. Sensível."
   },
   {
    "data": "2026-12-16",
    "hora_provavel": "dia (avisos podem sair a 14 ou 15)",
    "tema": "Regresso da chuva ao continente, por vezes forte (previsão do IPMA)",
    "termo": "chuva quarta-feira",
-   "verificar": "07:40 e 15:40 de 16/12",
+   "verificar": "15:40 de 16/12",
    "fonte": "https://www.dn.pt/sociedade/chuva-regressa-na-prxima-semana-em-todo-o-territrio-continental",
-   "nota": "15/12: só avisos amarelos (chuva 9h-15h em 7 distritos; neve acima de 1400 m na Guarda e Castelo Branco). Só vídeo com laranja ou vermelho."
+   "nota": "07:40 de 16/12: só avisos amarelos (chuva/trovoada 9h-15h em 7 distritos; neve acima de 1400 m; 17/12 ao fim do dia no Norte; 18/12 agitação marítima). Só vídeo com laranja ou vermelho."
   },
   {
    "data": "2026-12-16",
@@ -33,8 +33,8 @@
    "tema": "Estreia de Vingadores: Doomsday nos cinemas",
    "termo": "Vingadores Doomsday",
    "verificar": "15:40 de 16/12",
-   "fonte": "https://canoticias.pt/vingadores-doomsday-estreia-portugal-16-dezembro-bilhetes/",
-   "nota": "Visto só no título de pesquisa; confirmar."
+   "fonte": "https://www.cinemas.nos.pt/filmes/vingadores---doomsday-1788260",
+   "nota": "Proposta 935 enviada às 07:40."
   },
   {
    "data": "2026-12-16",
@@ -48,11 +48,29 @@
   {
    "data": "2026-12-16",
    "hora_provavel": "dia",
-   "tema": "Reforma da Justiça: prazos vinculativos para os inquéritos do MP (ministra reúne com os partidos)",
-   "termo": "prazos inquéritos Ministério Público",
-   "verificar": "07:40 de 16/12",
-   "fonte": "https://observador.pt/especiais/reforma-da-justica-ministerio-publico-pode-passar-a-ter-prazos-vinculativos-para-concluir-investigacoes/",
-   "nota": "15:40 de 15/12: Observador (10:03) revela relatório de julho do grupo de trabalho (18/24 meses; máximo 36/48); sindicato do MP: «impunidade»; bastonário: «caminho certo». Nota 7, fora do limite. Só vídeo com proposta de lei ou mais meios a confirmar."
+   "tema": "Pensões: publicação dos contributos do Banco de Portugal, Tribunal de Contas e UTAO; Governo não avança com reforma estrutural nesta legislatura",
+   "termo": "reforma das pensões",
+   "verificar": "15:40 de 16/12",
+   "fonte": "https://executivedigest.sapo.pt/explicador-governo-trava-reforma-das-pensoes-sem-acordo-politico-bdp-e-tribunal-de-contas-entram-hoje-na-discussao/",
+   "nota": "Audição de 15/12 à tarde, fora da janela das 07:40. Os contributos são facto novo. Política: só factos e posições."
+  },
+  {
+   "data": "2026-12-16",
+   "hora_provavel": "dia",
+   "tema": "UTAD: suspeitas sobre currículos de quatro docentes, Ministério Público a apurar",
+   "termo": "UTAD currículos",
+   "verificar": "15:40 de 16/12",
+   "fonte": "https://cnnportugal.iol.pt/utad/ministerio-publico/falsificaram-o-curriculo-e-utilizaram-trabalhos-de-antigos-alunos-quatro-docentes-da-utad-estao-a-ser-investigados-pelo-ministerio-publico/20261216/6b223ea80cf2c0fc744b9ebd",
+   "nota": "Só uma origem (JN, citado pela CNN). Sensível. Falta confirmação da PGR ou segundo meio com apuramento próprio."
+  },
+  {
+   "data": "2026-12-16",
+   "hora_provavel": "dia",
+   "tema": "Combustíveis: Público diz que as petrolíferas estão a atrasar o efeito da descida do petróleo",
+   "termo": "preço combustíveis",
+   "verificar": "15:40 de 16/12",
+   "fonte": "https://www.noticiasaominuto.com/pais/3100336/hoje-e-noticia-mp-investiga-professores-marido-de-ministra-faz-milhoes",
+   "nota": "Visto só na revista de imprensa; falta abrir a notícia e ter segunda fonte."
   },
   {
    "data": "2026-12-17",
@@ -173,6 +191,15 @@
   },
   {
    "data": "2027-01-04",
+   "hora_provavel": "dia por anunciar",
+   "tema": "Reforma da Justiça: prazos vinculativos para os inquéritos do MP (ministra reúne com os partidos)",
+   "termo": "prazos inquéritos Ministério Público",
+   "verificar": "quando houver proposta de lei",
+   "fonte": "https://www.tsf.pt/politica/artigo/ministra-da-justica-quer-o-maior-consenso-possivel-na-reforma-do-processo-penal/18159286",
+   "nota": "15/12: ministra reuniu com os partidos («maior consenso possível»); sem proposta de lei. Nota 7."
+  },
+  {
+   "data": "2027-01-04",
    "hora_provavel": "dia por anunciar (20 dias desde 15/12)",
    "tema": "Orçamento do Estado 2027 segue para promulgação do Presidente (20 dias para decidir)",
    "termo": "Orçamento do Estado 2027",
@@ -233,6 +260,15 @@
    "verificar": "15:40 de 1/1/2027",
    "fonte": "https://www.rtp.pt/noticias/economia/oe2027-redacao-final-aprovada-apos-chega-juntar-declaracao-sobre-iva-zero_n1784672",
    "nota": "Lista de produtos e data de aplicação por confirmar."
+  },
+  {
+   "data": "2027-01-06",
+   "hora_provavel": "publicação no Jornal Oficial da UE sem data",
+   "tema": "Novas regras europeias de pagamentos: levantar até 150 € em lojas e reembolso em burlas por falsa identidade do banco",
+   "termo": "levantar dinheiro em lojas",
+   "verificar": "quando for publicado",
+   "fonte": "https://eco.sapo.pt/2026/12/15/pe-aprova-levantamento-de-dinheiro-em-mercearias-e-maior-protecao-para-burlas/",
+   "nota": "Aprovado pelo PE a 15/12 (antes da janela das 07:40 de 16/12; não proposto). Data desta linha é só de controlo."
   },
   {
    "data": "2027-01-15",

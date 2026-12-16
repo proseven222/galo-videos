@@ -1,5 +1,5 @@
 {
- "ultima_execucao": "2026-12-16T15:40:00Z",
+ "ultima_execucao": "2026-12-16T22:40:00Z",
  "items": [
   {
    "id": 901,
@@ -1899,6 +1899,20 @@
      "lida_em": "2026-12-16T15:42:00Z",
      "metricsUpdatedAt": "2026-12-15T16:51:41Z",
      "nota": "o Buffer não atualizou desde a última leitura (dados com ~18 h)"
+    },
+    {
+     "tipo": "primeira leitura com 24 h ou mais",
+     "fonte": "Buffer",
+     "lida_em": "2026-12-16T22:41:00Z",
+     "metricsUpdatedAt": "2026-12-16T16:30:03Z",
+     "visualizacoes": 24171,
+     "gostos": 1370,
+     "comentarios": 91,
+     "partilhas": 69,
+     "tempo_medio_s": 19.12,
+     "duracao_s": 30.25,
+     "tempo_medio_sobre_duracao_pct": 63,
+     "nota": "dados com ~41 h; houve promoção paga, não comparar como orgânico"
     }
    ],
    "promocao_paga": {
@@ -2535,7 +2549,7 @@
     }
    ],
    "sensivel": false,
-   "estado": "proposta"
+   "estado": "expirada"
   },
   {
    "id": 936,
@@ -2580,7 +2594,7 @@
     }
    ],
    "sensivel": false,
-   "estado": "proposta"
+   "estado": "expirada"
   },
   {
    "id": 937,
@@ -2745,6 +2759,170 @@
    "tipo_fecho": "partilha",
    "estado": "proposta",
    "proposta": "news/propostas/939.md"
+  },
+  {
+   "id": 940,
+   "data": "2026-12-16",
+   "hora_inicio": "22:40",
+   "chave": "salario-minimo-970-2027",
+   "tema": "Salário mínimo sobe para 970 euros em 2027",
+   "factos_chave": [
+    "o Governo aprovou em Conselho de Ministros, a 16/12, o salário mínimo de 970 euros",
+    "são mais 50 euros brutos (hoje 920), a partir de janeiro de 2027",
+    "o valor estava previsto no acordo tripartido de Concertação Social, que a CGTP não assinou",
+    "a CGTP quer 1100 euros em 2027",
+    "descontados 11% para a Segurança Social, ficam cerca de 863 euros (contas da Contas Poupança, sem subsídio de alimentação)"
+   ],
+   "categoria": "Política, economia e bolso",
+   "gatilho": "Dor no bolso / utilidade",
+   "pontuacao": {
+    "total": 10,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "não está nos 25 primeiros de 118 (só esses foram legíveis)",
+   "fontes": [
+    {
+     "link": "https://executivedigest.sapo.pt/governo-aprova-aumento-do-salario-minimo-nacional-para-970-euros-em-2027/",
+     "lido": "2026-12-16, entre as 22:40 e as 22:49 (Lisboa)",
+     "frase": "O Governo aprovou hoje, em Conselho de Ministros, o aumento do salário mínimo nacional em 50 euros, fixando-se nos 970 euros em 2027",
+     "nota": "Executive Digest com Lusa, 16:33"
+    },
+    {
+     "link": "https://eco.sapo.pt/2026/12/16/governo-da-luz-verde-a-aumentos-da-funcao-publica-e-do-salario-minimo-para-970-euros/",
+     "lido": "2026-12-16, entre as 22:40 e as 22:49 (Lisboa)",
+     "frase": "dos atuais 920 euros para 970 euros, com efeitos a partir de janeiro de 2027",
+     "nota": "ECO, redação própria, 16:32"
+    },
+    {
+     "link": "https://contaspoupanca.pt/dicas/2026-12-16-ja-e-oficial-salario-minimo-sobe-para-970-euros-em-2027---saiba-quanto-vai-receber-liquido-80cbd1b1",
+     "lido": "2026-12-16, entre as 22:40 e as 22:49 (Lisboa)",
+     "frase": "sobram 863,30 euros, mais 44,50 euros do que este ano",
+     "nota": "Contas Poupança, texto próprio (cálculo deles)"
+    },
+    {
+     "link": "https://www.dn.pt/sociedade/cgtp-diz-que-suplemento-extra-dar-uma-aspirina-e-defende-aumento-significativo-de-salrios",
+     "lido": "2026-12-16, entre as 22:40 e as 22:49 (Lisboa)",
+     "frase": "não assinou o acordo de Concertação Social",
+     "nota": "DN/Lusa, 19:31; a CGTP defende 1100 euros"
+    }
+   ],
+   "sensivel": false,
+   "anti_repeticao": "nada sobre salário mínimo no registo nem no Buffer (7 dias). O valor já constava do acordo de Concertação Social; o facto novo é a aprovação",
+   "titulo_ecra": "SALÁRIO MÍNIMO / JÁ APROVADO",
+   "ponte": "QUANTO SOBRA / NA CONTA?",
+   "tipo_fecho": "partilha",
+   "estado": "proposta",
+   "proposta": "news/propostas/940.md"
+  },
+  {
+   "id": 941,
+   "data": "2026-12-16",
+   "hora_inicio": "22:40",
+   "chave": "benfica-feminino-koge-playoff-2026-12-16",
+   "tema": "Benfica feminino empata 3-3 aos 90+5 e vai ao play-off da Liga dos Campeões",
+   "factos_chave": [
+    "HB Køge 3-3 Benfica, 16/12, 6.ª jornada da fase de liga",
+    "o Benfica ganhava 2-0 ao intervalo e sofreu três golos",
+    "Chandra Davidson empatou de cabeça aos 90+5",
+    "o Benfica segue para o play-off (11.º, 7 pontos); com derrota seria eliminado",
+    "1.ª mão em casa a 3 ou 4 de fevereiro; sorteio na sexta-feira"
+   ],
+   "categoria": "Futebol e desporto",
+   "gatilho": "Curiosidade / reviravolta",
+   "pontuacao": {
+    "total": 9,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 2,
+    "pesquisa": 2
+   },
+   "google_trends": "estava: «køge - benfica», 2 mil+, há 3 h, com «benfica feminino» nas pesquisas associadas",
+   "fontes": [
+    {
+     "link": "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/16/futebol-feminino-jogo-hb-koge-benfica-6-jornada-fase-de-liga-liga-dos-campeoes",
+     "lido": "2026-12-16, entre as 22:40 e as 22:49 (Lisboa)",
+     "frase": "(crónica oficial: 3-3, golo de Chandra Davidson aos 90+5; golos e minutos lidos em resumo da página)",
+     "nota": "SL Benfica, fonte oficial, 21:56"
+    },
+    {
+     "link": "https://www.dn.pt/11x11/benfica-empata-em-koge-e-est-no-play-off-da-champions-feminina",
+     "lido": "2026-12-16, entre as 22:40 e as 22:49 (Lisboa)",
+     "frase": "teria sido eliminada em caso de derrota",
+     "nota": "DN/Lusa, 22:24"
+    },
+    {
+     "link": "https://executivedigest.sapo.pt/benfica-empata-em-koge-e-esta-no-play-off-da-champions-feminina/",
+     "lido": "2026-12-16, entre as 22:40 e as 22:49 (Lisboa)",
+     "frase": "Um golo da canadiana Chandra Davidson, aos 90+5 minutos, valeu o apuramento",
+     "nota": "Executive Digest com Lusa, 22:00 (mesma origem que o DN)"
+    },
+    {
+     "link": "https://www.espn.co.uk/football/match/_/gameId/401916970",
+     "lido": "2026-12-16, entre as 22:40 e as 22:49 (Lisboa)",
+     "frase": "FT 3-3",
+     "nota": "ESPN, página do jogo"
+    }
+   ],
+   "sensivel": false,
+   "anti_repeticao": "nada sobre este jogo no registo nem no Buffer (7 dias); o Benfica-Braga (925) é outro jogo",
+   "titulo_ecra": "BENFICA FEMININO / QUE FINAL!",
+   "ponte": "QUEM SALVOU / O BENFICA?",
+   "tipo_fecho": "escolha",
+   "estado": "proposta",
+   "proposta": "news/propostas/941.md"
+  },
+  {
+   "id": 942,
+   "data": "2026-12-16",
+   "hora_inicio": "22:40",
+   "chave": "bce-juros-decisao-2026-12-17",
+   "tema": "BCE decide quinta-feira: a prestação da casa pode voltar a subir",
+   "factos_chave": [
+    "o BCE anuncia a decisão na quinta-feira, 17/12, às 13:15 de Lisboa",
+    "73 economistas ouvidos pela Reuters (7 a 9/12) esperam subida de 2,50% para 2,75%",
+    "Euribor a 16/12: 3 meses 2,951%, 6 meses 3,147%, 12 meses 3,323% (máximos de mais de dois anos a 3 e 6 meses)",
+    "simulação do Jornal Económico: 150 mil euros, 30 anos, spread 1%, Euribor 6 meses: +0,25 pontos são mais 21,96 euros por mês"
+   ],
+   "categoria": "Política, economia e bolso",
+   "gatilho": "Dor no bolso / utilidade nas próximas 48 horas",
+   "pontuacao": {
+    "total": 9,
+    "conversa": 3,
+    "atualidade": 1,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "não está nos 25 primeiros de 118",
+   "fontes": [
+    {
+     "link": "https://eco.sapo.pt/2026/12/16/ativo-do-dia-euro-cai-para-minimos-de-21-meses-na-vespera-do-encontro-do-bce/",
+     "lido": "2026-12-16, entre as 22:40 e as 22:49 (Lisboa)",
+     "frase": "às 13h15 de quinta-feira, hora de Lisboa",
+     "nota": "ECO, redação própria, 18:38; cita a sondagem da Reuters"
+    },
+    {
+     "link": "https://eco.sapo.pt/2026/12/16/euribor-sobe-a-tres-e-seis-meses-para-maximos-de-mais-de-dois-anos/",
+     "lido": "2026-12-16, entre as 22:40 e as 22:49 (Lisboa)",
+     "frase": "Euribor a 6 meses em 3,147%, máximo desde setembro de 2024",
+     "nota": "ECO com Lusa, 10:49"
+    },
+    {
+     "link": "https://jornaleconomico.sapo.pt/noticias/subida-de-025-pontos-nos-juros-pelo-bce-pode-encarecer-prestacao-da-casa-em-cerca-de-22-euros-por-mes/",
+     "lido": "2026-12-16, entre as 22:40 e as 22:49 (Lisboa)",
+     "frase": "727,41 euros passa a 749,37 euros (+21,96) com mais 0,25 pontos",
+     "nota": "Jornal Económico, texto próprio, 12:59"
+    }
+   ],
+   "sensivel": false,
+   "anti_repeticao": "nada sobre juros ou Euribor no registo nem no Buffer (7 dias); o 927 (notas de euro) é outro assunto",
+   "titulo_ecra": "PRESTAÇÃO DA CASA / VAI SUBIR?",
+   "ponte": "E A EURIBOR / ESPEROU?",
+   "tipo_fecho": "partilha",
+   "estado": "proposta",
+   "proposta": "news/propostas/942.md"
   }
  ]
 }

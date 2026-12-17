@@ -16,7 +16,7 @@
    "termo": "greve CP",
    "verificar": "15:40 de 16/12, 07:40 de 17 e 18/12",
    "fonte": "https://observador.pt/2026/12/14/cp-maquinistas-avancam-com-greve-total-na-sexta-feira-e-na-passagem-de-ano/",
-   "nota": "Ver proposta 934. Serviços mínimos (~25% nos urbanos a 18/12) já decididos pelo CES. Facto novo: supressões reais ou acordo. | 15:40 de 16/12: sem facto novo verificado. A greve começa a 17/12."
+   "nota": "Ver proposta 934. Serviços mínimos (~25% nos urbanos a 18/12) já decididos pelo CES. Facto novo: supressões reais ou acordo. | 15:40 de 16/12: sem facto novo verificado. A greve começa a 17/12. | 07:40 de 17/12: sem números de supressões; não proposta (sem facto novo). Às 15:40 procurar supressões reais."
   },
   {
    "data": "2026-12-17",
@@ -43,7 +43,7 @@
    "termo": "Seguro comboio",
    "verificar": "07:40 e 15:40 de 17/12",
    "fonte": "https://sol.iol.pt/politica/noticias/presidente-da-cp-desvaloriza-atraso-na-viagem-de-antonio-jose-seguro-nao-e-uma-questao-de-embaraco/20261216/6b22aad80cf22114c912b52c",
-   "nota": "Proposta 938."
+   "nota": "Proposta 938. | 07:40 de 17/12: sem facto novo."
   },
   {
    "data": "2026-12-17",
@@ -52,7 +52,25 @@
    "termo": "chuva amanhã",
    "verificar": "07:40 e 15:40 de 17/12",
    "fonte": "https://www.abola.pt/noticias/previsao-do-tempo-amanha-chuva-e-temperaturas-2026121622345730570",
-   "nota": "22:40 de 16/12: só amarelos. Só vídeo com laranja ou vermelho. Agitação marítima referida para 18/12."
+   "nota": "22:40 de 16/12: só amarelos. Só vídeo com laranja ou vermelho. Agitação marítima referida para 18/12. | 07:40 de 17/12: laranja de agitação marítima para sábado (proposta 943)."
+  },
+  {
+   "data": "2026-12-17",
+   "hora_provavel": "12:00",
+   "tema": "Comissão de inquérito a Luís Neves decide se suspende os trabalhos",
+   "termo": "comissão de inquérito Luís Neves",
+   "verificar": "15:40 de 17/12",
+   "fonte": "https://executivedigest.sapo.pt/comissao-de-inquerito-a-luis-neves-reune-se-esta-quinta-feira-parlamento-decide-se-suspende-investigacao-aos-oito-anos-de-lideranca-da-pj/",
+   "nota": "Política: só factos."
+  },
+  {
+   "data": "2026-12-17",
+   "hora_provavel": "dia",
+   "tema": "FC Porto: possível recurso do castigo de 30 dias a Villas-Boas",
+   "termo": "Villas-Boas castigo",
+   "verificar": "15:40 de 17/12",
+   "fonte": "https://www.abola.pt/noticias/fc-porto-villas-boas-suspenso-30-dias-2026121615231203398",
+   "nota": "Castigo saiu a 16/12 às 15:25 (fora da janela das 07:40). Só com facto novo: recurso ou reação. Sensível."
   },
   {
    "data": "2026-12-18",
@@ -89,6 +107,15 @@
    "verificar": "15:40 de 19/12",
    "fonte": "https://ovilaverdense.pt/acampada-de-lisboa-anuncia-protestos-a-19-de-dezembro-e-5-de-janeiro/",
    "nota": "Hora e local por anunciar."
+  },
+  {
+   "data": "2026-12-19",
+   "hora_provavel": "a partir das 09:00",
+   "tema": "Aviso laranja do IPMA para o mar, vento e neve (possível depressão com nome)",
+   "termo": "aviso laranja sábado",
+   "verificar": "15:40 e 22:40 de 17/12 e todas as de 18/12",
+   "fonte": "https://observador.pt/2026/12/17/ipma-coloca-sete-distritos-sob-aviso-laranja-devido-a-agitacao-maritima/",
+   "nota": "Proposta 943. Facto novo: vermelho, novos avisos de neve ou vento, nome da depressão."
   },
   {
    "data": "2026-12-21",
@@ -163,6 +190,15 @@
    "nota": "Ver proposta 937. Facto novo: data concreta de pagamento."
   },
   {
+   "data": "2026-12-31",
+   "hora_provavel": "dia",
+   "tema": "Termina a concessão das Pousadas de Portugal ao grupo Pestana",
+   "termo": "Pousadas de Portugal",
+   "verificar": "quando houver anúncio do sucessor",
+   "fonte": "https://www.dnoticias.pt/2026/12/17/516622-pestana-pode-mesmo-deixar-de-gerir-pousadas-de-portugal-no-final-do-ano/",
+   "nota": "Nota 6."
+  },
+  {
    "data": "2027-01-01",
    "hora_provavel": "00:00",
    "tema": "Entram em vigor os novos preços da luz (+1,9%) e do gás (cerca de +2%) no mercado regulado",
@@ -206,6 +242,15 @@
    "verificar": "15:40 de 4/1/2027 ou quando sair",
    "fonte": "https://pplware.sapo.pt/motores/tesla-consegue-luz-verde-na-europa-conducao-assistida-esta-mais-perto-de-chegar-a-portugal/",
    "nota": "15/12 22:40: sem publicação da Comissão nem data para Portugal. Proposta 931 por responder."
+  },
+  {
+   "data": "2027-01-04",
+   "hora_provavel": "janeiro, dia por anunciar",
+   "tema": "Preço dos ovos com a gripe das aves",
+   "termo": "preço dos ovos",
+   "verificar": "15:40 de 4/1/2027, ou quando houver números",
+   "fonte": "https://jornaleconomico.sapo.pt/noticias/gripe-das-aves-ameaca-fazer-disparar-preco-dos-ovos-em-janeiro/",
+   "nota": "Proposta 944. Previsão sem valor."
   },
   {
    "data": "2027-01-05",

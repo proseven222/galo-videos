@@ -1,5 +1,5 @@
 {
- "ultima_execucao": "2026-12-16T22:40:00Z",
+ "ultima_execucao": "2026-12-17T07:40:00Z",
  "items": [
   {
    "id": 901,
@@ -2650,8 +2650,9 @@
    "titulo_ecra": "ABONO DE FAMÍLIA / A DOBRAR",
    "ponte": "É PARA / SEMPRE?",
    "tipo_fecho": "partilha",
-   "estado": "proposta",
-   "proposta": "news/propostas/937.md"
+   "estado": "expirada",
+   "proposta": "news/propostas/937.md",
+   "expirada_em": "2026-12-17T07:40:00Z"
   },
   {
    "id": 938,
@@ -2712,8 +2713,9 @@
    "titulo_ecra": "PRESIDENTE DE COMBOIO / SEM AVISAR",
    "ponte": "O QUE DIZ / A CP?",
    "tipo_fecho": "escolha",
-   "estado": "proposta",
-   "proposta": "news/propostas/938.md"
+   "estado": "expirada",
+   "proposta": "news/propostas/938.md",
+   "expirada_em": "2026-12-17T07:40:00Z"
   },
   {
    "id": 939,
@@ -2757,8 +2759,9 @@
    "titulo_ecra": "MULTAS EM PAPEL / VÃO ACABAR",
    "ponte": "PORQUÊ / MUDAR?",
    "tipo_fecho": "partilha",
-   "estado": "proposta",
-   "proposta": "news/propostas/939.md"
+   "estado": "expirada",
+   "proposta": "news/propostas/939.md",
+   "expirada_em": "2026-12-17T07:40:00Z"
   },
   {
    "id": 940,
@@ -2923,6 +2926,187 @@
    "tipo_fecho": "partilha",
    "estado": "proposta",
    "proposta": "news/propostas/942.md"
+  },
+  {
+   "id": 943,
+   "data": "2026-12-17",
+   "hora_inicio": "07:40",
+   "chave": "mau-tempo-fim-semana-2026-12-19",
+   "tema": "Fim de semana de inverno: aviso laranja do IPMA para o mar no sábado, chuva, vento e neve",
+   "factos_chave": [
+    "aviso laranja do IPMA para agitação marítima no sábado, 19/12, a partir das 09h00; ondas de noroeste de 5 a 7 metros",
+    "abrange Porto, Braga e Viana do Castelo, entre outros",
+    "aviso amarelo de chuva das 18h de quinta às 03h de sexta (Aveiro, Braga, Porto, Viana do Castelo, Vila Real, Viseu)",
+    "sábado: vento forte e neve na Serra da Estrela",
+    "domingo: a neve pode descer aos 1200 metros"
+   ],
+   "categoria": "Meteorologia e natureza",
+   "gatilho": "Dor no bolso / utilidade nas próximas 48 horas",
+   "pontuacao": {
+    "total": 10,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar (pedido de acesso à página sem resposta)",
+   "fontes": [
+    {
+     "link": "https://observador.pt/2026/12/17/ipma-coloca-sete-distritos-sob-aviso-laranja-devido-a-agitacao-maritima/",
+     "lido": "2026-12-17, entre as 07:45 e as 08:25 (Lisboa)",
+     "frase": "prevendo-se ondas de noroeste com 5 a 7 metros",
+     "nota": "Lusa, 07:21; sete distritos, laranja até às 02h00 de domingo"
+    },
+    {
+     "link": "https://www.cmjornal.pt/sociedade/clima/detalhe/20261217-070744-ipma-coloca-sete-distritos-sob-aviso-laranja-devido-a-agitacao-maritima",
+     "lido": "2026-12-17, entre as 07:45 e as 08:25 (Lisboa)",
+     "frase": "passando depois a laranja até às 2h00 de domingo",
+     "nota": "mesmo texto da Lusa, 07:07"
+    },
+    {
+     "link": "https://jornalonline.pt/meteorologia-quinta-feira-17-de-dezembro-de-2026/",
+     "lido": "2026-12-17, entre as 07:45 e as 08:25 (Lisboa)",
+     "frase": "a orla costeira estará sob aviso laranja entre as 09h00 e as 19h00",
+     "nota": "00:00 de 17/12; Porto, Braga e Viana; anterior à atualização da manhã"
+    },
+    {
+     "link": "https://www.ipma.pt/pt/otempo/prev-sam/?p=rain",
+     "lido": "2026-12-17, entre as 07:45 e as 08:25 (Lisboa)",
+     "frase": "Períodos de chuva ou aguaceiros, por vezes fortes.",
+     "nota": "oficial, atualizado às 03:56 (cópia guardada às 05:21); amarelo de chuva em 6 distritos e agitação marítima a laranja no índice"
+    },
+    {
+     "link": "https://executivedigest.sapo.pt/chuva-forte-vento-ate-80-km-h-e-neve-portugal-prepara-se-para-um-fim-de-semana-de-verdadeiro-inverno-antes-do-natal/",
+     "lido": "2026-12-17, entre as 07:45 e as 08:25 (Lisboa)",
+     "frase": "que poderão ser de neve acima dos 1200 metros",
+     "nota": "06:30; cita o IPMA (rajadas até 80 km/h, neve)"
+    },
+    {
+     "link": "https://lusometeo.com/analise-meteorologica/tempo-no-fim-de-semana-66-33597/",
+     "lido": "2026-12-17, entre as 07:45 e as 08:25 (Lisboa)",
+     "frase": "acumulação total de neve que poderá atingir os 30 a 40 centímetros",
+     "nota": "16/12, previsão própria; neve e vento no sábado"
+    }
+   ],
+   "sensivel": false,
+   "anti_repeticao": "nada sobre este temporal no registo nem no Buffer (7 dias)",
+   "titulo_ecra": "AVISO LARANJA / NO SÁBADO",
+   "ponte": "ATÉ ONDE DESCE / A NEVE?",
+   "tipo_fecho": "partilha",
+   "estado": "proposta",
+   "proposta": "news/propostas/943.md",
+   "comentario_fixar": "Vive junto ao mar? Envie este aviso a quem ia passear no sábado. 👇"
+  },
+  {
+   "id": 944,
+   "data": "2026-12-17",
+   "hora_inicio": "07:40",
+   "chave": "gripe-aves-preco-ovos-2026-12-17",
+   "tema": "Gripe das aves: novos focos em Santarém e aviso de que o preço dos ovos pode subir em janeiro",
+   "factos_chave": [
+    "o preço dos ovos pode subir a partir de janeiro/início de 2027 (previsão)",
+    "causa: gripe das aves",
+    "a DGAV diz não haver evidência de contágio de pessoas pelo consumo de ovos ou carne de aves",
+    "três novos focos no distrito de Santarém, detetados na segunda-feira, com mais de 555 mil galinhas",
+    "o ministro da Agricultura diz estar atento ao abastecimento, nomeadamente de ovos",
+    "confinamento obrigatório das aves de capoeira no continente"
+   ],
+   "categoria": "Sociedade, consumo e alertas",
+   "gatilho": "Dor no bolso",
+   "pontuacao": {
+    "total": 9,
+    "conversa": 3,
+    "atualidade": 1,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar (pedido de acesso à página sem resposta)",
+   "fontes": [
+    {
+     "link": "https://jornaleconomico.sapo.pt/noticias/gripe-das-aves-ameaca-fazer-disparar-preco-dos-ovos-em-janeiro/",
+     "lido": "2026-12-17, entre as 07:45 e as 08:25 (Lisboa)",
+     "frase": "não existe evidência epidemiológica de transmissão da gripe aviária às pessoas através do consumo de alimentos",
+     "nota": "17/12, 07:10; cita a DGAV"
+    },
+    {
+     "link": "https://zap.aeiou.pt/gripe-aves-portugal-menos-ovos-781259",
+     "lido": "2026-12-17, entre as 07:45 e as 08:25 (Lisboa)",
+     "frase": "não há nenhuma evidência epidemiológica de que a gripe das aves se transmita para pessoas",
+     "nota": "17/12, 06:30; preço a subir no início de 2027 (cita a TVI)"
+    },
+    {
+     "link": "https://healthnews.pt/2026/12/15/gripe-das-aves-555-mil-galinhas-infetadas-em-tres-novos-focos-em-santarem/",
+     "lido": "2026-12-17, entre as 07:45 e as 08:25 (Lisboa)",
+     "frase": "somando 555.232 galinhas poedeiras infetadas",
+     "nota": "15/12"
+    },
+    {
+     "link": "https://observador.pt/2026/12/15/gripe-das-aves-governo-quer-conter-doenca-e-evitar-impacto-no-fornecimento-de-ovos-com-12-focos-ativos-em-portugal/",
+     "lido": "2026-12-17, entre as 07:45 e as 08:25 (Lisboa)",
+     "frase": "Estamos também atentos aos potenciais impactos no abastecimento do mercado, nomeadamente de ovos",
+     "nota": "Lusa, 15/12; ministro falou a 14/12"
+    }
+   ],
+   "sensivel": true,
+   "anti_repeticao": "nada sobre gripe das aves nem ovos no registo nem no Buffer (7 dias)",
+   "titulo_ecra": "PREÇO DOS OVOS / VAI SUBIR?",
+   "ponte": "QUANTAS GALINHAS / FORAM ATINGIDAS?",
+   "tipo_fecho": "sóbrio",
+   "estado": "proposta",
+   "proposta": "news/propostas/944.md",
+   "motivo_classificacao": "saúde pública (gripe das aves)"
+  },
+  {
+   "id": 945,
+   "data": "2026-12-17",
+   "hora_inicio": "07:40",
+   "chave": "sporting-atletico-taca-2026-12-16",
+   "tema": "Taça de Portugal: Sporting 7-1 Atlético, no primeiro dérbi entre os dois em 49 anos",
+   "factos_chave": [
+    "Sporting 7-1 Atlético, oitavos de final da Taça de Portugal; o Sporting passa aos quartos",
+    "o Atlético (Liga 3) empatou aos 22 minutos, por Caio Santana",
+    "ao intervalo, 2-1",
+    "cinco golos do Sporting na segunda parte, em Alvalade",
+    "o dérbi não se jogava há 49 anos"
+   ],
+   "categoria": "Futebol e desporto",
+   "gatilho": "Curiosidade (dérbi de Lisboa 49 anos depois) e efeito café",
+   "pontuacao": {
+    "total": 8,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 1,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar (pedido de acesso à página sem resposta)",
+   "fontes": [
+    {
+     "link": "https://observador.pt/2026/12/16/luis-o-iluminado-que-soube-apagar-a-luz-de-quem-ainda-quis-sonhar-a-cronica-do-sporting-atletico/",
+     "lido": "2026-12-17, entre as 07:45 e as 08:25 (Lisboa)",
+     "frase": "reeditava um dérbi de Lisboa que não acontecia há 49 anos",
+     "nota": "16/12, 22:53, redação própria; golos e intervalo"
+    },
+    {
+     "link": "https://executivedigest.sapo.pt/taca-de-portugal-sporting-goleia-atletico-por-7-1-e-esta-nos-quartos/",
+     "lido": "2026-12-17, entre as 07:45 e as 08:25 (Lisboa)",
+     "frase": "Sporting 7-1 Atlético, com golo de Caio Santana aos 22 minutos (paráfrase da Lusa)",
+     "nota": "16/12, 22:43, Lusa"
+    },
+    {
+     "link": "https://www.abola.pt/futebol/jogo/sporting-atletico-12365556/liveblog",
+     "lido": "2026-12-17, entre as 07:45 e as 08:25 (Lisboa)",
+     "frase": "Este será um reencontro entre as duas equipas, em mais um dérbi lisboeta, 49 anos depois.",
+     "nota": "antevisão, confirma os 49 anos"
+    }
+   ],
+   "sensivel": false,
+   "anti_repeticao": "a 913 foi outro jogo (Sporting-Gil Vicente, 12/12); nada sobre este",
+   "titulo_ecra": "SPORTING ATLÉTICO / HOUVE SUSTO?",
+   "ponte": "HÁ QUANTOS ANOS / NÃO SE JOGAVA?",
+   "tipo_fecho": "escolha",
+   "estado": "proposta",
+   "proposta": "news/propostas/945.md",
+   "comentario_fixar": "Sim ou não: a Taça vai para Alvalade? 👇"
   }
  ]
 }

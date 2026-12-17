@@ -1,5 +1,5 @@
 {
- "ultima_execucao": "2026-12-17T07:40:00Z",
+ "ultima_execucao": "2026-12-17T15:40:00Z",
  "items": [
   {
    "id": 901,
@@ -2817,7 +2817,7 @@
    "titulo_ecra": "SALÁRIO MÍNIMO / JÁ APROVADO",
    "ponte": "QUANTO SOBRA / NA CONTA?",
    "tipo_fecho": "partilha",
-   "estado": "proposta",
+   "estado": "expirada",
    "proposta": "news/propostas/940.md"
   },
   {
@@ -2874,7 +2874,7 @@
    "titulo_ecra": "BENFICA FEMININO / QUE FINAL!",
    "ponte": "QUEM SALVOU / O BENFICA?",
    "tipo_fecho": "escolha",
-   "estado": "proposta",
+   "estado": "expirada",
    "proposta": "news/propostas/941.md"
   },
   {
@@ -2924,7 +2924,7 @@
    "titulo_ecra": "PRESTAÇÃO DA CASA / VAI SUBIR?",
    "ponte": "E A EURIBOR / ESPEROU?",
    "tipo_fecho": "partilha",
-   "estado": "proposta",
+   "estado": "expirada",
    "proposta": "news/propostas/942.md"
   },
   {
@@ -3107,6 +3107,189 @@
    "estado": "proposta",
    "proposta": "news/propostas/945.md",
    "comentario_fixar": "Sim ou não: a Taça vai para Alvalade? 👇"
+  },
+  {
+   "id": 946,
+   "data": "2026-12-17",
+   "hora_inicio": "15:40",
+   "chave": "mau-tempo-fim-semana-2026-12-19",
+   "tema": "Aviso vermelho do IPMA no mar: toda a costa do continente no fim de semana, ondas até 18 m",
+   "factos_chave": [
+    "aviso vermelho de agitação marítima em toda a costa do continente, de sábado 19/12 a domingo 20/12 às 07h00",
+    "começa ao meio-dia de sábado no Norte; mais tarde mais a sul",
+    "ondas de noroeste de 8 a 10 m, máximas até 18 m",
+    "Proteção Civil de Setúbal: afastamento da frente ribeirinha, sobretudo na maré alta"
+   ],
+   "categoria": "Meteorologia e natureza",
+   "gatilho": "Dor no bolso / utilidade nas próximas 48 horas (segurança no sábado)",
+   "pontuacao": {
+    "total": 10,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar (a cópia obtida é de outubro, não é de hoje)",
+   "fontes": [
+    {
+     "link": "https://sol.iol.pt/geral/noticias/ipma-alerta-para-agitacao-maritima-extrema-costa-continental-sob-aviso-vermelho-durante-o-fim-de-semana/20261217/6b23a54f0cf29f111c0f7214",
+     "lido": "2026-12-17, entre as 15:41 e as 15:48 (Lisboa)",
+     "frase": "entre as 12:00 de sábado e as 07:00 de domingo",
+     "nota": "SOL/Lusa, 09:03, com base em comunicado do IPMA; ondas 8 a 10 m, máximas até 18 m"
+    },
+    {
+     "link": "https://e24.pt/esposende-e-viana-ipma-emite-aviso-vermelho-para-a-costa-no-fim-de-semana/",
+     "lido": "2026-12-17, entre as 15:41 e as 15:48 (Lisboa)",
+     "frase": "O aviso vermelho será estendido a toda a costa portuguesa, entre sábado e domingo, em horários diferentes.",
+     "nota": "redação própria; vermelho no Minho das 12h de sábado às 07h de domingo"
+    },
+    {
+     "link": "https://lusometeo.com/atualidade/aviso-vermelho-ondas-33641/",
+     "lido": "2026-12-17, entre as 15:41 e as 15:48 (Lisboa)",
+     "frase": "O aviso vermelho agora divulgado pelo IPMA abrange o período entre as 12H de sábado e as 07H de domingo",
+     "nota": "redação própria"
+    },
+    {
+     "link": "https://postal.pt/nacional/tempo/agitacao-maritima-deixa-todo-o-litoral-algarvio-em-aviso-vermelho-no-fim-de-semana-mais-9-distritos-afetados/",
+     "lido": "2026-12-17, entre as 15:41 e as 15:48 (Lisboa)",
+     "frase": "Aviso vermelho na costa ocidental do Algarve entra em vigor às 18h00 de sábado e prolonga-se até às 7h00 de domingo.",
+     "nota": "redação própria, 13:30; horas por zona: 12h no Norte, 15h no Centro e Lisboa, 18h em Setúbal, Beja e Faro"
+    },
+    {
+     "link": "https://noticias.mun-setubal.pt/ambiente/setubal-com-aviso-vermelho-para-agitacao-maritima-no-fim-de-semana/",
+     "lido": "2026-12-17, entre as 15:41 e as 15:48 (Lisboa)",
+     "frase": "mantenha o afastamento da frente ribeirinha, especialmente nos períodos coincidentes com a maré alta",
+     "nota": "Proteção Civil Municipal, 14:46; vermelho em Setúbal das 18h de sábado às 07h de domingo"
+    }
+   ],
+   "sensivel": false,
+   "anti_repeticao": "mesmo acontecimento da 943 (aviso laranja, não produzida); facto novo importante: o aviso subiu a vermelho e passou a abranger toda a costa (agravamento)",
+   "titulo_ecra": "AVISO VERMELHO / NO MAR",
+   "ponte": "QUE ALTURA PODEM / TER AS ONDAS?",
+   "tipo_fecho": "partilha",
+   "estado": "proposta",
+   "proposta": "news/propostas/946.md"
+  },
+  {
+   "id": 947,
+   "data": "2026-12-17",
+   "hora_inicio": "15:40",
+   "chave": "greve-cp-maquinistas-2026-12-17",
+   "tema": "Greve dos maquinistas da CP: paralisação total esta sexta-feira",
+   "factos_chave": [
+    "greve total dos maquinistas da CP na sexta-feira, 18/12",
+    "serviços mínimos de cerca de 25% nos urbanos de Lisboa e Porto",
+    "sem serviços mínimos no longo curso e regionais",
+    "perturbações previstas também na passagem de ano",
+    "reembolso total ou troca gratuita no longo curso e regionais"
+   ],
+   "categoria": "Política, economia e bolso",
+   "gatilho": "Dor no bolso / utilidade nas próximas 48 horas",
+   "pontuacao": {
+    "total": 10,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar (a cópia obtida é de outubro, não é de hoje)",
+   "fontes": [
+    {
+     "link": "https://www.dn.pt/sociedade/comboios-urbanos-de-lisboa-e-porto-com-25-de-circulao-na-greve-de-sexta-feira",
+     "lido": "2026-12-17, entre as 15:41 e as 15:48 (Lisboa)",
+     "frase": "assegurando o funcionamento de um quarto da oferta normal",
+     "nota": "redação DN, 15/12"
+    },
+    {
+     "link": "https://postal.pt/nacional/greve-da-cp-sim-mas-com-servicos-minimos-os-horarios-de-sexta-feira/",
+     "lido": "2026-12-17, entre as 15:41 e as 15:48 (Lisboa)",
+     "frase": "assegurar cerca de 25% da circulação habitual dos comboios urbanos",
+     "nota": "redação Postal, 15/12; longo curso e regionais sem mínimos; reembolso/troca; perturbações a 31/12 e 1/1"
+    },
+    {
+     "link": "https://eco.sapo.pt/2026/12/17/greve-de-maquinistas-na-cp-pode-afetar-ja-esta-quinta-feira-comboios-de-longo-curso/",
+     "lido": "2026-12-17, entre as 15:41 e as 15:48 (Lisboa)",
+     "frase": "Segue-se uma greve total na sexta-feira, 18 de dezembro.",
+     "nota": "Lusa, 17/12 08:22; mínimos de 25% só nos urbanos de Lisboa e Porto"
+    },
+    {
+     "link": "https://www.dn.pt/sociedade/cp-alerta-para-perturbaes-devido-a-greve-dos-maquinistas-a-partir-de-quinta-feira/",
+     "lido": "2026-12-17, entre as 15:41 e as 15:48 (Lisboa)",
+     "frase": "a CP permitirá o reembolso, no valor total do bilhete adquirido",
+     "nota": "DN/Lusa, 14/12, palavras da CP; e «a sua troca gratuita para outro comboio da mesma categoria e na mesma classe»"
+    },
+    {
+     "link": "https://eco.sapo.pt/2026/12/17/cp-vai-recorrer-de-servicos-minimos-por-defender-prolongamento-a-mais-dias-de-greve/",
+     "lido": "2026-12-17, entre as 15:41 e as 15:48 (Lisboa)",
+     "frase": "A CP vai recorrer da decisão do Colégio Arbitral do Conselho Económico e Social (CES)",
+     "nota": "Lusa, 17/12 11:33; quer mínimos em mais serviços e mais dias"
+    }
+   ],
+   "sensivel": false,
+   "anti_repeticao": "mesmo acontecimento das 926 e 934 (anúncio, não produzidas); facto novo: a greve começou, com 82 comboios cancelados até às 12h (só Lusa, fora do guião), e a CP vai recorrer dos serviços mínimos",
+   "titulo_ecra": "GREVE NA CP / HÁ COMBOIOS?",
+   "ponte": "E O BILHETE / JÁ COMPRADO?",
+   "tipo_fecho": "partilha",
+   "estado": "proposta",
+   "proposta": "news/propostas/947.md"
+  },
+  {
+   "id": 948,
+   "data": "2026-12-17",
+   "hora_inicio": "15:40",
+   "chave": "multa-tiktok-ue-2026-12-17",
+   "tema": "Bruxelas multa o TikTok em 1,91 mil milhões de euros por design viciante",
+   "factos_chave": [
+    "multa de 1,91 mil milhões de euros ao abrigo da Lei dos Serviços Digitais, anunciada a 17/12",
+    "motivo: design viciante (scroll infinito, reprodução automática), sobretudo quanto a menores",
+    "o TikTok tem de mudar o design; impedir menores à noite",
+    "o TikTok discorda e vai recorrer",
+    "plano de ação até ao fim de maio de 2027"
+   ],
+   "categoria": "Tecnologia e IA",
+   "gatilho": "Curiosidade/reviravolta e efeito café",
+   "pontuacao": {
+    "total": 10,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar (a cópia obtida é de outubro, não é de hoje)",
+   "fontes": [
+    {
+     "link": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
+     "lido": "2026-12-17, entre as 15:41 e as 15:48 (Lisboa)",
+     "frase": "for breaching the Digital Services Act by neglecting the harmful impact of its addictive design",
+     "nota": "comunicado oficial da Comissão Europeia, 17/12; nomeia scroll infinito e reprodução automática"
+    },
+    {
+     "link": "https://pt.euronews.com/2026/12/17/comissao-europeia-multa-tiktok-em-191-mil-milhoes-e-ordena-revisao-de-funcoes-viciantes",
+     "lido": "2026-12-17, entre as 15:41 e as 15:48 (Lisboa)",
+     "frase": "funcionalidades centrais, como o scroll infinito, a reprodução automática, os vídeos curtos e os fluxos altamente personalizados",
+     "nota": "Euronews, 12:52 CET; bloqueio noturno para crianças; plano até ao fim de maio de 2027"
+    },
+    {
+     "link": "https://tek.sapo.pt/mobile/apps/artigos/tiktok-multado-em-191-mil-milhoes-de-euros-na-europa-por-design-viciante-tera-scroll-infinito-os-dias-contados/",
+     "lido": "2026-12-17, entre as 15:41 e as 15:48 (Lisboa)",
+     "frase": "O TikTok tem de pôr fim à violação alterando o design do serviço",
+     "nota": "TEK, 12:19; interrupções de ecrã e menores à noite; plano até ao fim de maio de 2027"
+    },
+    {
+     "link": "https://observador.pt/2026/12/17/bruxelas-multa-tiktok-em-191-mil-milhoes-de-euros-por-design-viciante-que-prejudica-utilizadores/",
+     "lido": "2026-12-17, entre as 15:41 e as 15:48 (Lisboa)",
+     "frase": "Discordamos completamente da decisão da Comissão e iremos apresentar recurso junto dos tribunais da UE",
+     "nota": "Observador/Lusa, atualizado às 12:35; resposta do TikTok"
+    }
+   ],
+   "sensivel": true,
+   "anti_repeticao": "nada sobre este acontecimento nos últimos 7 dias (registo e Buffer)",
+   "titulo_ecra": "MULTA AO TIKTOK / PORQUÊ?",
+   "ponte": "E O TIKTOK, / ACEITA?",
+   "tipo_fecho": "sóbrio",
+   "estado": "proposta",
+   "proposta": "news/propostas/948.md",
+   "motivo_classificacao": "decisão contra uma empresa identificada, com menores e bem-estar mental"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ultima_execucao": "2026-12-17T15:40:00Z",
+ "ultima_execucao": "2026-12-17T22:40:00Z",
  "items": [
   {
    "id": 901,
@@ -2993,7 +2993,7 @@
    "titulo_ecra": "AVISO LARANJA / NO SÁBADO",
    "ponte": "ATÉ ONDE DESCE / A NEVE?",
    "tipo_fecho": "partilha",
-   "estado": "proposta",
+   "estado": "expirada",
    "proposta": "news/propostas/943.md",
    "comentario_fixar": "Vive junto ao mar? Envie este aviso a quem ia passear no sábado. 👇"
   },
@@ -3052,7 +3052,7 @@
    "titulo_ecra": "PREÇO DOS OVOS / VAI SUBIR?",
    "ponte": "QUANTAS GALINHAS / FORAM ATINGIDAS?",
    "tipo_fecho": "sóbrio",
-   "estado": "proposta",
+   "estado": "expirada",
    "proposta": "news/propostas/944.md",
    "motivo_classificacao": "saúde pública (gripe das aves)"
   },
@@ -3104,7 +3104,7 @@
    "titulo_ecra": "SPORTING ATLÉTICO / HOUVE SUSTO?",
    "ponte": "HÁ QUANTOS ANOS / NÃO SE JOGAVA?",
    "tipo_fecho": "escolha",
-   "estado": "proposta",
+   "estado": "expirada",
    "proposta": "news/propostas/945.md",
    "comentario_fixar": "Sim ou não: a Taça vai para Alvalade? 👇"
   },
@@ -3290,6 +3290,108 @@
    "estado": "proposta",
    "proposta": "news/propostas/948.md",
    "motivo_classificacao": "decisão contra uma empresa identificada, com menores e bem-estar mental"
+  },
+  {
+   "id": 949,
+   "data": "2026-12-17",
+   "hora_inicio": "22:40",
+   "chave": "benfica-tondela-taca-2026-12-17",
+   "tema": "Benfica 3-1 Tondela na Taça de Portugal: remontada, penálti falhado e quartos de final",
+   "categoria": "Futebol e desporto",
+   "gatilho": "Curiosidade/reviravolta e efeito café",
+   "pontuacao": {
+    "total": 9,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 2,
+    "pesquisa": 2
+   },
+   "google_trends": "estava («benfica - tondela», 100K+, há ~2 h; página sem data absoluta)",
+   "sensivel": false,
+   "anti_repeticao": "nada sobre este jogo no registo nem no Buffer (7 dias)",
+   "titulo_ecra": "BENFICA TONDELA / HOUVE VIRADA?",
+   "ponte": "QUEM FALHOU / UM PENÁLTI?",
+   "tipo_fecho": "escolha",
+   "estado": "proposta",
+   "proposta": "news/propostas/949.md",
+   "comentario_fixar": "Prestianni (o empate) ou Pavlidis (os dois golos)? Escolha e diga porquê 👇",
+   "factos_chave": [
+    "Benfica 3-1 Tondela, oitavos da Taça, 17/12 na Luz; Benfica nos quartos",
+    "Huarte (Tondela) 1-0 aos 10'",
+    "Jhon Durán falhou um penálti na 1.ª parte (32'/33')",
+    "Prestianni 1-1 aos 52'",
+    "Pavlidis dois golos, 3-1 (minutos divergem entre fontes: 71'/81' ou 70'/82')"
+   ],
+   "fontes": [
+    {
+     "link": "https://executivedigest.sapo.pt/taca-de-portugal-benfica-vence-tondela-por-3-1-e-marca-presenca-nos-quartos/",
+     "lida": "17/12 ~22:50-23:10",
+     "frase": "O Benfica garantiu hoje presença nos quartos de final da Taça de Portugal de futebol (Lusa, 22:41)"
+    },
+    {
+     "link": "https://bolanarede.pt/nacional/taca-de-portugal/benfica-da-remontada-ao-tondela-com-dupla-prestianni-pavlidis-em-altas-e-segue-em-frente-na-taca-de-portugal/",
+     "lida": "17/12 ~22:50-23:10",
+     "frase": "O Benfica venceu em casa o Tondela por três bolas a uma (22:37)"
+    },
+    {
+     "link": "https://www.diariocoimbra.pt/2026/12/17/tondela-marcou-primeiro-mas-benfica-nao-deu-hipoteses-na-segunda-parte-e-esta-nos-quartos-da-taca/",
+     "lida": "17/12 ~22:50-23:10",
+     "frase": "Tondela marcou primeiro mas Benfica não deu hipóteses na segunda parte e está nos quartos (22:37; texto de agência)"
+    },
+    {
+     "link": "https://observador.pt/liveblogs/tondela-benfica-aguias-reencontram-beiroes-no-terceiro-jogo-consecutivo-em-casa/",
+     "lida": "cópia das 21:14 UTC",
+     "frase": "blogue ao vivo, Tondela 1-0 aos 10'"
+    }
+   ]
+  },
+  {
+   "id": 950,
+   "data": "2026-12-17",
+   "hora_inicio": "22:40",
+   "chave": "leiria-porto-golo-anulado-taca-2026-12-17",
+   "tema": "Leiria 0-2 FC Porto na Taça: golo anulado ao Leiria aos 30' divide a imprensa (VAR)",
+   "categoria": "Futebol e desporto",
+   "gatilho": "Efeito café (falta ou golo limpo)",
+   "pontuacao": {
+    "total": 8,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 2,
+    "pesquisa": 1
+   },
+   "google_trends": "estava («leiria - porto», 50K+, há ~4 h; página sem data absoluta)",
+   "sensivel": false,
+   "anti_repeticao": "nada sobre este jogo no registo nem no Buffer (7 dias)",
+   "titulo_ecra": "GOLO ANULADO / EM LEIRIA?",
+   "ponte": "QUEM DECIDIU / O JOGO?",
+   "tipo_fecho": "escolha",
+   "estado": "proposta",
+   "proposta": "news/propostas/950.md",
+   "comentario_fixar": "Falta ou golo limpo? Responda numa palavra 👇",
+   "factos_chave": [
+    "Leiria 0-2 FC Porto, FC Porto nos quartos da Taça",
+    "golo do Leiria anulado aos 30' por falta",
+    "Observador: confirmado pelo VAR; Maisfutebol: dúvidas",
+    "Samu entrou aos 62' e marcou duas vezes (69', 79')"
+   ],
+   "fontes": [
+    {
+     "link": "https://observador.pt/2026/12/17/samu-nunca-e-aposta-e-a-certeza-de-que-ha-sempre-recompensa-a-cronica-do-uniao-de-leiria-fc-porto/",
+     "lida": "cópia das 21:13 UTC",
+     "frase": "O FC Porto venceu a União de Leiria... e está nos quartos de final da Taça de Portugal; golo anulado aos 30' confirmado pelo VAR (21:04)"
+    },
+    {
+     "link": "https://maisfutebol.iol.pt/taca-de-portugal/taca-portugal/taca-de-portugal-u-leiria-fc-porto-0-2-cronica",
+     "lida": "17/12 ~22:40 (publicada 21:00)",
+     "frase": "O VAR ficou de mãos atadas, mas ficam dúvidas"
+    },
+    {
+     "link": "https://www.dn.pt/11x11/fc-porto-vence-em-leiria-e-est-nos-quartos-de-final-da-taa-de-portugal",
+     "lida": "17/12 ~22:40 (publicada 21:25, Lusa)",
+     "frase": "Samu marcou aos 69 e 79; golo anulado ao Leiria chamado «polémica»"
+    }
+   ]
   }
  ]
 }

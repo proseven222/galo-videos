@@ -1,78 +1,6 @@
 {
  "items": [
   {
-   "data": "2026-12-17",
-   "hora_provavel": "19:00 e 20:45",
-   "tema": "Taça de Portugal: U. Leiria-FC Porto e Benfica-Tondela",
-   "termo": "Taça de Portugal",
-   "verificar": "22:40 de 17/12",
-   "fonte": "https://www.rtp.pt/noticias/taca-de-portugal/sporting-joga-oitavos-da-taca-em-16-de-dezembro-fc-porto-e-benfica-no-dia-seguinte_d1781669",
-   "nota": "Árbitros: Gustavo Correia (Leiria-FC Porto) e Miguel Fonseca (Benfica-Tondela), segundo A Bola de 14/12. Confirmar horas."
-  },
-  {
-   "data": "2026-12-17",
-   "hora_provavel": "a partir de quinta-feira",
-   "tema": "Greve dos maquinistas da CP: serviços mínimos, comboios suprimidos (18/12 total)",
-   "termo": "greve CP",
-   "verificar": "15:40 de 16/12, 07:40 de 17 e 18/12",
-   "fonte": "https://observador.pt/2026/12/14/cp-maquinistas-avancam-com-greve-total-na-sexta-feira-e-na-passagem-de-ano/",
-   "nota": "Ver proposta 934. Serviços mínimos (~25% nos urbanos a 18/12) já decididos pelo CES. Facto novo: supressões reais ou acordo. | 15:40 de 16/12: sem facto novo verificado. A greve começa a 17/12. | 07:40 de 17/12: sem números de supressões; não proposta (sem facto novo). Às 15:40 procurar supressões reais. | 15:40 de 17/12: proposta 947. CP vai recorrer dos serviços mínimos (Lusa 11:33)."
-  },
-  {
-   "data": "2026-12-17",
-   "hora_provavel": "13:15 (conferência às 13:45)",
-   "tema": "BCE decide as taxas de juro (analistas esperam subida de 25 pontos base para 2,75%)",
-   "termo": "BCE juros prestação da casa",
-   "verificar": "15:40 de 17/12",
-   "fonte": "https://eco.sapo.pt/2026/12/16/ativo-do-dia-euro-cai-para-minimos-de-21-meses-na-vespera-do-encontro-do-bce/",
-   "nota": "Hora confirmada (ECO, 16/12). Proposta 942 (antevisão) caduca às 13:15; com a decisão, fazer proposta nova. | 15:40 de 17/12: subiu para 2,75% (depósito), efeito a 23/12 (BCE, oficial). 10/10 mas ficou de fora por só caberem 3; guião a pedido. Exemplo Doutor Finanças: 150 mil €, Euribor 6M, +21,65 €/mês."
-  },
-  {
-   "data": "2026-12-17",
-   "hora_provavel": "17 e 18/12",
-   "tema": "Conselho Europeu em Bruxelas",
-   "termo": "Conselho Europeu",
-   "verificar": "22:40 de 17/12",
-   "fonte": "https://executivedigest.sapo.pt/explicador-dois-dias-para-discutir-o-futuro-da-europa-governo-e-montenegro-chamados-ao-parlamento-o-que-esta-em-jogo-para-portugal/",
-   "nota": "Só vídeo com impacto direto em Portugal."
-  },
-  {
-   "data": "2026-12-17",
-   "hora_provavel": "manhã",
-   "tema": "Viagem de comboio do Presidente: resposta do Governo ou pedido de audição da CP",
-   "termo": "Seguro comboio",
-   "verificar": "07:40 e 15:40 de 17/12",
-   "fonte": "https://sol.iol.pt/politica/noticias/presidente-da-cp-desvaloriza-atraso-na-viagem-de-antonio-jose-seguro-nao-e-uma-questao-de-embaraco/20261216/6b22aad80cf22114c912b52c",
-   "nota": "Proposta 938. | 07:40 de 17/12: sem facto novo."
-  },
-  {
-   "data": "2026-12-17",
-   "hora_provavel": "manhã e dia",
-   "tema": "IPMA: chuva no Norte (aviso amarelo até às 03:00 de 18/12) e neve; ver se sobe a laranja",
-   "termo": "chuva amanhã",
-   "verificar": "07:40 e 15:40 de 17/12",
-   "fonte": "https://www.abola.pt/noticias/previsao-do-tempo-amanha-chuva-e-temperaturas-2026121622345730570",
-   "nota": "22:40 de 16/12: só amarelos. Só vídeo com laranja ou vermelho. Agitação marítima referida para 18/12. | 07:40 de 17/12: laranja de agitação marítima para sábado (proposta 943). | 15:40 de 17/12: vermelho no mar no sábado (proposta 946)."
-  },
-  {
-   "data": "2026-12-17",
-   "hora_provavel": "12:00",
-   "tema": "Comissão de inquérito a Luís Neves decide se suspende os trabalhos",
-   "termo": "comissão de inquérito Luís Neves",
-   "verificar": "15:40 de 17/12",
-   "fonte": "https://executivedigest.sapo.pt/comissao-de-inquerito-a-luis-neves-reune-se-esta-quinta-feira-parlamento-decide-se-suspende-investigacao-aos-oito-anos-de-lideranca-da-pj/",
-   "nota": "Política: só factos. | 15:40 de 17/12: sem resultado encontrado."
-  },
-  {
-   "data": "2026-12-17",
-   "hora_provavel": "dia",
-   "tema": "FC Porto: possível recurso do castigo de 30 dias a Villas-Boas",
-   "termo": "Villas-Boas castigo",
-   "verificar": "15:40 de 17/12",
-   "fonte": "https://www.abola.pt/noticias/fc-porto-villas-boas-suspenso-30-dias-2026121615231203398",
-   "nota": "Castigo saiu a 16/12 às 15:25 (fora da janela das 07:40). Só com facto novo: recurso ou reação. Sensível. | 15:40 de 17/12: sem facto novo verificado."
-  },
-  {
    "data": "2026-12-18",
    "hora_provavel": "manhã",
    "tema": "Previsão dos combustíveis para a semana de 21/12 (Natal)",
@@ -115,7 +43,52 @@
    "termo": "Judite Sousa",
    "verificar": "não produzir",
    "fonte": "https://abola.pt/noticias/morreu-a-jornalista-judite-sousa-2026121714300659370",
-   "nota": "Sensível. Não propor sem causa oficial; se for suicídio, nunca produzir."
+   "nota": "Sensível. Não propor sem causa oficial; se for suicídio, nunca produzir. | 22:40 de 17/12: sem causa oficial; relatos não oficiais (SELFIE 15:11) apontam para circunstâncias que podem ser suicídio. Nunca produzir."
+  },
+  {
+   "data": "2026-12-18",
+   "hora_provavel": "dia",
+   "tema": "Greve total dos maquinistas da CP: supressões e serviços mínimos (recurso da CP)",
+   "termo": "greve CP",
+   "fonte": "https://observador.pt/2026/12/14/cp-maquinistas-avancam-com-greve-total-na-sexta-feira-e-na-passagem-de-ano/",
+   "verificar": "07:40 de 18/12",
+   "nota": "Proposta 947 por responder. Facto novo: números de supressões, acordo ou desconvocação."
+  },
+  {
+   "data": "2026-12-18",
+   "hora_provavel": "a anunciar",
+   "tema": "Sorteio dos quartos de final da Taça de Portugal (Benfica e FC Porto apurados; Sporting também)",
+   "termo": "sorteio Taça de Portugal",
+   "fonte": "https://executivedigest.sapo.pt/taca-de-portugal-benfica-vence-tondela-por-3-1-e-marca-presenca-nos-quartos/",
+   "verificar": "07:40 e 15:40 de 18/12",
+   "nota": "Data do sorteio não encontrada nas páginas lidas. Propostas 949 e 950 por responder."
+  },
+  {
+   "data": "2026-12-18",
+   "hora_provavel": "manhã",
+   "tema": "Madeira: aviso laranja de agitação marítima na costa norte e Porto Santo",
+   "termo": "aviso laranja Madeira",
+   "fonte": "https://www.dnoticias.pt/2026/12/17/516623-costa-norte-da-madeira-e-porto-santo-sob-aviso-laranja-devido-a-agitacao-maritima/",
+   "verificar": "07:40 de 18/12",
+   "nota": "Só visto em título (DNoticias, 17/12). Confirmar horas no IPMA antes de usar."
+  },
+  {
+   "data": "2026-12-18",
+   "hora_provavel": "manhã",
+   "tema": "Assalto ao Novo Banco (Praça de Londres, Lisboa): segundo suspeito em fuga; caso entregue à PJ",
+   "termo": "assalto Novo Banco Lisboa",
+   "fonte": "https://www.rtp.pt/noticias/pais/detido-um-dos-dois-suspeitos-do-assalto-a-agencia-do-novo-banco-em-lisboa_n1786114",
+   "verificar": "07:40 de 18/12",
+   "nota": "Sensível (crime). Não proposto a 17/12 (gatilho fraco, versões divergentes sobre o cofre). Só com facto novo importante."
+  },
+  {
+   "data": "2026-12-18",
+   "hora_provavel": "manhã",
+   "tema": "Villas-Boas: reação ou recurso ao castigo de 30 dias (apareceu no Trends às 22:40)",
+   "termo": "Villas-Boas castigo",
+   "fonte": "https://www.abola.pt/noticias/fc-porto-villas-boas-suspenso-30-dias-2026121615231203398",
+   "verificar": "07:40 de 18/12",
+   "nota": "Sensível. Só com facto novo."
   },
   {
    "data": "2026-12-19",
@@ -133,7 +106,7 @@
    "termo": "aviso laranja sábado",
    "verificar": "15:40 e 22:40 de 17/12 e todas as de 18/12",
    "fonte": "https://observador.pt/2026/12/17/ipma-coloca-sete-distritos-sob-aviso-laranja-devido-a-agitacao-maritima/",
-   "nota": "Proposta 943. Facto novo: vermelho, novos avisos de neve ou vento, nome da depressão. | 15:40 de 17/12: subiu a vermelho (proposta 946). Ver horas por zona no IPMA antes de produzir."
+   "nota": "Proposta 943. Facto novo: vermelho, novos avisos de neve ou vento, nome da depressão. | 15:40 de 17/12: subiu a vermelho (proposta 946). Ver horas por zona no IPMA antes de produzir. | 22:40 de 17/12: Renascença (17/12) titula aviso vermelho em todo o litoral no fim de semana (já na proposta 946). As páginas da «depressão Ingrid» são de janeiro de 2026: não usar."
   },
   {
    "data": "2026-12-21",

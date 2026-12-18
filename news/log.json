@@ -1613,6 +1613,20 @@
      "duracao_s": 24.83,
      "tempo_medio_sobre_duracao_pct": 67,
      "nota": "dados com ~30 h"
+    },
+    {
+     "tipo": "leitura ≥ 24 h (3 dias)",
+     "fonte": "Buffer",
+     "lida_em": "2026-12-18T08:30:00Z",
+     "metricsUpdatedAt": "2026-12-17T14:53:26Z",
+     "visualizacoes": 13185,
+     "gostos": 444,
+     "comentarios": 13,
+     "partilhas": 57,
+     "tempo_medio_s": 15.41,
+     "duracao_s": 24.9,
+     "tempo_medio_sobre_duracao_pct": 62,
+     "nota": "dados do Buffer com ~3 dias; sem nova leitura depois de 17/12 14:53"
     }
    ],
    "promocao_paga": {
@@ -1913,6 +1927,20 @@
      "duracao_s": 30.25,
      "tempo_medio_sobre_duracao_pct": 63,
      "nota": "dados com ~41 h; houve promoção paga, não comparar como orgânico"
+    },
+    {
+     "tipo": "leitura ≥ 24 h (3 dias)",
+     "fonte": "Buffer",
+     "lida_em": "2026-12-18T08:30:00Z",
+     "metricsUpdatedAt": "2026-12-17T14:53:26Z",
+     "visualizacoes": 27343,
+     "gostos": 1771,
+     "comentarios": 101,
+     "partilhas": 78,
+     "tempo_medio_s": 18.3,
+     "duracao_s": 30.25,
+     "tempo_medio_sobre_duracao_pct": 60,
+     "nota": "dados do Buffer com ~3 dias; sem nova leitura depois de 17/12 14:53"
     }
    ],
    "promocao_paga": {

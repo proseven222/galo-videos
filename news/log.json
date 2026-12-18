@@ -1,5 +1,5 @@
 {
- "ultima_execucao": "2026-12-17T22:40:00Z",
+ "ultima_execucao": "2026-12-18T07:40:00Z",
  "items": [
   {
    "id": 901,
@@ -3167,7 +3167,7 @@
    "titulo_ecra": "AVISO VERMELHO / NO MAR",
    "ponte": "QUE ALTURA PODEM / TER AS ONDAS?",
    "tipo_fecho": "partilha",
-   "estado": "proposta",
+   "estado": "expirada",
    "proposta": "news/propostas/946.md"
   },
   {
@@ -3230,7 +3230,7 @@
    "titulo_ecra": "GREVE NA CP / HÁ COMBOIOS?",
    "ponte": "E O BILHETE / JÁ COMPRADO?",
    "tipo_fecho": "partilha",
-   "estado": "proposta",
+   "estado": "expirada",
    "proposta": "news/propostas/947.md"
   },
   {
@@ -3287,7 +3287,7 @@
    "titulo_ecra": "MULTA AO TIKTOK / PORQUÊ?",
    "ponte": "E O TIKTOK, / ACEITA?",
    "tipo_fecho": "sóbrio",
-   "estado": "proposta",
+   "estado": "expirada",
    "proposta": "news/propostas/948.md",
    "motivo_classificacao": "decisão contra uma empresa identificada, com menores e bem-estar mental"
   },
@@ -3390,6 +3390,96 @@
      "link": "https://www.dn.pt/11x11/fc-porto-vence-em-leiria-e-est-nos-quartos-de-final-da-taa-de-portugal",
      "lida": "17/12 ~22:40 (publicada 21:25, Lusa)",
      "frase": "Samu marcou aos 69 e 79; golo anulado ao Leiria chamado «polémica»"
+    }
+   ]
+  },
+  {
+   "id": 951,
+   "data": "2026-12-18",
+   "hora_inicio": "07:40",
+   "chave": "depressao-diane-aviso-vermelho-2026-12-19",
+   "tema": "Depressão Diane: aviso vermelho no mar no sábado (ondas até 18 m), vento forte e neve na Serra da Estrela",
+   "categoria": "Meteorologia e natureza",
+   "gatilho": "Utilidade nas próximas 48 horas (segurança)",
+   "pontuacao": {
+    "total": 10,
+    "conversa": 3,
+    "atualidade": 2,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar (acesso recusado)",
+   "sensivel": false,
+   "anti_repeticao": "946 e 943 expiraram sem produção; facto novo: nome da depressão (Diane), vento 80/100 km/h, neve na Estrela, vermelho até domingo à tarde (agenda)",
+   "titulo_ecra": "DEPRESSÃO DIANE / ALERTA VERMELHO",
+   "ponte": "ONDE VAI / NEVAR?",
+   "tipo_fecho": "partilha",
+   "estado": "proposta",
+   "proposta": "news/propostas/951.md",
+   "comentario_fixar": "Onde mora, vai haver aviso vermelho? Diga a sua zona 👇",
+   "factos_chave": [
+    "aviso vermelho em toda a costa continental das 12:00 de sábado às 07:00 de domingo (pode ir até domingo à tarde)",
+    "ondas de 8 a 10 m, máximo 18 m",
+    "rajadas de 80 km/h no litoral e 100 km/h nas terras altas",
+    "neve na Serra da Estrela, cota até cerca de 1.200 m"
+   ],
+   "fontes": [
+    {
+     "link": "https://www.cmjornal.pt/sociedade/clima/detalhe/vem-ai-a-depressao-diane-ipma-emite-avisos-devido-a-ondulacao-chuva-vento-e-neve-para-o-fim-de-semana",
+     "lida": "18/12 ~08:15 (publicada 07:19, Lusa)",
+     "frase": "vermelho das 12h00 de sábado às 07h00 de domingo; ondas 8 a 10 m, máximo 18 m"
+    },
+    {
+     "link": "https://24noticias.sapo.pt/atualidade/artigos/depressao-diane-traz-ondas-ate-18-metros-e-coloca-toda-a-costa-ocidental-em-alerta-vermelho-a-partir-de-sabado",
+     "lida": "18/12 ~08:15 (publicada 17/12 18:06)",
+     "frase": "vermelho a partir das 12h00 de sábado, podendo prolongar-se até ao final da tarde de domingo"
+    },
+    {
+     "link": "https://sol.iol.pt/sociedade/noticias/depressao-diane-poe-portugal-em-alerta-no-fim-de-semana/20261217/6b242bf60cf22114c912b737",
+     "lida": "18/12 ~08:15 (publicada 17/12 18:37, Lusa)",
+     "frase": "rajadas de 80 km/h no litoral e 100 km/h nas terras altas; neve na Serra da Estrela"
+    }
+   ]
+  },
+  {
+   "id": 952,
+   "data": "2026-12-18",
+   "hora_inicio": "07:40",
+   "chave": "combustiveis-semana-2026-12-21",
+   "tema": "Combustíveis: previsão de descida na semana de 21 a 27/12 (gasóleo -2,79 cêntimos, gasolina -1,78)",
+   "categoria": "Política, economia e bolso",
+   "gatilho": "Dor no bolso",
+   "pontuacao": {
+    "total": 9,
+    "conversa": 2,
+    "atualidade": 2,
+    "interesse": 3,
+    "pesquisa": 2
+   },
+   "google_trends": "não foi possível verificar (acesso recusado)",
+   "sensivel": false,
+   "anti_repeticao": "901 (11/12) foi a semana de 14/12; esta é outra semana, com outros valores",
+   "titulo_ecra": "COMBUSTÍVEIS / SEMANA DO NATAL",
+   "ponte": "E SE A PREVISÃO / FALHAR?",
+   "tipo_fecho": "partilha",
+   "estado": "proposta",
+   "proposta": "news/propostas/952.md",
+   "comentario_fixar": "Quanto paga hoje pelo gasóleo? Diga o valor 👇",
+   "factos_chave": [
+    "previsão: gasóleo -2,79 cêntimos/l e gasolina -1,78 cêntimos/l na segunda-feira 21/12 (Executive Digest)",
+    "Poupa Pilim: gasóleo -3 e gasolina -2 (método ENSE/DGEG, margem de erro até 2 cêntimos)",
+    "o Governo pode alterar o desconto do ISP (Executive Digest)"
+   ],
+   "fontes": [
+    {
+     "link": "https://executivedigest.sapo.pt/natal-chega-as-bombas-combustiveis-voltam-a-ficar-mais-baratos-antes-das-viagens-em-familia/",
+     "lida": "18/12 ~08:10 (publicada 06:30)",
+     "frase": "tudo aponta para uma descida de 2,79 cêntimos por litro no gasóleo e de 1,78 cêntimos na gasolina"
+    },
+    {
+     "link": "https://www.poupapilim.com/preco-dos-combustiveis-na-proxima-semana-21-a-27-de-dezembro/",
+     "lida": "18/12 ~08:10 (publicada 17/12 09:18)",
+     "frase": "gasolina desce 2 cêntimos, gasóleo desce 3 cêntimos; margem de erro normalmente de até 2 cêntimos por litro"
     }
    ]
   }

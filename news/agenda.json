@@ -2,93 +2,12 @@
  "items": [
   {
    "data": "2026-12-18",
-   "hora_provavel": "manhã",
-   "tema": "Previsão dos combustíveis para a semana de 21/12 (Natal)",
-   "termo": "combustíveis próxima semana",
-   "verificar": "15:40 de 18/12",
-   "fonte": "https://www.acp.pt/o-clube/revista-acp/atualidade",
-   "nota": "Rotina de sexta-feira."
-  },
-  {
-   "data": "2026-12-18",
-   "hora_provavel": "manhã",
-   "tema": "Governo apresenta o Plano Nacional de Integração de Imigrantes",
-   "termo": "plano de integração de imigrantes",
-   "verificar": "15:40 de 18/12",
-   "fonte": "https://executivedigest.sapo.pt/governo-aprova-plano-nacional-de-integracao-de-imigrantes/",
-   "nota": "Aprovado a 16/12, medidas por revelar. Política: só factos e posições."
-  },
-  {
-   "data": "2026-12-18",
-   "hora_provavel": "manhã/início da tarde",
-   "tema": "Sorteio do play-off da Liga dos Campeões feminina (Benfica)",
-   "termo": "Benfica feminino sorteio",
-   "verificar": "15:40 de 18/12",
-   "fonte": "https://www.dn.pt/11x11/benfica-empata-em-koge-e-est-no-play-off-da-champions-feminina",
-   "nota": "Ver proposta 941. Possíveis: Real Madrid, Manchester City, Arsenal, Juventus."
-  },
-  {
-   "data": "2026-12-18",
-   "hora_provavel": "manhã",
-   "tema": "Multa da UE ao TikTok: reações e resposta em Portugal",
-   "termo": "multa TikTok",
-   "verificar": "07:40 de 18/12",
-   "fonte": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
-   "nota": "Ver proposta 948."
-  },
-  {
-   "data": "2026-12-18",
-   "hora_provavel": "manhã",
-   "tema": "Morte de Judite Sousa: circunstâncias por esclarecer",
-   "termo": "Judite Sousa",
-   "verificar": "não produzir",
-   "fonte": "https://abola.pt/noticias/morreu-a-jornalista-judite-sousa-2026121714300659370",
-   "nota": "Sensível. Não propor sem causa oficial; se for suicídio, nunca produzir. | 22:40 de 17/12: sem causa oficial; relatos não oficiais (SELFIE 15:11) apontam para circunstâncias que podem ser suicídio. Nunca produzir."
-  },
-  {
-   "data": "2026-12-18",
-   "hora_provavel": "dia",
-   "tema": "Greve total dos maquinistas da CP: supressões e serviços mínimos (recurso da CP)",
-   "termo": "greve CP",
-   "fonte": "https://observador.pt/2026/12/14/cp-maquinistas-avancam-com-greve-total-na-sexta-feira-e-na-passagem-de-ano/",
-   "verificar": "07:40 de 18/12",
-   "nota": "Proposta 947 por responder. Facto novo: números de supressões, acordo ou desconvocação."
-  },
-  {
-   "data": "2026-12-18",
    "hora_provavel": "a anunciar",
-   "tema": "Sorteio dos quartos de final da Taça de Portugal (Benfica e FC Porto apurados; Sporting também)",
+   "tema": "Sorteio dos quartos de final da Taça de Portugal (só Sporting e Marítimo apurados; oitavos até 3/1)",
    "termo": "sorteio Taça de Portugal",
-   "fonte": "https://executivedigest.sapo.pt/taca-de-portugal-benfica-vence-tondela-por-3-1-e-marca-presenca-nos-quartos/",
-   "verificar": "07:40 e 15:40 de 18/12",
-   "nota": "Data do sorteio não encontrada nas páginas lidas. Propostas 949 e 950 por responder."
-  },
-  {
-   "data": "2026-12-18",
-   "hora_provavel": "manhã",
-   "tema": "Madeira: aviso laranja de agitação marítima na costa norte e Porto Santo",
-   "termo": "aviso laranja Madeira",
-   "fonte": "https://www.dnoticias.pt/2026/12/17/516623-costa-norte-da-madeira-e-porto-santo-sob-aviso-laranja-devido-a-agitacao-maritima/",
-   "verificar": "07:40 de 18/12",
-   "nota": "Só visto em título (DNoticias, 17/12). Confirmar horas no IPMA antes de usar."
-  },
-  {
-   "data": "2026-12-18",
-   "hora_provavel": "manhã",
-   "tema": "Assalto ao Novo Banco (Praça de Londres, Lisboa): segundo suspeito em fuga; caso entregue à PJ",
-   "termo": "assalto Novo Banco Lisboa",
-   "fonte": "https://www.rtp.pt/noticias/pais/detido-um-dos-dois-suspeitos-do-assalto-a-agencia-do-novo-banco-em-lisboa_n1786114",
-   "verificar": "07:40 de 18/12",
-   "nota": "Sensível (crime). Não proposto a 17/12 (gatilho fraco, versões divergentes sobre o cofre). Só com facto novo importante."
-  },
-  {
-   "data": "2026-12-18",
-   "hora_provavel": "manhã",
-   "tema": "Villas-Boas: reação ou recurso ao castigo de 30 dias (apareceu no Trends às 22:40)",
-   "termo": "Villas-Boas castigo",
-   "fonte": "https://www.abola.pt/noticias/fc-porto-villas-boas-suspenso-30-dias-2026121615231203398",
-   "verificar": "07:40 de 18/12",
-   "nota": "Sensível. Só com facto novo."
+   "fonte": "https://www.dazn.com/pt-PT/news/futebol/taca-de-portugal-quando-e-o-sorteio-e-que-clubes-estao-apurados/116puhlk8yyey1hteoat2jrsb6",
+   "verificar": "15:40 de 3/1/2027",
+   "nota": "DAZN (17/12): sorteio dos quartos sem data oficial, depois dos oitavos (até 3/1); quartos previstos a 2, 3 ou 4/2 (não oficial). Propostas 949 e 950 por responder."
   },
   {
    "data": "2026-12-19",
@@ -109,6 +28,24 @@
    "nota": "Proposta 943. Facto novo: vermelho, novos avisos de neve ou vento, nome da depressão. | 15:40 de 17/12: subiu a vermelho (proposta 946). Ver horas por zona no IPMA antes de produzir. | 22:40 de 17/12: Renascença (17/12) titula aviso vermelho em todo o litoral no fim de semana (já na proposta 946). As páginas da «depressão Ingrid» são de janeiro de 2026: não usar."
   },
   {
+   "data": "2026-12-19",
+   "hora_provavel": "12:00 de sábado (vermelho até 07:00 de domingo, talvez até domingo à tarde)",
+   "tema": "Depressão Diane: vermelho no mar em toda a costa continental, vento e neve",
+   "termo": "depressão Diane",
+   "fonte": "https://www.cmjornal.pt/sociedade/clima/detalhe/vem-ai-a-depressao-diane-ipma-emite-avisos-devido-a-ondulacao-chuva-vento-e-neve-para-o-fim-de-semana",
+   "verificar": "15:40 e 22:40 de 18/12 e 15:40 de 19/12",
+   "nota": "Proposta 951. Facto novo: danos, vítimas (sensível), novos avisos, estradas cortadas."
+  },
+  {
+   "data": "2026-12-19",
+   "hora_provavel": "19 a 23/12 (parciais, urbanos de Lisboa)",
+   "tema": "Greves parciais da CP nos urbanos de Lisboa (SMAQ) sem serviços mínimos",
+   "termo": "greve CP urbanos Lisboa",
+   "fonte": "https://www.rtp.pt/noticias/pais/novas-greves-na-cp-efeitos-ja-sao-sentidos-antes-da-paragem-total-de-sexta-feira_n1786079",
+   "verificar": "15:40 de 18/12 e 22:40 de 18/12",
+   "nota": "CP vai recorrer dos serviços mínimos do dia 18 (RTP, 17/12). Números de supressões de 18/12 não encontrados (a Renascença titula «mais de 200 cancelados», página não aberta)."
+  },
+  {
    "data": "2026-12-21",
    "hora_provavel": "segunda-feira (inferido de «próxima segunda-feira»)",
    "tema": "Benfica-Rio Ave: Marco Silva com quatro amarelos; um quinto deixa-o fora do banco no dérbi",
@@ -127,6 +64,24 @@
    "nota": "Só visto em título; confirmar data e hora no Observatório Astronómico antes de usar."
   },
   {
+   "data": "2026-12-21",
+   "hora_provavel": "segunda-feira",
+   "tema": "Preços dos combustíveis em vigor (previsão: gasóleo -2,79, gasolina -1,78)",
+   "termo": "combustíveis segunda-feira",
+   "fonte": "https://executivedigest.sapo.pt/natal-chega-as-bombas-combustiveis-voltam-a-ficar-mais-baratos-antes-das-viagens-em-familia/",
+   "verificar": "07:40 de 21/12",
+   "nota": "Proposta 952. Confirmar os preços reais na DGEG."
+  },
+  {
+   "data": "2026-12-22",
+   "hora_provavel": "22/12 4h a 24/12 4h",
+   "tema": "Greve total no Metro Sul do Tejo",
+   "termo": "greve Metro Sul do Tejo",
+   "fonte": "https://www.rtp.pt/noticias/pais/novas-greves-na-cp-efeitos-ja-sao-sentidos-antes-da-paragem-total-de-sexta-feira_n1786079",
+   "verificar": "15:40 de 21/12",
+   "nota": "RTP 17/12: também nas noites de Natal e passagem de ano."
+  },
+  {
    "data": "2026-12-24",
    "hora_provavel": "dia",
    "tema": "Tolerância de ponto na função pública (24 e 31/12, segundo o CM)",
@@ -134,6 +89,15 @@
    "verificar": "15:40 de 21/12",
    "fonte": "https://www.cmjornal.pt/economia/detalhe/tolerancia-de-ponto-da-pausa-de-quatro-dias-a-funcao-publica",
    "nota": "Confirmar com despacho oficial antes de fazer vídeo."
+  },
+  {
+   "data": "2026-12-24",
+   "hora_provavel": "dia",
+   "tema": "BCE subiu os juros (17/12): impacto nas prestações em 2027",
+   "termo": "prestação da casa",
+   "fonte": "https://www.idealista.pt/news/financas/credito-a-habitacao/2026/12/17/79633-credito-habitacao-vai-ficar-mais-caro-em-2027-fixar-juros-e-solucao",
+   "verificar": "22:40 de 18/12 (se houver números novos)",
+   "nota": "CNN Portugal 17/12 14:02: BCE sobe 25 pontos base pela terceira vez este ano. Fora da janela de 07:40 de 18/12 e não lido por inteiro."
   },
   {
    "data": "2026-12-27",

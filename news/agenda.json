@@ -2,6 +2,51 @@
  "items": [
   {
    "data": "2026-12-18",
+   "hora_provavel": "manhã/início da tarde",
+   "tema": "Sorteio do play-off da Liga dos Campeões feminina (Benfica)",
+   "termo": "Benfica feminino sorteio",
+   "verificar": "15:40 de 18/12",
+   "fonte": "https://www.dn.pt/11x11/benfica-empata-em-koge-e-est-no-play-off-da-champions-feminina",
+   "nota": "Ver proposta 941. Possíveis: Real Madrid, Manchester City, Arsenal, Juventus. | 07:40 de 18/12: sem verificação (fontes oficiais bloqueadas nesta execução)."
+  },
+  {
+   "data": "2026-12-18",
+   "hora_provavel": "manhã",
+   "tema": "Morte de Judite Sousa: circunstâncias por esclarecer",
+   "termo": "Judite Sousa",
+   "verificar": "não produzir",
+   "fonte": "https://abola.pt/noticias/morreu-a-jornalista-judite-sousa-2026121714300659370",
+   "nota": "Sensível. Não propor sem causa oficial; se for suicídio, nunca produzir. | 22:40 de 17/12: sem causa oficial; relatos não oficiais (SELFIE 15:11) apontam para circunstâncias que podem ser suicídio. Nunca produzir. | 07:40 de 18/12: sem verificação (fontes oficiais bloqueadas nesta execução)."
+  },
+  {
+   "data": "2026-12-18",
+   "hora_provavel": "manhã",
+   "tema": "Madeira: aviso laranja de agitação marítima na costa norte e Porto Santo",
+   "termo": "aviso laranja Madeira",
+   "fonte": "https://www.dnoticias.pt/2026/12/17/516623-costa-norte-da-madeira-e-porto-santo-sob-aviso-laranja-devido-a-agitacao-maritima/",
+   "verificar": "07:40 de 18/12",
+   "nota": "Só visto em título (DNoticias, 17/12). Confirmar horas no IPMA antes de usar. | 07:40 de 18/12: sem verificação (fontes oficiais bloqueadas nesta execução)."
+  },
+  {
+   "data": "2026-12-18",
+   "hora_provavel": "manhã",
+   "tema": "Assalto ao Novo Banco (Praça de Londres, Lisboa): segundo suspeito em fuga; caso entregue à PJ",
+   "termo": "assalto Novo Banco Lisboa",
+   "fonte": "https://www.rtp.pt/noticias/pais/detido-um-dos-dois-suspeitos-do-assalto-a-agencia-do-novo-banco-em-lisboa_n1786114",
+   "verificar": "07:40 de 18/12",
+   "nota": "Sensível (crime). Não proposto a 17/12 (gatilho fraco, versões divergentes sobre o cofre). Só com facto novo importante. | 07:40 de 18/12: sem verificação (fontes oficiais bloqueadas nesta execução)."
+  },
+  {
+   "data": "2026-12-18",
+   "hora_provavel": "manhã",
+   "tema": "Villas-Boas: reação ou recurso ao castigo de 30 dias (apareceu no Trends às 22:40)",
+   "termo": "Villas-Boas castigo",
+   "fonte": "https://www.abola.pt/noticias/fc-porto-villas-boas-suspenso-30-dias-2026121615231203398",
+   "verificar": "07:40 de 18/12",
+   "nota": "Sensível. Só com facto novo. | 07:40 de 18/12: sem verificação (fontes oficiais bloqueadas nesta execução)."
+  },
+  {
+   "data": "2026-12-18",
    "hora_provavel": "a anunciar",
    "tema": "Sorteio dos quartos de final da Taça de Portugal (só Sporting e Marítimo apurados; oitavos até 3/1)",
    "termo": "sorteio Taça de Portugal",
